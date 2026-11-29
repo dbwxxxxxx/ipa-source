@@ -97,23 +97,23 @@
       "name": "S2Arm",
       "bundleIdentifier": "io.s2arm.games",
       "developerName": "jhaizhou-ops",
-      "localizedDescription": "更新：修复 iPhone/iPad 联机发现与即时快照卡首帧；新增 Switch 2 麦克风、竖屏自动分屏和复用导入的签名证书。与 Switch 联机需在设置中选择「与 Switch 联机」。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.10",
+      "localizedDescription": "iPhone / iPad 内存地址不够导致的中途闪退：图形管线占用按设备剩余的低区地址封顶，预热到线就停（#2020）。；这一版主修闪退和画面：iPhone / iPad 上内存地址不够导致的一类中途闪退、即时存档越存越大后的中止、上一局闪退后下一局变得很卡，都已修；部分社区补丁导致的闪退、部分 GL 游戏整屏粉红也已修。新场景首次加载的卡顿和开场闪黑减少；Mac 上 Joy-Con 2 连不上时会提示原因。；新增\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.11",
       "iconURL": "https://avatars.githubusercontent.com/u/258432107?v=4",
       "versions": [
         {
-          "version": "0.6.10",
+          "version": "0.6.11",
           "buildVersion": "1",
-          "date": "2026-11-24T16:49:48Z",
-          "localizedDescription": "更新：修复 iPhone/iPad 联机发现与即时快照卡首帧；新增 Switch 2 麦克风、竖屏自动分屏和复用导入的签名证书。与 Switch 联机需在设置中选择「与 Switch 联机」。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.10",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.10/S2Arm.ipa",
-          "size": 23227816
+          "date": "2026-11-29T22:31:04Z",
+          "localizedDescription": "iPhone / iPad 内存地址不够导致的中途闪退：图形管线占用按设备剩余的低区地址封顶，预热到线就停（#2020）。；这一版主修闪退和画面：iPhone / iPad 上内存地址不够导致的一类中途闪退、即时存档越存越大后的中止、上一局闪退后下一局变得很卡，都已修；部分社区补丁导致的闪退、部分 GL 游戏整屏粉红也已修。新场景首次加载的卡顿和开场闪黑减少；Mac 上 Joy-Con 2 连不上时会提示原因。；新增\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.11",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.11/S2Arm.ipa",
+          "size": 23406909
         }
       ],
-      "version": "0.6.10",
-      "versionDate": "2026-11-24T16:49:48Z",
-      "versionDescription": "更新：修复 iPhone/iPad 联机发现与即时快照卡首帧；新增 Switch 2 麦克风、竖屏自动分屏和复用导入的签名证书。与 Switch 联机需在设置中选择「与 Switch 联机」。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.10",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.10/S2Arm.ipa",
-      "size": 23227816
+      "version": "0.6.11",
+      "versionDate": "2026-11-29T22:31:04Z",
+      "versionDescription": "iPhone / iPad 内存地址不够导致的中途闪退：图形管线占用按设备剩余的低区地址封顶，预热到线就停（#2020）。；这一版主修闪退和画面：iPhone / iPad 上内存地址不够导致的一类中途闪退、即时存档越存越大后的中止、上一局闪退后下一局变得很卡，都已修；部分社区补丁导致的闪退、部分 GL 游戏整屏粉红也已修。新场景首次加载的卡顿和开场闪黑减少；Mac 上 Joy-Con 2 连不上时会提示原因。；新增\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.11",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.11/S2Arm.ipa",
+      "size": 23406909
     },
     {
       "name": "poki",
