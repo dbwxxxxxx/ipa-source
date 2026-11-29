@@ -31,23 +31,23 @@
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
-      "localizedDescription": "更新：支持将下载的图片和视频直接存入 iOS 相册，识别国内网盘分享链接中的提取码；修复 Bilibili 下载和输入框自动放大问题，优化历史记录及图库内存占用。\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.6.1",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.7.0",
       "iconURL": "https://avatars.githubusercontent.com/u/153605562?v=4",
       "versions": [
         {
-          "version": "4.6.1",
-          "buildVersion": "25",
-          "date": "2026-11-20T23:42:35Z",
-          "localizedDescription": "更新：支持将下载的图片和视频直接存入 iOS 相册，识别国内网盘分享链接中的提取码；修复 Bilibili 下载和输入框自动放大问题，优化历史记录及图库内存占用。\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.6.1",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
-          "size": 2214932
+          "version": "4.7.0",
+          "buildVersion": "26",
+          "date": "2026-11-28T23:53:24Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.7.0",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
+          "size": 2257092
         }
       ],
-      "version": "4.6.1",
-      "versionDate": "2026-11-20T23:42:35Z",
-      "versionDescription": "更新：支持将下载的图片和视频直接存入 iOS 相册，识别国内网盘分享链接中的提取码；修复 Bilibili 下载和输入框自动放大问题，优化历史记录及图库内存占用。\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.6.1",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
-      "size": 2214932
+      "version": "4.7.0",
+      "versionDate": "2026-11-28T23:53:24Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.7.0",
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
+      "size": 2257092
     },
     {
       "name": "YumEdit",
