@@ -292,6 +292,28 @@
       "size": 1678644
     },
     {
+      "name": "Reloc",
+      "bundleIdentifier": "dev.reloc.ios",
+      "developerName": "Reukix",
+      "localizedDescription": "新增阿拉伯语支持与动态 RTL 排版：新增完整阿拉伯语（ar）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。；更新；内部地图方向箭头跟随：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\nRelease 原文：https://github.com/Reukix/Reloc/releases/tag/v1.0.7",
+      "iconURL": "https://avatars.githubusercontent.com/u/120629904?v=4",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "8",
+          "date": "2026-11-29T08:58:46Z",
+          "localizedDescription": "新增阿拉伯语支持与动态 RTL 排版：新增完整阿拉伯语（ar）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。；更新；内部地图方向箭头跟随：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\nRelease 原文：https://github.com/Reukix/Reloc/releases/tag/v1.0.7",
+          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
+          "size": 4749498
+        }
+      ],
+      "version": "1.0.7",
+      "versionDate": "2026-11-29T08:58:46Z",
+      "versionDescription": "新增阿拉伯语支持与动态 RTL 排版：新增完整阿拉伯语（ar）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。；更新；内部地图方向箭头跟随：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\nRelease 原文：https://github.com/Reukix/Reloc/releases/tag/v1.0.7",
+      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
+      "size": 4749498
+    },
+    {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
