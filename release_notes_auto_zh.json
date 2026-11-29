@@ -34,5 +34,11 @@
     "tag": "v0.9.31",
     "body_sha256": "f66b0d308dea59a57408632333bfd5d45b3b1613033407dd8ba1972caae91f3f",
     "summary": "> 要求：iOS 26.0 – 26.7.2，或 iOS 27.0 至 27.3 beta 1。 不支持：iOS 27.3 beta 2 及更高版本，其中 Apple 修补了 badquery。在 iOS 27.0.1、27.2.1、27.3 beta 1（经用户确认）和 26.7.1 上测试；请参阅[测试的设备](https://github.com/kolbicz/WQFiles#tested-devices)。；> 需求：一个保持App Group权限的侧载工具；请参阅自述文件中的[签名](https://github.com/kolbicz/WQFiles#signing-the-app-group)。；更糟糕的查询文件 0.9.31"
+  },
+  "JosssphZhou/poki@app-0.5.2": {
+    "repo": "JosssphZhou/poki",
+    "tag": "app-0.5.2",
+    "body_sha256": "a6a8d3195c81a4b7fb47b56278b980d7bf6b3a37213cd28ca3375ab91386348a",
+    "summary": "欢迎来到 Poki 补丁 0.5.2！在此更新中，我们的重点是让与 Poki 的对话感觉更加自然和可预测，加强屏幕历史记录的隐私性，并平滑首次设置和远程连接。亮点包括官方多语音实时语音选择、Poki 需要呼叫时的交互式聊天问题卡、更严格的屏幕历史记录聊天控制、按需环回恢复以及 Poki 设置中的引导式 Cloudflare 中继设置。深入了解下面的所有细节。；主要变化；官方多语音真人语音"
   }
 }

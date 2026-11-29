@@ -119,23 +119,23 @@
       "name": "poki",
       "bundleIdentifier": "nz.zheha.poki",
       "developerName": "JosssphZhou",
-      "localizedDescription": "欢迎来到 Poki 补丁 0.5.1！在此更新中，我们专注于使首次设置、日常环境、模型切换和应用程序连接变得更加简单，主要包括重新设计的引导设置、始终在线的屏幕历史记录和感官、设备上的本地模型和 GPT-6.2 支持、适用于您最喜欢的工具和计算机的连接器以及刷新的设置体验。深入了解下面的所有细节。；主要变化；最简单的首次设置\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.1",
+      "localizedDescription": "欢迎来到 Poki 补丁 0.5.2！在此更新中，我们的重点是让与 Poki 的对话感觉更加自然和可预测，加强屏幕历史记录的隐私性，并平滑首次设置和远程连接。亮点包括官方多语音实时语音选择、Poki 需要呼叫时的交互式聊天问题卡、更严格的屏幕历史记录聊天控制、按需环回恢复以及 Poki 设置中的引导式 Cloudflare 中继设置。深入了解下面的所有细节。；主要变化；官方多语音真人语音\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.2",
       "iconURL": "https://avatars.githubusercontent.com/u/260232027?v=4",
       "versions": [
         {
-          "version": "0.5.1",
-          "buildVersion": "2912",
-          "date": "2026-11-27T05:36:09Z",
-          "localizedDescription": "欢迎来到 Poki 补丁 0.5.1！在此更新中，我们专注于使首次设置、日常环境、模型切换和应用程序连接变得更加简单，主要包括重新设计的引导设置、始终在线的屏幕历史记录和感官、设备上的本地模型和 GPT-6.2 支持、适用于您最喜欢的工具和计算机的连接器以及刷新的设置体验。深入了解下面的所有细节。；主要变化；最简单的首次设置\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.1",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.1/Poki-external-0.5.1-2912.ipa",
-          "size": 139662091
+          "version": "0.5.2",
+          "buildVersion": "2927",
+          "date": "2026-11-29T12:00:10Z",
+          "localizedDescription": "欢迎来到 Poki 补丁 0.5.2！在此更新中，我们的重点是让与 Poki 的对话感觉更加自然和可预测，加强屏幕历史记录的隐私性，并平滑首次设置和远程连接。亮点包括官方多语音实时语音选择、Poki 需要呼叫时的交互式聊天问题卡、更严格的屏幕历史记录聊天控制、按需环回恢复以及 Poki 设置中的引导式 Cloudflare 中继设置。深入了解下面的所有细节。；主要变化；官方多语音真人语音\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.2",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.2/Poki-external-0.5.2-2927.ipa",
+          "size": 140147067
         }
       ],
-      "version": "0.5.1",
-      "versionDate": "2026-11-27T05:36:09Z",
-      "versionDescription": "欢迎来到 Poki 补丁 0.5.1！在此更新中，我们专注于使首次设置、日常环境、模型切换和应用程序连接变得更加简单，主要包括重新设计的引导设置、始终在线的屏幕历史记录和感官、设备上的本地模型和 GPT-6.2 支持、适用于您最喜欢的工具和计算机的连接器以及刷新的设置体验。深入了解下面的所有细节。；主要变化；最简单的首次设置\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.1",
-      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.1/Poki-external-0.5.1-2912.ipa",
-      "size": 139662091
+      "version": "0.5.2",
+      "versionDate": "2026-11-29T12:00:10Z",
+      "versionDescription": "欢迎来到 Poki 补丁 0.5.2！在此更新中，我们的重点是让与 Poki 的对话感觉更加自然和可预测，加强屏幕历史记录的隐私性，并平滑首次设置和远程连接。亮点包括官方多语音实时语音选择、Poki 需要呼叫时的交互式聊天问题卡、更严格的屏幕历史记录聊天控制、按需环回恢复以及 Poki 设置中的引导式 Cloudflare 中继设置。深入了解下面的所有细节。；主要变化；官方多语音真人语音\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.2",
+      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.2/Poki-external-0.5.2-2927.ipa",
+      "size": 140147067
     },
     {
       "name": "Erosion-CN",
