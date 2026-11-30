@@ -12,5 +12,6 @@
   "StikDebug/StikDebug@3.2.2": "更新：修复 Utsuro、Henge 和 MeloCafe 相关问题。",
   "coflyn/Mori@v4.6.1": "更新：支持将下载的图片和视频直接存入 iOS 相册，识别国内网盘分享链接中的提取码；修复 Bilibili 下载和输入框自动放大问题，优化历史记录及图库内存占用。",
   "Kianuni/Erosion-CN@v1.0.7": "更新：扩充淘宝、京东、大众点评、中国移动、腾讯视频、番茄小说及携程的开屏广告路径识别，补全对应应用名称。注意：iOS 27.3 beta 2 起漏洞已封堵；签名时需保留 App Group 权限。",
-  "JosssphZhou/poki@app-0.5.0-beta.1": "更新：重建实时语音，支持直接使用 ChatGPT 账号登录；加快手机操作，新增多应用结果卡。注意：本版本为测试版。"
+  "JosssphZhou/poki@app-0.5.0-beta.1": "更新：重建实时语音，支持直接使用 ChatGPT 账号登录；加快手机操作，新增多应用结果卡。注意：本版本为测试版。",
+  "LiveContainer/LiveContainer@3.8.0": "更新：新增存储管理和缓存清理、分享文件到容器应用，以及按应用设置多任务；优化 JIT 支持并修复兼容问题。注意：上游已将 3.8.0 标为过时，建议使用 nightly 测试版。"
 }
