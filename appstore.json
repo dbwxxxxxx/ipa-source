@@ -9,23 +9,23 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "右侧栏信息页重做。 打开对话时，右侧栏「信息」最上面是能看、能改的基本信息：标题（点它重命名）、用时、步骤、改动文件、tokens/秒 和上下文占用，每个数字点进对话详情对应的页签；接着是工作区、模型、思考深度、权限、计划模式、Agent 预设、主机和 DSH 版本，模型、思考深度、权限和计划模式可以直接改。下面按需出现进度、后台任务和子代理。对话详情有后台任务时多一个「后台」页签，顶栏状态行也会写出还在跑的后台任务数。；手机安装：只需下载 [dsh-go-1.5.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.5.0",
+      "localizedDescription": "手机安装：只需下载 [dsh-go-1.6.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。；⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.6.0",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "1.5.0",
+          "version": "1.6.0",
           "buildVersion": "1",
-          "date": "2026-11-29T19:30:15Z",
-          "localizedDescription": "右侧栏信息页重做。 打开对话时，右侧栏「信息」最上面是能看、能改的基本信息：标题（点它重命名）、用时、步骤、改动文件、tokens/秒 和上下文占用，每个数字点进对话详情对应的页签；接着是工作区、模型、思考深度、权限、计划模式、Agent 预设、主机和 DSH 版本，模型、思考深度、权限和计划模式可以直接改。下面按需出现进度、后台任务和子代理。对话详情有后台任务时多一个「后台」页签，顶栏状态行也会写出还在跑的后台任务数。；手机安装：只需下载 [dsh-go-1.5.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.5.0",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
-          "size": 134404222
+          "date": "2026-11-30T17:00:12Z",
+          "localizedDescription": "手机安装：只需下载 [dsh-go-1.6.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。；⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.6.0",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
+          "size": 136827035
         }
       ],
-      "version": "1.5.0",
-      "versionDate": "2026-11-29T19:30:15Z",
-      "versionDescription": "右侧栏信息页重做。 打开对话时，右侧栏「信息」最上面是能看、能改的基本信息：标题（点它重命名）、用时、步骤、改动文件、tokens/秒 和上下文占用，每个数字点进对话详情对应的页签；接着是工作区、模型、思考深度、权限、计划模式、Agent 预设、主机和 DSH 版本，模型、思考深度、权限和计划模式可以直接改。下面按需出现进度、后台任务和子代理。对话详情有后台任务时多一个「后台」页签，顶栏状态行也会写出还在跑的后台任务数。；手机安装：只需下载 [dsh-go-1.5.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.5.0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
-      "size": 134404222
+      "version": "1.6.0",
+      "versionDate": "2026-11-30T17:00:12Z",
+      "versionDescription": "手机安装：只需下载 [dsh-go-1.6.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。；⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.6.0",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
+      "size": 136827035
     },
     {
       "name": "Mori",
