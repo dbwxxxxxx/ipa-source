@@ -97,23 +97,23 @@
       "name": "S2Arm",
       "bundleIdentifier": "io.s2arm.games",
       "developerName": "jhaizhou-ops",
-      "localizedDescription": "这一版主修闪退和卡顿：0.6.11 起部分游戏开局或游玩中因音频处理闪退已修（音频回到 0.6.10 的处理方式）；部分大游戏在手机上因后台预热过多变卡已修；部分游戏全部现场编译时卡在标题前黑屏已修；游戏库文件夹不在时不再清空游戏库。；修复；修复 0.6.11 起部分游戏开局或游玩中因音频处理闪退：本版音频回到 0.6.10 的处理方式，0.6.11 里「卡顿后多出来的待播声音能排掉」这项改进也暂时撤回，修好后随后续版本回来。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.12",
+      "localizedDescription": "个别游戏的某些画面不再闪退：少数游戏里一种绘制方式会让 S2Arm 把它发错地方而崩溃，0.6.11 起会遇到。现在不再发错。这个崩溃我们没能在自己的设备上复现，更新后若还遇到，请发一份诊断。；这一版主要改存档和稳定性：放进存档位置的备份或其他文件，不再把当前存档换成旧的；写着色器缓存失败时的闪退已改；开 2 倍内部分辨率时部分游戏内存持续上涨已压住。从旧版更新后，以前玩过的场景第一次进入可能短暂卡顿；更新前存的即时存档，读回后在游戏里保存可能仍会被拒，请正常开始游戏、用游戏里的存档进度，再重新存一次即时存档。部分改动没有在真机上验过，遇到问题请发一份诊断。；修复\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.13",
       "iconURL": "https://avatars.githubusercontent.com/u/258432107?v=4",
       "versions": [
         {
-          "version": "0.6.12",
+          "version": "0.6.13",
           "buildVersion": "1",
-          "date": "2026-11-30T16:38:33Z",
-          "localizedDescription": "这一版主修闪退和卡顿：0.6.11 起部分游戏开局或游玩中因音频处理闪退已修（音频回到 0.6.10 的处理方式）；部分大游戏在手机上因后台预热过多变卡已修；部分游戏全部现场编译时卡在标题前黑屏已修；游戏库文件夹不在时不再清空游戏库。；修复；修复 0.6.11 起部分游戏开局或游玩中因音频处理闪退：本版音频回到 0.6.10 的处理方式，0.6.11 里「卡顿后多出来的待播声音能排掉」这项改进也暂时撤回，修好后随后续版本回来。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.12",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.12/S2Arm.ipa",
-          "size": 23412930
+          "date": "2026-12-01T19:17:47Z",
+          "localizedDescription": "个别游戏的某些画面不再闪退：少数游戏里一种绘制方式会让 S2Arm 把它发错地方而崩溃，0.6.11 起会遇到。现在不再发错。这个崩溃我们没能在自己的设备上复现，更新后若还遇到，请发一份诊断。；这一版主要改存档和稳定性：放进存档位置的备份或其他文件，不再把当前存档换成旧的；写着色器缓存失败时的闪退已改；开 2 倍内部分辨率时部分游戏内存持续上涨已压住。从旧版更新后，以前玩过的场景第一次进入可能短暂卡顿；更新前存的即时存档，读回后在游戏里保存可能仍会被拒，请正常开始游戏、用游戏里的存档进度，再重新存一次即时存档。部分改动没有在真机上验过，遇到问题请发一份诊断。；修复\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.13",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm.ipa",
+          "size": 23448798
         }
       ],
-      "version": "0.6.12",
-      "versionDate": "2026-11-30T16:38:33Z",
-      "versionDescription": "这一版主修闪退和卡顿：0.6.11 起部分游戏开局或游玩中因音频处理闪退已修（音频回到 0.6.10 的处理方式）；部分大游戏在手机上因后台预热过多变卡已修；部分游戏全部现场编译时卡在标题前黑屏已修；游戏库文件夹不在时不再清空游戏库。；修复；修复 0.6.11 起部分游戏开局或游玩中因音频处理闪退：本版音频回到 0.6.10 的处理方式，0.6.11 里「卡顿后多出来的待播声音能排掉」这项改进也暂时撤回，修好后随后续版本回来。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.12",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.12/S2Arm.ipa",
-      "size": 23412930
+      "version": "0.6.13",
+      "versionDate": "2026-12-01T19:17:47Z",
+      "versionDescription": "个别游戏的某些画面不再闪退：少数游戏里一种绘制方式会让 S2Arm 把它发错地方而崩溃，0.6.11 起会遇到。现在不再发错。这个崩溃我们没能在自己的设备上复现，更新后若还遇到，请发一份诊断。；这一版主要改存档和稳定性：放进存档位置的备份或其他文件，不再把当前存档换成旧的；写着色器缓存失败时的闪退已改；开 2 倍内部分辨率时部分游戏内存持续上涨已压住。从旧版更新后，以前玩过的场景第一次进入可能短暂卡顿；更新前存的即时存档，读回后在游戏里保存可能仍会被拒，请正常开始游戏、用游戏里的存档进度，再重新存一次即时存档。部分改动没有在真机上验过，遇到问题请发一份诊断。；修复\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.13",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm.ipa",
+      "size": 23448798
     },
     {
       "name": "poki",
