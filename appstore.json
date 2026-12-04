@@ -312,6 +312,28 @@
       "versionDescription": "更新：修复 Utsuro、Henge 和 MeloCafe 相关问题。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.2.2",
       "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
       "size": 16924687
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "localizedDescription": "新增；iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。；iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4",
+      "iconURL": "https://avatars.githubusercontent.com/u/124078485?v=4",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "buildVersion": "8",
+          "date": "2026-11-29T19:36:07Z",
+          "localizedDescription": "新增；iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。；iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
+          "size": 8940737
+        }
+      ],
+      "version": "0.1.4",
+      "versionDate": "2026-11-29T19:36:07Z",
+      "versionDescription": "新增；iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。；iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
+      "size": 8940737
     }
   ],
   "news": [],
