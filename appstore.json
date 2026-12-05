@@ -97,23 +97,23 @@
       "name": "S2Arm",
       "bundleIdentifier": "io.s2arm.games",
       "developerName": "jhaizhou-ops",
-      "localizedDescription": "个别游戏的某些画面不再闪退：少数游戏里一种绘制方式会让 S2Arm 把它发错地方而崩溃，0.6.11 起会遇到。现在不再发错。这个崩溃我们没能在自己的设备上复现，更新后若还遇到，请发一份诊断。；这一版主要改存档和稳定性：放进存档位置的备份或其他文件，不再把当前存档换成旧的；写着色器缓存失败时的闪退已改；开 2 倍内部分辨率时部分游戏内存持续上涨已压住。从旧版更新后，以前玩过的场景第一次进入可能短暂卡顿；更新前存的即时存档，读回后在游戏里保存可能仍会被拒，请正常开始游戏、用游戏里的存档进度，再重新存一次即时存档。部分改动没有在真机上验过，遇到问题请发一份诊断。；修复\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.13",
+      "localizedDescription": "这一版首次开放安卓（Beta，见下方「安卓」一节）；其余主要是：即时存档恢复更稳，0.6.13 已知的「同一次打开里第二次恢复失败」和「旧版出的包更新后第一次读档多等十几秒」都已修好；一批 Switch 2 游戏开局即退已修；0.6.11 起可编程混合让部分画面的 GPU 时间多出数倍，已根修；内存紧的设备更不容易被系统结束；Mac 加了游戏内金手指面板。有一部分修复没能在真机上复现或验证，下面逐条写明；遇到问题请发一份诊断。；安卓（Beta）；安卓版首次开放，标 Beta，欢迎开发者一起测试、一起完善。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.0",
       "iconURL": "https://avatars.githubusercontent.com/u/258432107?v=4",
       "versions": [
         {
-          "version": "0.6.13",
+          "version": "0.7.0",
           "buildVersion": "1",
-          "date": "2026-12-01T19:17:47Z",
-          "localizedDescription": "个别游戏的某些画面不再闪退：少数游戏里一种绘制方式会让 S2Arm 把它发错地方而崩溃，0.6.11 起会遇到。现在不再发错。这个崩溃我们没能在自己的设备上复现，更新后若还遇到，请发一份诊断。；这一版主要改存档和稳定性：放进存档位置的备份或其他文件，不再把当前存档换成旧的；写着色器缓存失败时的闪退已改；开 2 倍内部分辨率时部分游戏内存持续上涨已压住。从旧版更新后，以前玩过的场景第一次进入可能短暂卡顿；更新前存的即时存档，读回后在游戏里保存可能仍会被拒，请正常开始游戏、用游戏里的存档进度，再重新存一次即时存档。部分改动没有在真机上验过，遇到问题请发一份诊断。；修复\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.13",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm.ipa",
-          "size": 23448798
+          "date": "2026-12-05T07:32:29Z",
+          "localizedDescription": "这一版首次开放安卓（Beta，见下方「安卓」一节）；其余主要是：即时存档恢复更稳，0.6.13 已知的「同一次打开里第二次恢复失败」和「旧版出的包更新后第一次读档多等十几秒」都已修好；一批 Switch 2 游戏开局即退已修；0.6.11 起可编程混合让部分画面的 GPU 时间多出数倍，已根修；内存紧的设备更不容易被系统结束；Mac 加了游戏内金手指面板。有一部分修复没能在真机上复现或验证，下面逐条写明；遇到问题请发一份诊断。；安卓（Beta）；安卓版首次开放，标 Beta，欢迎开发者一起测试、一起完善。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.0",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm.ipa",
+          "size": 23553682
         }
       ],
-      "version": "0.6.13",
-      "versionDate": "2026-12-01T19:17:47Z",
-      "versionDescription": "个别游戏的某些画面不再闪退：少数游戏里一种绘制方式会让 S2Arm 把它发错地方而崩溃，0.6.11 起会遇到。现在不再发错。这个崩溃我们没能在自己的设备上复现，更新后若还遇到，请发一份诊断。；这一版主要改存档和稳定性：放进存档位置的备份或其他文件，不再把当前存档换成旧的；写着色器缓存失败时的闪退已改；开 2 倍内部分辨率时部分游戏内存持续上涨已压住。从旧版更新后，以前玩过的场景第一次进入可能短暂卡顿；更新前存的即时存档，读回后在游戏里保存可能仍会被拒，请正常开始游戏、用游戏里的存档进度，再重新存一次即时存档。部分改动没有在真机上验过，遇到问题请发一份诊断。；修复\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.6.13",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm.ipa",
-      "size": 23448798
+      "version": "0.7.0",
+      "versionDate": "2026-12-05T07:32:29Z",
+      "versionDescription": "这一版首次开放安卓（Beta，见下方「安卓」一节）；其余主要是：即时存档恢复更稳，0.6.13 已知的「同一次打开里第二次恢复失败」和「旧版出的包更新后第一次读档多等十几秒」都已修好；一批 Switch 2 游戏开局即退已修；0.6.11 起可编程混合让部分画面的 GPU 时间多出数倍，已根修；内存紧的设备更不容易被系统结束；Mac 加了游戏内金手指面板。有一部分修复没能在真机上复现或验证，下面逐条写明；遇到问题请发一份诊断。；安卓（Beta）；安卓版首次开放，标 Beta，欢迎开发者一起测试、一起完善。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.0",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm.ipa",
+      "size": 23553682
     },
     {
       "name": "poki",
@@ -317,23 +317,23 @@
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
-      "localizedDescription": "新增；iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。；iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4",
+      "localizedDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；0.1.5会有闪退问题，先用beta4过渡！；新增\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
       "iconURL": "https://avatars.githubusercontent.com/u/124078485?v=4",
       "versions": [
         {
-          "version": "0.1.4",
-          "buildVersion": "8",
-          "date": "2026-11-29T19:36:07Z",
-          "localizedDescription": "新增；iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。；iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
-          "size": 8940737
+          "version": "0.1.5",
+          "buildVersion": "202612041206",
+          "date": "2026-12-05T07:18:47Z",
+          "localizedDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；0.1.5会有闪退问题，先用beta4过渡！；新增\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
+          "size": 10058702
         }
       ],
-      "version": "0.1.4",
-      "versionDate": "2026-11-29T19:36:07Z",
-      "versionDescription": "新增；iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。；iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
-      "size": 8940737
+      "version": "0.1.5",
+      "versionDate": "2026-12-05T07:18:47Z",
+      "versionDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；0.1.5会有闪退问题，先用beta4过渡！；新增\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
+      "size": 10058702
     }
   ],
   "news": [],
