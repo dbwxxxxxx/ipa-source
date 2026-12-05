@@ -9,23 +9,23 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "手机安装：只需下载 [dsh-go-1.6.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。；⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.6.0",
+      "localizedDescription": "域名迁移至 chimneys.ai。 官网、分享页、创意工坊与自有下载更新源统一切换至 go.chimneys.ai 与 dl.chimneys.ai，同时保留旧版插件深链兼容。；手机安装：只需下载 [dsh-go-1.7.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "1.6.0",
+          "version": "1.7.0",
           "buildVersion": "1",
-          "date": "2026-11-30T17:00:12Z",
-          "localizedDescription": "手机安装：只需下载 [dsh-go-1.6.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。；⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.6.0",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
-          "size": 136827035
+          "date": "2026-12-05T17:22:01Z",
+          "localizedDescription": "域名迁移至 chimneys.ai。 官网、分享页、创意工坊与自有下载更新源统一切换至 go.chimneys.ai 与 dl.chimneys.ai，同时保留旧版插件深链兼容。；手机安装：只需下载 [dsh-go-1.7.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
+          "size": 137297465
         }
       ],
-      "version": "1.6.0",
-      "versionDate": "2026-11-30T17:00:12Z",
-      "versionDescription": "手机安装：只需下载 [dsh-go-1.6.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。；⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.6.0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
-      "size": 136827035
+      "version": "1.7.0",
+      "versionDate": "2026-12-05T17:22:01Z",
+      "versionDescription": "域名迁移至 chimneys.ai。 官网、分享页、创意工坊与自有下载更新源统一切换至 go.chimneys.ai 与 dl.chimneys.ai，同时保留旧版插件深链兼容。；手机安装：只需下载 [dsh-go-1.7.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
+      "size": 137297465
     },
     {
       "name": "Mori",
@@ -97,23 +97,23 @@
       "name": "S2Arm",
       "bundleIdentifier": "io.s2arm.games",
       "developerName": "jhaizhou-ops",
-      "localizedDescription": "这一版首次开放安卓（Beta，见下方「安卓」一节）；其余主要是：即时存档恢复更稳，0.6.13 已知的「同一次打开里第二次恢复失败」和「旧版出的包更新后第一次读档多等十几秒」都已修好；一批 Switch 2 游戏开局即退已修；0.6.11 起可编程混合让部分画面的 GPU 时间多出数倍，已根修；内存紧的设备更不容易被系统结束；Mac 加了游戏内金手指面板。有一部分修复没能在真机上复现或验证，下面逐条写明；遇到问题请发一份诊断。；安卓（Beta）；安卓版首次开放，标 Beta，欢迎开发者一起测试、一起完善。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.0",
+      "localizedDescription": "热修：0.7.0 起，iPhone / iPad / Mac 上部分游戏画面出现黑块或整屏黑，这一版修好。更新 S2Arm App 即可，已装好的游戏不用重新出包，也不用在电脑上点「更新这款」。；修复；iPhone / iPad / Mac：部分游戏画面黑块 / 黑屏（0.7.0 引入）：着色器里用来做混合的几个设置没设上，凡是这类画面（常见于 HDR 场景、后处理、部分 2D 精灵和界面）都画成实心黑块或整屏黑，声音和帧率正常。已在 3 款游戏上确认是同一个问题（#2253）；其中 2 款在 iPhone 上用 0.7.0 出的包、只换成这一版的 App 实测，画面恢复正常。Apple TV 同样受影响、同样修好。安卓走另一套图形路径，按代码判断不受影响（安卓上没有专门跑局验证）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.1",
       "iconURL": "https://avatars.githubusercontent.com/u/258432107?v=4",
       "versions": [
         {
-          "version": "0.7.0",
+          "version": "0.7.1",
           "buildVersion": "1",
-          "date": "2026-12-05T07:32:29Z",
-          "localizedDescription": "这一版首次开放安卓（Beta，见下方「安卓」一节）；其余主要是：即时存档恢复更稳，0.6.13 已知的「同一次打开里第二次恢复失败」和「旧版出的包更新后第一次读档多等十几秒」都已修好；一批 Switch 2 游戏开局即退已修；0.6.11 起可编程混合让部分画面的 GPU 时间多出数倍，已根修；内存紧的设备更不容易被系统结束；Mac 加了游戏内金手指面板。有一部分修复没能在真机上复现或验证，下面逐条写明；遇到问题请发一份诊断。；安卓（Beta）；安卓版首次开放，标 Beta，欢迎开发者一起测试、一起完善。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.0",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm.ipa",
-          "size": 23553682
+          "date": "2026-12-05T12:17:19Z",
+          "localizedDescription": "热修：0.7.0 起，iPhone / iPad / Mac 上部分游戏画面出现黑块或整屏黑，这一版修好。更新 S2Arm App 即可，已装好的游戏不用重新出包，也不用在电脑上点「更新这款」。；修复；iPhone / iPad / Mac：部分游戏画面黑块 / 黑屏（0.7.0 引入）：着色器里用来做混合的几个设置没设上，凡是这类画面（常见于 HDR 场景、后处理、部分 2D 精灵和界面）都画成实心黑块或整屏黑，声音和帧率正常。已在 3 款游戏上确认是同一个问题（#2253）；其中 2 款在 iPhone 上用 0.7.0 出的包、只换成这一版的 App 实测，画面恢复正常。Apple TV 同样受影响、同样修好。安卓走另一套图形路径，按代码判断不受影响（安卓上没有专门跑局验证）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.1",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm.ipa",
+          "size": 23555856
         }
       ],
-      "version": "0.7.0",
-      "versionDate": "2026-12-05T07:32:29Z",
-      "versionDescription": "这一版首次开放安卓（Beta，见下方「安卓」一节）；其余主要是：即时存档恢复更稳，0.6.13 已知的「同一次打开里第二次恢复失败」和「旧版出的包更新后第一次读档多等十几秒」都已修好；一批 Switch 2 游戏开局即退已修；0.6.11 起可编程混合让部分画面的 GPU 时间多出数倍，已根修；内存紧的设备更不容易被系统结束；Mac 加了游戏内金手指面板。有一部分修复没能在真机上复现或验证，下面逐条写明；遇到问题请发一份诊断。；安卓（Beta）；安卓版首次开放，标 Beta，欢迎开发者一起测试、一起完善。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.0",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm.ipa",
-      "size": 23553682
+      "version": "0.7.1",
+      "versionDate": "2026-12-05T12:17:19Z",
+      "versionDescription": "热修：0.7.0 起，iPhone / iPad / Mac 上部分游戏画面出现黑块或整屏黑，这一版修好。更新 S2Arm App 即可，已装好的游戏不用重新出包，也不用在电脑上点「更新这款」。；修复；iPhone / iPad / Mac：部分游戏画面黑块 / 黑屏（0.7.0 引入）：着色器里用来做混合的几个设置没设上，凡是这类画面（常见于 HDR 场景、后处理、部分 2D 精灵和界面）都画成实心黑块或整屏黑，声音和帧率正常。已在 3 款游戏上确认是同一个问题（#2253）；其中 2 款在 iPhone 上用 0.7.0 出的包、只换成这一版的 App 实测，画面恢复正常。Apple TV 同样受影响、同样修好。安卓走另一套图形路径，按代码判断不受影响（安卓上没有专门跑局验证）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.1",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm.ipa",
+      "size": 23555856
     },
     {
       "name": "poki",
@@ -317,23 +317,23 @@
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
-      "localizedDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；0.1.5会有闪退问题，先用beta4过渡！；新增\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
+      "localizedDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；新增；QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
       "iconURL": "https://avatars.githubusercontent.com/u/124078485?v=4",
       "versions": [
         {
           "version": "0.1.5",
-          "buildVersion": "202612041206",
-          "date": "2026-12-05T07:18:47Z",
-          "localizedDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；0.1.5会有闪退问题，先用beta4过渡！；新增\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
-          "size": 10058702
+          "buildVersion": "13",
+          "date": "2026-12-05T12:31:45Z",
+          "localizedDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；新增；QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
+          "size": 10058226
         }
       ],
       "version": "0.1.5",
-      "versionDate": "2026-12-05T07:18:47Z",
-      "versionDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；0.1.5会有闪退问题，先用beta4过渡！；新增\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
-      "size": 10058702
+      "versionDate": "2026-12-05T12:31:45Z",
+      "versionDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；新增；QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
+      "size": 10058226
     }
   ],
   "news": [],
