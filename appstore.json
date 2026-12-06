@@ -97,23 +97,23 @@
       "name": "S2Arm",
       "bundleIdentifier": "io.s2arm.games",
       "developerName": "jhaizhou-ops",
-      "localizedDescription": "热修：0.7.0 起，iPhone / iPad / Mac 上部分游戏画面出现黑块或整屏黑，这一版修好。更新 S2Arm App 即可，已装好的游戏不用重新出包，也不用在电脑上点「更新这款」。；修复；iPhone / iPad / Mac：部分游戏画面黑块 / 黑屏（0.7.0 引入）：着色器里用来做混合的几个设置没设上，凡是这类画面（常见于 HDR 场景、后处理、部分 2D 精灵和界面）都画成实心黑块或整屏黑，声音和帧率正常。已在 3 款游戏上确认是同一个问题（#2253）；其中 2 款在 iPhone 上用 0.7.0 出的包、只换成这一版的 App 实测，画面恢复正常。Apple TV 同样受影响、同样修好。安卓走另一套图形路径，按代码判断不受影响（安卓上没有专门跑局验证）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.1",
+      "localizedDescription": "注意；这一版主要是安卓：更多游戏能起来、出包和推送更顺、启动器里的安卓入口补齐；同时修了 iPhone / iPad / Mac 上几处画面和稳定性问题。安卓仍是 Beta。；更新提示：先更新 S2Arm App（iPhone / iPad / Mac / Apple TV 与安卓）。下面这几项是电脑端出包时生效的，已经装好的游戏要在电脑端对它点一次「更新这款」重新出包才生效：\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.2",
       "iconURL": "https://avatars.githubusercontent.com/u/258432107?v=4",
       "versions": [
         {
-          "version": "0.7.1",
+          "version": "0.7.2",
           "buildVersion": "1",
-          "date": "2026-12-05T12:17:19Z",
-          "localizedDescription": "热修：0.7.0 起，iPhone / iPad / Mac 上部分游戏画面出现黑块或整屏黑，这一版修好。更新 S2Arm App 即可，已装好的游戏不用重新出包，也不用在电脑上点「更新这款」。；修复；iPhone / iPad / Mac：部分游戏画面黑块 / 黑屏（0.7.0 引入）：着色器里用来做混合的几个设置没设上，凡是这类画面（常见于 HDR 场景、后处理、部分 2D 精灵和界面）都画成实心黑块或整屏黑，声音和帧率正常。已在 3 款游戏上确认是同一个问题（#2253）；其中 2 款在 iPhone 上用 0.7.0 出的包、只换成这一版的 App 实测，画面恢复正常。Apple TV 同样受影响、同样修好。安卓走另一套图形路径，按代码判断不受影响（安卓上没有专门跑局验证）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.1",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm.ipa",
-          "size": 23555856
+          "date": "2026-12-06T05:53:05Z",
+          "localizedDescription": "注意；这一版主要是安卓：更多游戏能起来、出包和推送更顺、启动器里的安卓入口补齐；同时修了 iPhone / iPad / Mac 上几处画面和稳定性问题。安卓仍是 Beta。；更新提示：先更新 S2Arm App（iPhone / iPad / Mac / Apple TV 与安卓）。下面这几项是电脑端出包时生效的，已经装好的游戏要在电脑端对它点一次「更新这款」重新出包才生效：\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.2",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/S2Arm.ipa",
+          "size": 23564576
         }
       ],
-      "version": "0.7.1",
-      "versionDate": "2026-12-05T12:17:19Z",
-      "versionDescription": "热修：0.7.0 起，iPhone / iPad / Mac 上部分游戏画面出现黑块或整屏黑，这一版修好。更新 S2Arm App 即可，已装好的游戏不用重新出包，也不用在电脑上点「更新这款」。；修复；iPhone / iPad / Mac：部分游戏画面黑块 / 黑屏（0.7.0 引入）：着色器里用来做混合的几个设置没设上，凡是这类画面（常见于 HDR 场景、后处理、部分 2D 精灵和界面）都画成实心黑块或整屏黑，声音和帧率正常。已在 3 款游戏上确认是同一个问题（#2253）；其中 2 款在 iPhone 上用 0.7.0 出的包、只换成这一版的 App 实测，画面恢复正常。Apple TV 同样受影响、同样修好。安卓走另一套图形路径，按代码判断不受影响（安卓上没有专门跑局验证）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.1",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm.ipa",
-      "size": 23555856
+      "version": "0.7.2",
+      "versionDate": "2026-12-06T05:53:05Z",
+      "versionDescription": "注意；这一版主要是安卓：更多游戏能起来、出包和推送更顺、启动器里的安卓入口补齐；同时修了 iPhone / iPad / Mac 上几处画面和稳定性问题。安卓仍是 Beta。；更新提示：先更新 S2Arm App（iPhone / iPad / Mac / Apple TV 与安卓）。下面这几项是电脑端出包时生效的，已经装好的游戏要在电脑端对它点一次「更新这款」重新出包才生效：\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.2",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/S2Arm.ipa",
+      "size": 23564576
     },
     {
       "name": "poki",
@@ -290,6 +290,28 @@
       "versionDescription": "更新：新增单指连续拖动路径，支持无签名构建 IPA。注意：Runner 是必需的自动化引擎，iCTRL 为可选辅助程序；安装需签名并挂载开发者磁盘映像。\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.16",
       "downloadURL": "https://github.com/OpenMinis/iCTRL/releases/download/v1.98.16/iCTRLUITests-Runner.ipa",
       "size": 1678644
+    },
+    {
+      "name": "WCDuoGlass",
+      "bundleIdentifier": "com.example.wcduoglass",
+      "developerName": "PIE-xu",
+      "localizedDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.0",
+      "iconURL": "https://avatars.githubusercontent.com/u/62323458?v=4",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-05T16:01:42Z",
+          "localizedDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.0",
+          "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.0/WCDuoGlass.ipa",
+          "size": 190846
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-05T16:01:42Z",
+      "versionDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.0",
+      "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.0/WCDuoGlass.ipa",
+      "size": 190846
     },
     {
       "name": "StikDebug",
