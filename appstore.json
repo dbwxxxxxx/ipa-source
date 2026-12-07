@@ -119,23 +119,23 @@
       "name": "poki",
       "bundleIdentifier": "nz.zheha.poki",
       "developerName": "JosssphZhou",
-      "localizedDescription": "欢迎来到 Poki 补丁 0.5.2！在此更新中，我们的重点是让与 Poki 的对话感觉更加自然和可预测，加强屏幕历史记录的隐私性，并平滑首次设置和远程连接。亮点包括官方多语音实时语音选择、Poki 需要呼叫时的交互式聊天问题卡、更严格的屏幕历史记录聊天控制、按需环回恢复以及 Poki 设置中的引导式 Cloudflare 中继设置。深入了解下面的所有细节。；主要变化；官方多语音真人语音\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.2",
+      "localizedDescription": "Screen Reader and JSON Parsing: Combined screen-reader labels now support spaces and Chinese separators (such as 最大容量 96%) while preserving field punctuation, and out-of-range JSON integers are safely ignored.\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.3",
       "iconURL": "https://avatars.githubusercontent.com/u/260232027?v=4",
       "versions": [
         {
-          "version": "0.5.2",
-          "buildVersion": "2927",
-          "date": "2026-11-29T12:00:10Z",
-          "localizedDescription": "欢迎来到 Poki 补丁 0.5.2！在此更新中，我们的重点是让与 Poki 的对话感觉更加自然和可预测，加强屏幕历史记录的隐私性，并平滑首次设置和远程连接。亮点包括官方多语音实时语音选择、Poki 需要呼叫时的交互式聊天问题卡、更严格的屏幕历史记录聊天控制、按需环回恢复以及 Poki 设置中的引导式 Cloudflare 中继设置。深入了解下面的所有细节。；主要变化；官方多语音真人语音\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.2",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.2/Poki-external-0.5.2-2927.ipa",
-          "size": 140147067
+          "version": "0.5.3",
+          "buildVersion": "2994",
+          "date": "2026-12-07T09:16:52Z",
+          "localizedDescription": "Screen Reader and JSON Parsing: Combined screen-reader labels now support spaces and Chinese separators (such as 最大容量 96%) while preserving field punctuation, and out-of-range JSON integers are safely ignored.\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.3",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
+          "size": 154916597
         }
       ],
-      "version": "0.5.2",
-      "versionDate": "2026-11-29T12:00:10Z",
-      "versionDescription": "欢迎来到 Poki 补丁 0.5.2！在此更新中，我们的重点是让与 Poki 的对话感觉更加自然和可预测，加强屏幕历史记录的隐私性，并平滑首次设置和远程连接。亮点包括官方多语音实时语音选择、Poki 需要呼叫时的交互式聊天问题卡、更严格的屏幕历史记录聊天控制、按需环回恢复以及 Poki 设置中的引导式 Cloudflare 中继设置。深入了解下面的所有细节。；主要变化；官方多语音真人语音\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.2",
-      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.2/Poki-external-0.5.2-2927.ipa",
-      "size": 140147067
+      "version": "0.5.3",
+      "versionDate": "2026-12-07T09:16:52Z",
+      "versionDescription": "Screen Reader and JSON Parsing: Combined screen-reader labels now support spaces and Chinese separators (such as 最大容量 96%) while preserving field punctuation, and out-of-range JSON integers are safely ignored.\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.3",
+      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
+      "size": 154916597
     },
     {
       "name": "Erosion-CN",
@@ -295,23 +295,23 @@
       "name": "WCDuoGlass",
       "bundleIdentifier": "com.example.wcduoglass",
       "developerName": "PIE-xu",
-      "localizedDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.0",
+      "localizedDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.2",
       "iconURL": "https://avatars.githubusercontent.com/u/62323458?v=4",
       "versions": [
         {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-12-05T16:01:42Z",
-          "localizedDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.0",
-          "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.0/WCDuoGlass-1.0.1.ipa",
-          "size": 186576
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-07T13:01:58Z",
+          "localizedDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.2",
+          "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
+          "size": 677731
         }
       ],
-      "version": "1.0",
-      "versionDate": "2026-12-05T16:01:42Z",
-      "versionDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.0",
-      "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.0/WCDuoGlass-1.0.1.ipa",
-      "size": 186576
+      "version": "1.0.2",
+      "versionDate": "2026-12-07T13:01:58Z",
+      "versionDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.2",
+      "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
+      "size": 677731
     },
     {
       "name": "StikDebug",
@@ -334,28 +334,6 @@
       "versionDescription": "更新：修复 Utsuro、Henge 和 MeloCafe 相关问题。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.2.2",
       "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
       "size": 16924687
-    },
-    {
-      "name": "Coda",
-      "bundleIdentifier": "wow.caicai.coda",
-      "developerName": "Wow-CaiCai",
-      "localizedDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；新增；QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
-      "iconURL": "https://avatars.githubusercontent.com/u/124078485?v=4",
-      "versions": [
-        {
-          "version": "0.1.5",
-          "buildVersion": "13",
-          "date": "2026-12-05T12:31:45Z",
-          "localizedDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；新增；QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
-          "size": 10058226
-        }
-      ],
-      "version": "0.1.5",
-      "versionDate": "2026-12-05T12:31:45Z",
-      "versionDescription": "设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。；新增；QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
-      "size": 10058226
     }
   ],
   "news": [],
