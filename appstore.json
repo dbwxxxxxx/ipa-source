@@ -94,25 +94,47 @@
       "size": 6774794
     },
     {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "localizedDescription": "新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置；优化：换启动图时可以从相册或「文件」选图；修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v1.0.4",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "12072001",
+          "date": "2026-12-07T12:02:59Z",
+          "localizedDescription": "新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置；优化：换启动图时可以从相册或「文件」选图；修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v1.0.4",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+          "size": 993354
+        }
+      ],
+      "version": "1.0.4",
+      "versionDate": "2026-12-07T12:02:59Z",
+      "versionDescription": "新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置；优化：换启动图时可以从相册或「文件」选图；修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v1.0.4",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+      "size": 993354
+    },
+    {
       "name": "S2Arm",
       "bundleIdentifier": "io.s2arm.games",
       "developerName": "jhaizhou-ops",
-      "localizedDescription": "这一版的重点是安卓手机上直接出包：不用电脑，在手机上选好游戏所在的文件夹就能出包、装上就玩。安卓 App 还加了长按删游戏、按款调音量和触控布局预设；同时修了 Windows 解包随机闪退、部分骁龙（Adreno 7xx）手机编译着色器闪退、安卓长时间编译被中止，以及一批画面、手柄、更新与签名问题。安卓仍是 Beta。安卓出包技术全部来自 nx2arm 作者 zFitness（@zFitness）的贡献，特别致谢！；新功能；安卓：手机上直接出包（Beta）：安卓出包技术全部来自 nx2arm 作者 zFitness（@zFitness）的贡献，特别致谢！在 S2Arm 安卓 App 里选择游戏所在的文件夹，App 直接读取原件出包，不再先整份拷贝，占用的空间和内存都更小。出包时保持亮屏，并提示部分手机切到后台会暂停、可一键去后台设置；出包用到的环境包带校验，下载不完整或版本不对会说清原因；失败时显示真实原因。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.3",
+      "localizedDescription": "这一版只修一个安卓问题：0.7.3 里安卓的声音明显落后画面。只需更新安卓 App，已装的游戏不用重新出包。安卓仍是 Beta。；修复；安卓：声音延迟回到 0.7.2 水平：0.7.3 起声音输出改成先走系统省电通道，延迟从约 111 ms 变成约 248 ms；现在改回先走低延迟通道，手机不支持时才退回省电通道。感谢 zFitness（@zFitness）和其他反馈这个问题的玩家（#2739）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4",
       "iconURL": "https://avatars.githubusercontent.com/u/258432107?v=4",
       "versions": [
         {
           "version": "0.7.3",
           "buildVersion": "1",
-          "date": "2026-12-08T03:24:33Z",
-          "localizedDescription": "这一版的重点是安卓手机上直接出包：不用电脑，在手机上选好游戏所在的文件夹就能出包、装上就玩。安卓 App 还加了长按删游戏、按款调音量和触控布局预设；同时修了 Windows 解包随机闪退、部分骁龙（Adreno 7xx）手机编译着色器闪退、安卓长时间编译被中止，以及一批画面、手柄、更新与签名问题。安卓仍是 Beta。安卓出包技术全部来自 nx2arm 作者 zFitness（@zFitness）的贡献，特别致谢！；新功能；安卓：手机上直接出包（Beta）：安卓出包技术全部来自 nx2arm 作者 zFitness（@zFitness）的贡献，特别致谢！在 S2Arm 安卓 App 里选择游戏所在的文件夹，App 直接读取原件出包，不再先整份拷贝，占用的空间和内存都更小。出包时保持亮屏，并提示部分手机切到后台会暂停、可一键去后台设置；出包用到的环境包带校验，下载不完整或版本不对会说清原因；失败时显示真实原因。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.3",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/S2Arm.ipa",
+          "date": "2026-12-08T10:04:32Z",
+          "localizedDescription": "这一版只修一个安卓问题：0.7.3 里安卓的声音明显落后画面。只需更新安卓 App，已装的游戏不用重新出包。安卓仍是 Beta。；修复；安卓：声音延迟回到 0.7.2 水平：0.7.3 起声音输出改成先走系统省电通道，延迟从约 111 ms 变成约 248 ms；现在改回先走低延迟通道，手机不支持时才退回省电通道。感谢 zFitness（@zFitness）和其他反馈这个问题的玩家（#2739）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
           "size": 23601346
         }
       ],
       "version": "0.7.3",
-      "versionDate": "2026-12-08T03:24:33Z",
-      "versionDescription": "这一版的重点是安卓手机上直接出包：不用电脑，在手机上选好游戏所在的文件夹就能出包、装上就玩。安卓 App 还加了长按删游戏、按款调音量和触控布局预设；同时修了 Windows 解包随机闪退、部分骁龙（Adreno 7xx）手机编译着色器闪退、安卓长时间编译被中止，以及一批画面、手柄、更新与签名问题。安卓仍是 Beta。安卓出包技术全部来自 nx2arm 作者 zFitness（@zFitness）的贡献，特别致谢！；新功能；安卓：手机上直接出包（Beta）：安卓出包技术全部来自 nx2arm 作者 zFitness（@zFitness）的贡献，特别致谢！在 S2Arm 安卓 App 里选择游戏所在的文件夹，App 直接读取原件出包，不再先整份拷贝，占用的空间和内存都更小。出包时保持亮屏，并提示部分手机切到后台会暂停、可一键去后台设置；出包用到的环境包带校验，下载不完整或版本不对会说清原因；失败时显示真实原因。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.3",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/S2Arm.ipa",
+      "versionDate": "2026-12-08T10:04:32Z",
+      "versionDescription": "这一版只修一个安卓问题：0.7.3 里安卓的声音明显落后画面。只需更新安卓 App，已装的游戏不用重新出包。安卓仍是 Beta。；修复；安卓：声音延迟回到 0.7.2 水平：0.7.3 起声音输出改成先走系统省电通道，延迟从约 111 ms 变成约 248 ms；现在改回先走低延迟通道，手机不支持时才退回省电通道。感谢 zFitness（@zFitness）和其他反馈这个问题的玩家（#2739）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
       "size": 23601346
     },
     {
