@@ -9,23 +9,23 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "域名迁移至 chimneys.ai。 官网、分享页、创意工坊与自有下载更新源统一切换至 go.chimneys.ai 与 dl.chimneys.ai，同时保留旧版插件深链兼容。；手机安装：只需下载 [dsh-go-1.7.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0",
+      "localizedDescription": "伙伴「门廊」：邻里、串门与明信片。 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 dshgo:// 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。；手机安装：只需下载 [dsh-go-1.8.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.0",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "1.7.0",
+          "version": "1.8.0",
           "buildVersion": "1",
-          "date": "2026-12-05T17:22:01Z",
-          "localizedDescription": "域名迁移至 chimneys.ai。 官网、分享页、创意工坊与自有下载更新源统一切换至 go.chimneys.ai 与 dl.chimneys.ai，同时保留旧版插件深链兼容。；手机安装：只需下载 [dsh-go-1.7.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
-          "size": 137297465
+          "date": "2026-12-09T17:41:43Z",
+          "localizedDescription": "伙伴「门廊」：邻里、串门与明信片。 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 dshgo:// 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。；手机安装：只需下载 [dsh-go-1.8.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.0",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
+          "size": 138657614
         }
       ],
-      "version": "1.7.0",
-      "versionDate": "2026-12-05T17:22:01Z",
-      "versionDescription": "域名迁移至 chimneys.ai。 官网、分享页、创意工坊与自有下载更新源统一切换至 go.chimneys.ai 与 dl.chimneys.ai，同时保留旧版插件深链兼容。；手机安装：只需下载 [dsh-go-1.7.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
-      "size": 137297465
+      "version": "1.8.0",
+      "versionDate": "2026-12-09T17:41:43Z",
+      "versionDescription": "伙伴「门廊」：邻里、串门与明信片。 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 dshgo:// 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。；手机安装：只需下载 [dsh-go-1.8.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.0",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
+      "size": 138657614
     },
     {
       "name": "Mori",
@@ -141,23 +141,23 @@
       "name": "poki",
       "bundleIdentifier": "nz.zheha.poki",
       "developerName": "JosssphZhou",
-      "localizedDescription": "Screen Reader and JSON Parsing: Combined screen-reader labels now support spaces and Chinese separators (such as 最大容量 96%) while preserving field punctuation, and out-of-range JSON integers are safely ignored.\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.3",
+      "localizedDescription": "Gemini Live 语音支持 8 种声音（Kore、Puck、Charon、Fenrir、Aoede、Leda、Zephyr、Orus）以及将对话与设备操作隔离的双层语音执行器（#940）。；版本 3043。Poki 设置 0.2.11。；在 Gemini 模型阵容中添加了 Gemini 4 Hydrogen 和 Gemini 4 Carbon，以最少的思考将 Gemini 语音执行默认为 Gemini 4 Hydrogen (#940)。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1",
       "iconURL": "https://avatars.githubusercontent.com/u/260232027?v=4",
       "versions": [
         {
-          "version": "0.5.3",
-          "buildVersion": "2994",
-          "date": "2026-12-07T09:16:52Z",
-          "localizedDescription": "Screen Reader and JSON Parsing: Combined screen-reader labels now support spaces and Chinese separators (such as 最大容量 96%) while preserving field punctuation, and out-of-range JSON integers are safely ignored.\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.3",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
-          "size": 154916597
+          "version": "0.5.4",
+          "buildVersion": "3043",
+          "date": "2026-12-09T14:52:07Z",
+          "localizedDescription": "Gemini Live 语音支持 8 种声音（Kore、Puck、Charon、Fenrir、Aoede、Leda、Zephyr、Orus）以及将对话与设备操作隔离的双层语音执行器（#940）。；版本 3043。Poki 设置 0.2.11。；在 Gemini 模型阵容中添加了 Gemini 4 Hydrogen 和 Gemini 4 Carbon，以最少的思考将 Gemini 语音执行默认为 Gemini 4 Hydrogen (#940)。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
+          "size": 155268802
         }
       ],
-      "version": "0.5.3",
-      "versionDate": "2026-12-07T09:16:52Z",
-      "versionDescription": "Screen Reader and JSON Parsing: Combined screen-reader labels now support spaces and Chinese separators (such as 最大容量 96%) while preserving field punctuation, and out-of-range JSON integers are safely ignored.\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.3",
-      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
-      "size": 154916597
+      "version": "0.5.4",
+      "versionDate": "2026-12-09T14:52:07Z",
+      "versionDescription": "Gemini Live 语音支持 8 种声音（Kore、Puck、Charon、Fenrir、Aoede、Leda、Zephyr、Orus）以及将对话与设备操作隔离的双层语音执行器（#940）。；版本 3043。Poki 设置 0.2.11。；在 Gemini 模型阵容中添加了 Gemini 4 Hydrogen 和 Gemini 4 Carbon，以最少的思考将 Gemini 语音执行默认为 Gemini 4 Hydrogen (#940)。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1",
+      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
+      "size": 155268802
     },
     {
       "name": "Erosion-CN",
