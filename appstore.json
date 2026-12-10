@@ -9,23 +9,23 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "伙伴「门廊」：邻里、串门与明信片。 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 dshgo:// 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。；手机安装：只需下载 [dsh-go-1.8.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.0",
+      "localizedDescription": "酒馆直接用 App 里配好的第三方模型。 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以选填 DeepSeek Key，也可以添加任意渠道。；手机安装：只需下载 [dsh-go-1.8.1-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.1",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "1.8.0",
+          "version": "1.8.1",
           "buildVersion": "1",
-          "date": "2026-12-09T17:41:43Z",
-          "localizedDescription": "伙伴「门廊」：邻里、串门与明信片。 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 dshgo:// 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。；手机安装：只需下载 [dsh-go-1.8.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.0",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
-          "size": 138657614
+          "date": "2026-12-10T01:14:53Z",
+          "localizedDescription": "酒馆直接用 App 里配好的第三方模型。 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以选填 DeepSeek Key，也可以添加任意渠道。；手机安装：只需下载 [dsh-go-1.8.1-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.1",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
+          "size": 138661208
         }
       ],
-      "version": "1.8.0",
-      "versionDate": "2026-12-09T17:41:43Z",
-      "versionDescription": "伙伴「门廊」：邻里、串门与明信片。 伙伴小屋新增「门廊」页签，可按名字与人设草拟外出名片并就地修改（Star 持有者附编号鲸屿印记），通过一次性结契码（二维码、口令或 dshgo:// 链接）添加邻居；选伴手礼与留言即可派她串门，回来后双方各收到一张明信片（可翻看对话、收进手账本、派她回访或只读逛 TA 的鲸屿），支持出门节奏、单邻每日上限与深潜隐身模式。跨设备信件基于本地 X25519 + Ed25519 身份与 Noise IK 盲信箱密封，外发自动遮蔽手机号、邮箱、链接与本地路径。；手机安装：只需下载 [dsh-go-1.8.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
-      "size": 138657614
+      "version": "1.8.1",
+      "versionDate": "2026-12-10T01:14:53Z",
+      "versionDescription": "酒馆直接用 App 里配好的第三方模型。 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以选填 DeepSeek Key，也可以添加任意渠道。；手机安装：只需下载 [dsh-go-1.8.1-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.1",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
+      "size": 138661208
     },
     {
       "name": "Mori",
@@ -339,23 +339,23 @@
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
-      "localizedDescription": "更新：修复 Utsuro、Henge 和 MeloCafe 相关问题。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.2.2",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
       "iconURL": "https://avatars.githubusercontent.com/u/311607461?v=4",
       "versions": [
         {
-          "version": "3.2.2",
+          "version": "3.3.0",
           "buildVersion": "1",
-          "date": "2026-11-08T22:05:57Z",
-          "localizedDescription": "更新：修复 Utsuro、Henge 和 MeloCafe 相关问题。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.2.2",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-          "size": 16924687
+          "date": "2026-12-10T01:26:49Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262
         }
       ],
-      "version": "3.2.2",
-      "versionDate": "2026-11-08T22:05:57Z",
-      "versionDescription": "更新：修复 Utsuro、Henge 和 MeloCafe 相关问题。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.2.2",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-      "size": 16924687
+      "version": "3.3.0",
+      "versionDate": "2026-12-10T01:26:49Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+      "size": 17353262
     }
   ],
   "news": [],
