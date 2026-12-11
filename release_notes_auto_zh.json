@@ -68,7 +68,19 @@
   "JosssphZhou/poki@app-0.5.4-beta.1": {
     "repo": "JosssphZhou/poki",
     "tag": "app-0.5.4-beta.1",
-    "body_sha256": "89f35be64ce141715d8d75f6cabc1a8f391d9284a888e7144f5e0f48c0da582e",
-    "summary": "Gemini Live 语音支持 8 种声音（Kore、Puck、Charon、Fenrir、Aoede、Leda、Zephyr、Orus）以及将对话与设备操作隔离的双层语音执行器（#940）。；版本 3043。Poki 设置 0.2.11。；在 Gemini 模型阵容中添加了 Gemini 4 Hydrogen 和 Gemini 4 Carbon，以最少的思考将 Gemini 语音执行默认为 Gemini 4 Hydrogen (#940)。"
+    "body_sha256": "dc67e23035af60527e786fe7b52bf1a9def0c84c19724ca6fe5c53f3bb5f6535",
+    "summary": "单步操作（打开应用程序、返回、主页、单次滑动）现在可立即完成，每步节省 3-5 秒，并且语音任务期间的图像传输减少 96%。；Poki 0.5.4 Beta 1 发行说明；Gemini 现场配音和模特"
+  },
+  "kolbicz/WQFiles@v0.9.51": {
+    "repo": "kolbicz/WQFiles",
+    "tag": "v0.9.51",
+    "body_sha256": "b7f433fb23b50027cab5eebb936d634fc0e6b3ee9b26560f6b61013802136f9a",
+    "summary": "> 要求：iOS 26.0 – 26.7.2，或 iOS 27.0 至 27.3 beta 1。 不支持：iOS 27.3 beta 2 及更高版本，其中 Apple 修补了 badquery。在 iOS 27.0.1、27.2.1、27.3 beta 1（经用户确认）和 26.7.1 上测试；请参阅[测试的设备](https://github.com/kolbicz/WQFiles#tested-devices)。；> 需求：一个保持App Group权限的侧载工具；请参阅自述文件中的[签名](https://github.com/kolbicz/WQFiles#signing-the-app-group)。；更糟糕的查询文件 0.9.51"
+  },
+  "StikDebug/StikDebug@3.3.0": {
+    "repo": "StikDebug/StikDebug",
+    "tag": "3.3.0",
+    "body_sha256": "6210d566c32e276bdfea0d2c45b22a7a8a8de83a95be4d56fce5b977574b68cb",
+    "summary": "迁移出 LocalDevVPN。注意：我们的替代应用程序已自行除名，并正在删除环回功能，对于在我们寻找其他行动方案时造成的打扰表示抱歉。；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。"
   }
 }
