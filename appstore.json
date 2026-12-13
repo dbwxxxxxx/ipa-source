@@ -163,45 +163,45 @@
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
-      "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.8",
+      "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9",
       "iconURL": "https://avatars.githubusercontent.com/u/354704145?v=4",
       "versions": [
         {
-          "version": "1.0.8",
-          "buildVersion": "33",
-          "date": "2026-11-28T02:48:12Z",
-          "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.8",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-          "size": 7081576
+          "version": "1.0.9",
+          "buildVersion": "34",
+          "date": "2026-12-12T13:21:44Z",
+          "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+          "size": 7088180
         }
       ],
-      "version": "1.0.8",
-      "versionDate": "2026-11-28T02:48:12Z",
-      "versionDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.8",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-      "size": 7081576
+      "version": "1.0.9",
+      "versionDate": "2026-12-12T13:21:44Z",
+      "versionDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+      "size": 7088180
     },
     {
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "> 要求：iOS 26.0 – 26.7.2，或 iOS 27.0 至 27.3 beta 1。 不支持：iOS 27.3 beta 2 及更高版本，其中 Apple 修补了 badquery。在 iOS 27.0.1、27.2.1、27.3 beta 1（经用户确认）和 26.7.1 上测试；请参阅[测试的设备](https://github.com/kolbicz/WQFiles#tested-devices)。；> 需求：一个保持App Group权限的侧载工具；请参阅自述文件中的[签名](https://github.com/kolbicz/WQFiles#signing-the-app-group)。；更糟糕的查询文件 0.9.51\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.51",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.51",
-          "buildVersion": "125",
-          "date": "2026-12-10T17:56:22Z",
-          "localizedDescription": "> 要求：iOS 26.0 – 26.7.2，或 iOS 27.0 至 27.3 beta 1。 不支持：iOS 27.3 beta 2 及更高版本，其中 Apple 修补了 badquery。在 iOS 27.0.1、27.2.1、27.3 beta 1（经用户确认）和 26.7.1 上测试；请参阅[测试的设备](https://github.com/kolbicz/WQFiles#tested-devices)。；> 需求：一个保持App Group权限的侧载工具；请参阅自述文件中的[签名](https://github.com/kolbicz/WQFiles#signing-the-app-group)。；更糟糕的查询文件 0.9.51\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.51",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-          "size": 3678660
+          "version": "0.9.63",
+          "buildVersion": "135",
+          "date": "2026-12-12T20:11:37Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+          "size": 3775340
         }
       ],
-      "version": "0.9.51",
-      "versionDate": "2026-12-10T17:56:22Z",
-      "versionDescription": "> 要求：iOS 26.0 – 26.7.2，或 iOS 27.0 至 27.3 beta 1。 不支持：iOS 27.3 beta 2 及更高版本，其中 Apple 修补了 badquery。在 iOS 27.0.1、27.2.1、27.3 beta 1（经用户确认）和 26.7.1 上测试；请参阅[测试的设备](https://github.com/kolbicz/WQFiles#tested-devices)。；> 需求：一个保持App Group权限的侧载工具；请参阅自述文件中的[签名](https://github.com/kolbicz/WQFiles#signing-the-app-group)。；更糟糕的查询文件 0.9.51\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.51",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-      "size": 3678660
+      "version": "0.9.63",
+      "versionDate": "2026-12-12T20:11:37Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+      "size": 3775340
     },
     {
       "name": "crossdesk",
@@ -361,23 +361,45 @@
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
-      "localizedDescription": "迁移出 LocalDevVPN。注意：我们的替代应用程序已自行除名，并正在删除环回功能，对于在我们寻找其他行动方案时造成的打扰表示抱歉。；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
       "iconURL": "https://avatars.githubusercontent.com/u/311607461?v=4",
       "versions": [
         {
           "version": "3.3.0",
           "buildVersion": "1",
           "date": "2026-12-10T01:26:49Z",
-          "localizedDescription": "迁移出 LocalDevVPN。注意：我们的替代应用程序已自行除名，并正在删除环回功能，对于在我们寻找其他行动方案时造成的打扰表示抱歉。；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
           "size": 17353262
         }
       ],
       "version": "3.3.0",
       "versionDate": "2026-12-10T01:26:49Z",
-      "versionDescription": "迁移出 LocalDevVPN。注意：我们的替代应用程序已自行除名，并正在删除环回功能，对于在我们寻找其他行动方案时造成的打扰表示抱歉。；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
       "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
       "size": 17353262
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "localizedDescription": "新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。；新增；iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.6",
+      "iconURL": "https://avatars.githubusercontent.com/u/124078485?v=4",
+      "versions": [
+        {
+          "version": "0.1.6",
+          "buildVersion": "101",
+          "date": "2026-12-12T19:46:02Z",
+          "localizedDescription": "新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。；新增；iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.6",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+          "size": 11041413
+        }
+      ],
+      "version": "0.1.6",
+      "versionDate": "2026-12-12T19:46:02Z",
+      "versionDescription": "新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。；新增；iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.6",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+      "size": 11041413
     }
   ],
   "news": [],
