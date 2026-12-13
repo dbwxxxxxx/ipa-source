@@ -9,23 +9,23 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "这一版迎来重磅升级：伙伴串门现在支持跨手机真实对聊并写进各自记忆，还带来「精简模式」、纸面鲸屿分享卡片、双源插件市场与双列创意工坊改版、对话轨迹直跳轮次、轻点消息查看时间以及官方渠道安全提示。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，让更多人发现它！；手机安装：只需下载 [dsh-go-1.8.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.2",
+      "localizedDescription": "内置引擎全面升级至 DSH 0.3.0-rc.1。 Android、iOS 与鸿蒙三端引擎均升级至 DSH 0.3.0-rc.1（Android 运行时同步升级 Node.js 24.22.3 与 Termux proot 5.1.107.105），完整支持 0.3 协议与 150 项官方插槽目录，同时保持对 0.2.x 旧版远程主机的向下兼容；生图生视频插件同步升级至 @ccch1mneyyy/dsh-media@0.3.3，鸿蒙本机命令行工具（sort、head、tail、rg、git、wc 等）兼容度进一步提升。；手机安装：只需下载 [dsh-go-1.9.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.0",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "1.8.2",
+          "version": "1.9.0",
           "buildVersion": "1",
-          "date": "2026-12-10T17:53:03Z",
-          "localizedDescription": "这一版迎来重磅升级：伙伴串门现在支持跨手机真实对聊并写进各自记忆，还带来「精简模式」、纸面鲸屿分享卡片、双源插件市场与双列创意工坊改版、对话轨迹直跳轮次、轻点消息查看时间以及官方渠道安全提示。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，让更多人发现它！；手机安装：只需下载 [dsh-go-1.8.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.2",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa",
-          "size": 139341970
+          "date": "2026-12-13T13:04:37Z",
+          "localizedDescription": "内置引擎全面升级至 DSH 0.3.0-rc.1。 Android、iOS 与鸿蒙三端引擎均升级至 DSH 0.3.0-rc.1（Android 运行时同步升级 Node.js 24.22.3 与 Termux proot 5.1.107.105），完整支持 0.3 协议与 150 项官方插槽目录，同时保持对 0.2.x 旧版远程主机的向下兼容；生图生视频插件同步升级至 @ccch1mneyyy/dsh-media@0.3.3，鸿蒙本机命令行工具（sort、head、tail、rg、git、wc 等）兼容度进一步提升。；手机安装：只需下载 [dsh-go-1.9.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.0",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
+          "size": 163855681
         }
       ],
-      "version": "1.8.2",
-      "versionDate": "2026-12-10T17:53:03Z",
-      "versionDescription": "这一版迎来重磅升级：伙伴串门现在支持跨手机真实对聊并写进各自记忆，还带来「精简模式」、纸面鲸屿分享卡片、双源插件市场与双列创意工坊改版、对话轨迹直跳轮次、轻点消息查看时间以及官方渠道安全提示。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，让更多人发现它！；手机安装：只需下载 [dsh-go-1.8.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk)。；update.json、SHA256SUMS 和增量包 .dshdelta 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.2",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa",
-      "size": 139341970
+      "version": "1.9.0",
+      "versionDate": "2026-12-13T13:04:37Z",
+      "versionDescription": "内置引擎全面升级至 DSH 0.3.0-rc.1。 Android、iOS 与鸿蒙三端引擎均升级至 DSH 0.3.0-rc.1（Android 运行时同步升级 Node.js 24.22.3 与 Termux proot 5.1.107.105），完整支持 0.3 协议与 150 项官方插槽目录，同时保持对 0.2.x 旧版远程主机的向下兼容；生图生视频插件同步升级至 @ccch1mneyyy/dsh-media@0.3.3，鸿蒙本机命令行工具（sort、head、tail、rg、git、wc 等）兼容度进一步提升。；手机安装：只需下载 [dsh-go-1.9.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.0",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
+      "size": 163855681
     },
     {
       "name": "Mori",
@@ -119,23 +119,23 @@
       "name": "S2Arm",
       "bundleIdentifier": "io.s2arm.games",
       "developerName": "jhaizhou-ops",
-      "localizedDescription": "这一版只修一个安卓问题：0.7.3 里安卓的声音明显落后画面。只需更新安卓 App，已装的游戏不用重新出包。安卓仍是 Beta。；修复；安卓：声音延迟回到 0.7.2 水平：0.7.3 起声音输出改成先走系统省电通道，延迟从约 111 ms 变成约 248 ms；现在改回先走低延迟通道，手机不支持时才退回省电通道。感谢 zFitness（@zFitness）和其他反馈这个问题的玩家（#2739）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4",
+      "localizedDescription": "Linux 电脑出包：在发布页下载 Linux 版 AppImage，加上可执行权限后直接运行。；iPhone 上直接出包和 Linux 电脑出包（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。；入口在哪\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.1",
       "iconURL": "https://avatars.githubusercontent.com/u/258432107?v=4",
       "versions": [
         {
-          "version": "0.7.3",
+          "version": "0.8.1",
           "buildVersion": "1",
-          "date": "2026-12-08T10:04:32Z",
-          "localizedDescription": "这一版只修一个安卓问题：0.7.3 里安卓的声音明显落后画面。只需更新安卓 App，已装的游戏不用重新出包。安卓仍是 Beta。；修复；安卓：声音延迟回到 0.7.2 水平：0.7.3 起声音输出改成先走系统省电通道，延迟从约 111 ms 变成约 248 ms；现在改回先走低延迟通道，手机不支持时才退回省电通道。感谢 zFitness（@zFitness）和其他反馈这个问题的玩家（#2739）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
-          "size": 23601346
+          "date": "2026-12-13T12:15:39Z",
+          "localizedDescription": "Linux 电脑出包：在发布页下载 Linux 版 AppImage，加上可执行权限后直接运行。；iPhone 上直接出包和 Linux 电脑出包（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。；入口在哪\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.1",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
+          "size": 75449277
         }
       ],
-      "version": "0.7.3",
-      "versionDate": "2026-12-08T10:04:32Z",
-      "versionDescription": "这一版只修一个安卓问题：0.7.3 里安卓的声音明显落后画面。只需更新安卓 App，已装的游戏不用重新出包。安卓仍是 Beta。；修复；安卓：声音延迟回到 0.7.2 水平：0.7.3 起声音输出改成先走系统省电通道，延迟从约 111 ms 变成约 248 ms；现在改回先走低延迟通道，手机不支持时才退回省电通道。感谢 zFitness（@zFitness）和其他反馈这个问题的玩家（#2739）。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
-      "size": 23601346
+      "version": "0.8.1",
+      "versionDate": "2026-12-13T12:15:39Z",
+      "versionDescription": "Linux 电脑出包：在发布页下载 Linux 版 AppImage，加上可执行权限后直接运行。；iPhone 上直接出包和 Linux 电脑出包（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。；入口在哪\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.1",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
+      "size": 75449277
     },
     {
       "name": "poki",
@@ -185,23 +185,23 @@
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.63",
-          "buildVersion": "135",
-          "date": "2026-12-12T20:11:37Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-          "size": 3775340
+          "version": "0.9.70",
+          "buildVersion": "136",
+          "date": "2026-12-13T15:33:27Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
+          "size": 3890990
         }
       ],
-      "version": "0.9.63",
-      "versionDate": "2026-12-12T20:11:37Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-      "size": 3775340
+      "version": "0.9.70",
+      "versionDate": "2026-12-13T15:33:27Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
+      "size": 3890990
     },
     {
       "name": "crossdesk",
