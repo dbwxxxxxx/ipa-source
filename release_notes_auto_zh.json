@@ -80,7 +80,13 @@
   "StikDebug/StikDebug@3.3.0": {
     "repo": "StikDebug/StikDebug",
     "tag": "3.3.0",
-    "body_sha256": "6210d566c32e276bdfea0d2c45b22a7a8a8de83a95be4d56fce5b977574b68cb",
-    "summary": "迁移出 LocalDevVPN。注意：我们的替代应用程序已自行除名，并正在删除环回功能，对于在我们寻找其他行动方案时造成的打扰表示抱歉。；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。"
+    "body_sha256": "e7a485d2640edc3ac467f7b1c6d571f64445ba9e8f9620881e621de79c756a6c",
+    "summary": "从 LocalDevVPN 迁移到单盒 MT。注意：sing-box 删除了它们的环回功能，很抱歉在我们寻找其他行动方案时打扰了您。仍然存在环回，但我们不想引起人们的注意并给它们命名或任何东西；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。"
+  },
+  "kolbicz/WQFiles@v0.9.71": {
+    "repo": "kolbicz/WQFiles",
+    "tag": "v0.9.71",
+    "body_sha256": "ecd7830c532dcf218668ecb1a179ca8498ae8bc9d198985b0c31b322afbf4b7e",
+    "summary": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；修复了 iOS 15 上的 hotd0g（0.9.70 损坏）。"
   }
 }

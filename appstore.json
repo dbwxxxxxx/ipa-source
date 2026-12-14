@@ -9,23 +9,23 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "内置引擎全面升级至 DSH 0.3.0-rc.1。 Android、iOS 与鸿蒙三端引擎均升级至 DSH 0.3.0-rc.1（Android 运行时同步升级 Node.js 24.22.3 与 Termux proot 5.1.107.105），完整支持 0.3 协议与 150 项官方插槽目录，同时保持对 0.2.x 旧版远程主机的向下兼容；生图生视频插件同步升级至 @ccch1mneyyy/dsh-media@0.3.3，鸿蒙本机命令行工具（sort、head、tail、rg、git、wc 等）兼容度进一步提升。；手机安装：只需下载 [dsh-go-1.9.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.0",
+      "localizedDescription": "升级后引擎卡在残留锁上的剩余情况。 手机重启后进程号被别的程序复用、以及 DSH 0.2.2 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。；手机安装：只需下载 [dsh-go-1.9.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.2",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "1.9.0",
+          "version": "1.9.2",
           "buildVersion": "1",
-          "date": "2026-12-13T13:04:37Z",
-          "localizedDescription": "内置引擎全面升级至 DSH 0.3.0-rc.1。 Android、iOS 与鸿蒙三端引擎均升级至 DSH 0.3.0-rc.1（Android 运行时同步升级 Node.js 24.22.3 与 Termux proot 5.1.107.105），完整支持 0.3 协议与 150 项官方插槽目录，同时保持对 0.2.x 旧版远程主机的向下兼容；生图生视频插件同步升级至 @ccch1mneyyy/dsh-media@0.3.3，鸿蒙本机命令行工具（sort、head、tail、rg、git、wc 等）兼容度进一步提升。；手机安装：只需下载 [dsh-go-1.9.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.0",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
-          "size": 163855681
+          "date": "2026-12-13T19:56:03Z",
+          "localizedDescription": "升级后引擎卡在残留锁上的剩余情况。 手机重启后进程号被别的程序复用、以及 DSH 0.2.2 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。；手机安装：只需下载 [dsh-go-1.9.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.2",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+          "size": 159356049
         }
       ],
-      "version": "1.9.0",
-      "versionDate": "2026-12-13T13:04:37Z",
-      "versionDescription": "内置引擎全面升级至 DSH 0.3.0-rc.1。 Android、iOS 与鸿蒙三端引擎均升级至 DSH 0.3.0-rc.1（Android 运行时同步升级 Node.js 24.22.3 与 Termux proot 5.1.107.105），完整支持 0.3 协议与 150 项官方插槽目录，同时保持对 0.2.x 旧版远程主机的向下兼容；生图生视频插件同步升级至 @ccch1mneyyy/dsh-media@0.3.3，鸿蒙本机命令行工具（sort、head、tail、rg、git、wc 等）兼容度进一步提升。；手机安装：只需下载 [dsh-go-1.9.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
-      "size": 163855681
+      "version": "1.9.2",
+      "versionDate": "2026-12-13T19:56:03Z",
+      "versionDescription": "升级后引擎卡在残留锁上的剩余情况。 手机重启后进程号被别的程序复用、以及 DSH 0.2.2 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。；手机安装：只需下载 [dsh-go-1.9.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.2",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+      "size": 159356049
     },
     {
       "name": "Mori",
@@ -119,23 +119,23 @@
       "name": "S2Arm",
       "bundleIdentifier": "io.s2arm.games",
       "developerName": "jhaizhou-ops",
-      "localizedDescription": "Linux 电脑出包：在发布页下载 Linux 版 AppImage，加上可执行权限后直接运行。；iPhone 上直接出包和 Linux 电脑出包（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。；入口在哪\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.1",
+      "localizedDescription": "热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。；升级须知；用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。安卓包不会自动提示，请重新出一次包。 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3",
       "iconURL": "https://avatars.githubusercontent.com/u/258432107?v=4",
       "versions": [
         {
-          "version": "0.8.1",
+          "version": "0.8.3",
           "buildVersion": "1",
-          "date": "2026-12-13T12:15:39Z",
-          "localizedDescription": "Linux 电脑出包：在发布页下载 Linux 版 AppImage，加上可执行权限后直接运行。；iPhone 上直接出包和 Linux 电脑出包（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。；入口在哪\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.1",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
-          "size": 75449277
+          "date": "2026-12-14T04:29:05Z",
+          "localizedDescription": "热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。；升级须知；用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。安卓包不会自动提示，请重新出一次包。 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+          "size": 75903170
         }
       ],
-      "version": "0.8.1",
-      "versionDate": "2026-12-13T12:15:39Z",
-      "versionDescription": "Linux 电脑出包：在发布页下载 Linux 版 AppImage，加上可执行权限后直接运行。；iPhone 上直接出包和 Linux 电脑出包（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。；入口在哪\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.1",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
-      "size": 75449277
+      "version": "0.8.3",
+      "versionDate": "2026-12-14T04:29:05Z",
+      "versionDescription": "热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。；升级须知；用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。安卓包不会自动提示，请重新出一次包。 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+      "size": 75903170
     },
     {
       "name": "poki",
@@ -185,23 +185,23 @@
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70",
+      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；修复了 iOS 15 上的 hotd0g（0.9.70 损坏）。\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.71",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.70",
-          "buildVersion": "136",
-          "date": "2026-12-13T15:33:27Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
-          "size": 3890990
+          "version": "0.9.71",
+          "buildVersion": "137",
+          "date": "2026-12-13T16:35:50Z",
+          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；修复了 iOS 15 上的 hotd0g（0.9.70 损坏）。\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.71",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+          "size": 3893984
         }
       ],
-      "version": "0.9.70",
-      "versionDate": "2026-12-13T15:33:27Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
-      "size": 3890990
+      "version": "0.9.71",
+      "versionDate": "2026-12-13T16:35:50Z",
+      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；修复了 iOS 15 上的 hotd0g（0.9.70 损坏）。\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.71",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+      "size": 3893984
     },
     {
       "name": "crossdesk",
@@ -361,21 +361,21 @@
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+      "localizedDescription": "从 LocalDevVPN 迁移到单盒 MT。注意：sing-box 删除了它们的环回功能，很抱歉在我们寻找其他行动方案时打扰了您。仍然存在环回，但我们不想引起人们的注意并给它们命名或任何东西；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
       "iconURL": "https://avatars.githubusercontent.com/u/311607461?v=4",
       "versions": [
         {
           "version": "3.3.0",
           "buildVersion": "1",
           "date": "2026-12-10T01:26:49Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+          "localizedDescription": "从 LocalDevVPN 迁移到单盒 MT。注意：sing-box 删除了它们的环回功能，很抱歉在我们寻找其他行动方案时打扰了您。仍然存在环回，但我们不想引起人们的注意并给它们命名或任何东西；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
           "size": 17353262
         }
       ],
       "version": "3.3.0",
       "versionDate": "2026-12-10T01:26:49Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+      "versionDescription": "从 LocalDevVPN 迁移到单盒 MT。注意：sing-box 删除了它们的环回功能，很抱歉在我们寻找其他行动方案时打扰了您。仍然存在环回，但我们不想引起人们的注意并给它们命名或任何东西；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
       "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
       "size": 17353262
     },
@@ -383,23 +383,23 @@
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
-      "localizedDescription": "新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。；新增；iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.6",
+      "localizedDescription": "Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。；新增；登录窗口支持「短信验证码」与「网页登录」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.7",
       "iconURL": "https://avatars.githubusercontent.com/u/124078485?v=4",
       "versions": [
         {
-          "version": "0.1.6",
-          "buildVersion": "101",
-          "date": "2026-12-12T19:46:02Z",
-          "localizedDescription": "新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。；新增；iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.6",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
-          "size": 11041413
+          "version": "0.1.7",
+          "buildVersion": "102",
+          "date": "2026-12-14T03:56:52Z",
+          "localizedDescription": "Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。；新增；登录窗口支持「短信验证码」与「网页登录」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.7",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583
         }
       ],
-      "version": "0.1.6",
-      "versionDate": "2026-12-12T19:46:02Z",
-      "versionDescription": "新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。；新增；iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.6",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
-      "size": 11041413
+      "version": "0.1.7",
+      "versionDate": "2026-12-14T03:56:52Z",
+      "versionDescription": "Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。；新增；登录窗口支持「短信验证码」与「网页登录」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.7",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+      "size": 11253583
     }
   ],
   "news": [],
