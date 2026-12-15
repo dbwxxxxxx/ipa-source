@@ -160,6 +160,28 @@
       "size": 155268802
     },
     {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "localizedDescription": "> 升级提示：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。；核心功能与体验升级；TV 直播 OSD 遥控器全可达 & 高对比焦框\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.20",
+      "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
+      "versions": [
+        {
+          "version": "1.0.20",
+          "buildVersion": "21",
+          "date": "2026-12-12T08:46:44Z",
+          "localizedDescription": "> 升级提示：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。；核心功能与体验升级；TV 直播 OSD 遥控器全可达 & 高对比焦框\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.20",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.20/CupO-X-v1.0.20-ios-unsigned.ipa",
+          "size": 16440812
+        }
+      ],
+      "version": "1.0.20",
+      "versionDate": "2026-12-12T08:46:44Z",
+      "versionDescription": "> 升级提示：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。；核心功能与体验升级；TV 直播 OSD 遥控器全可达 & 高对比焦框\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.20",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.20/CupO-X-v1.0.20-ios-unsigned.ipa",
+      "size": 16440812
+    },
+    {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
@@ -185,45 +207,45 @@
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；修复了 iOS 15 上的 hotd0g（0.9.70 损坏）。\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.71",
+      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；缓存清理器再次在 iOS 15 上运行，每个文件夹屏幕上都有一个“主页”按钮，“转到路径”会记住您的路径，“排除”在第一次点击时生效，并且许多保留为英语的对话框现在都已翻译。新安装从 Flow 开始。\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.72",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.71",
-          "buildVersion": "137",
-          "date": "2026-12-13T16:35:50Z",
-          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；修复了 iOS 15 上的 hotd0g（0.9.70 损坏）。\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.71",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-          "size": 3893984
+          "version": "0.9.72",
+          "buildVersion": "138",
+          "date": "2026-12-14T12:59:46Z",
+          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；缓存清理器再次在 iOS 15 上运行，每个文件夹屏幕上都有一个“主页”按钮，“转到路径”会记住您的路径，“排除”在第一次点击时生效，并且许多保留为英语的对话框现在都已翻译。新安装从 Flow 开始。\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.72",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "size": 3983302
         }
       ],
-      "version": "0.9.71",
-      "versionDate": "2026-12-13T16:35:50Z",
-      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；修复了 iOS 15 上的 hotd0g（0.9.70 损坏）。\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.71",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-      "size": 3893984
+      "version": "0.9.72",
+      "versionDate": "2026-12-14T12:59:46Z",
+      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；缓存清理器再次在 iOS 15 上运行，每个文件夹屏幕上都有一个“主页”按钮，“转到路径”会记住您的路径，“排除”在第一次点击时生效，并且许多保留为英语的对话框现在都已翻译。新安装从 Flow 开始。\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.72",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+      "size": 3983302
     },
     {
       "name": "crossdesk",
       "bundleIdentifier": "com.chunkdash.crossdesk",
       "developerName": "kunkundi",
-      "localizedDescription": "临时密码邀请 在被控电脑的「本桌面」中选择「临时密码」，设置有效期和可连接次数，生成密码后点「复制邀请」。对方可在桌面端用这份邀请连接，无需知道固定密码。邀请到期、用完或被撤销后，已建立的会话可以继续。通过设备 ID 邀请需要信令服务支持，IP 直连邀请由被控电脑本机验证。；新增功能与改进；桌面连接与会话\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.10-20261211",
+      "localizedDescription": "Windows 切换音频输出 被控电脑在扬声器和耳机之间切换默认输出时，控制端仍能听到声音。开启「仅在控制端播放音频」后，新的默认播放设备也会保持静音。；1.7.11-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.11-2-20261215",
       "iconURL": "https://avatars.githubusercontent.com/u/29698109?v=4",
       "versions": [
         {
-          "version": "1.7.10",
-          "buildVersion": "10",
-          "date": "2026-12-10T21:46:11Z",
-          "localizedDescription": "临时密码邀请 在被控电脑的「本桌面」中选择「临时密码」，设置有效期和可连接次数，生成密码后点「复制邀请」。对方可在桌面端用这份邀请连接，无需知道固定密码。邀请到期、用完或被撤销后，已建立的会话可以继续。通过设备 ID 邀请需要信令服务支持，IP 直连邀请由被控电脑本机验证。；新增功能与改进；桌面连接与会话\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.10-20261211",
-          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.10-20261211/crossdesk-ios-arm64-unsigned-v1.7.10-20261211.ipa",
-          "size": 10209013
+          "version": "1.7.11",
+          "buildVersion": "11",
+          "date": "2026-12-14T20:35:54Z",
+          "localizedDescription": "Windows 切换音频输出 被控电脑在扬声器和耳机之间切换默认输出时，控制端仍能听到声音。开启「仅在控制端播放音频」后，新的默认播放设备也会保持静音。；1.7.11-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.11-2-20261215",
+          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.11-2-20261215/crossdesk-ios-arm64-unsigned-v1.7.11-2-20261215.ipa",
+          "size": 10541595
         }
       ],
-      "version": "1.7.10",
-      "versionDate": "2026-12-10T21:46:11Z",
-      "versionDescription": "临时密码邀请 在被控电脑的「本桌面」中选择「临时密码」，设置有效期和可连接次数，生成密码后点「复制邀请」。对方可在桌面端用这份邀请连接，无需知道固定密码。邀请到期、用完或被撤销后，已建立的会话可以继续。通过设备 ID 邀请需要信令服务支持，IP 直连邀请由被控电脑本机验证。；新增功能与改进；桌面连接与会话\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.10-20261211",
-      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.10-20261211/crossdesk-ios-arm64-unsigned-v1.7.10-20261211.ipa",
-      "size": 10209013
+      "version": "1.7.11",
+      "versionDate": "2026-12-14T20:35:54Z",
+      "versionDescription": "Windows 切换音频输出 被控电脑在扬声器和耳机之间切换默认输出时，控制端仍能听到声音。开启「仅在控制端播放音频」后，新的默认播放设备也会保持静音。；1.7.11-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.11-2-20261215",
+      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.11-2-20261215/crossdesk-ios-arm64-unsigned-v1.7.11-2-20261215.ipa",
+      "size": 10541595
     },
     {
       "name": "Husk",
