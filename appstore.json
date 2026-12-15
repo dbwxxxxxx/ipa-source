@@ -72,6 +72,28 @@
       "size": 3699031
     },
     {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.3",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "buildVersion": "1",
+          "date": "2026-12-14T12:46:40Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.3",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+          "size": 1597951
+        }
+      ],
+      "version": "0.2.3",
+      "versionDate": "2026-12-14T12:46:40Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.3",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+      "size": 1597951
+    },
+    {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
@@ -163,45 +185,45 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "> 升级提示：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。；核心功能与体验升级；TV 直播 OSD 遥控器全可达 & 高对比焦框\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.20",
+      "localizedDescription": "修复 Windows / 全端播放 4K / HDR 片源误弹 Failed to allocate AVHWDeviceContext. 假错误弹窗；CupO-X v1.0.24 更新内容；核心修复\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.24",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.20",
-          "buildVersion": "21",
-          "date": "2026-12-12T08:46:44Z",
-          "localizedDescription": "> 升级提示：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。；核心功能与体验升级；TV 直播 OSD 遥控器全可达 & 高对比焦框\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.20",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.20/CupO-X-v1.0.20-ios-unsigned.ipa",
-          "size": 16440812
+          "version": "1.0.24",
+          "buildVersion": "25",
+          "date": "2026-12-15T10:19:01Z",
+          "localizedDescription": "修复 Windows / 全端播放 4K / HDR 片源误弹 Failed to allocate AVHWDeviceContext. 假错误弹窗；CupO-X v1.0.24 更新内容；核心修复\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.24",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.24/CupO-X-v1.0.24-ios-unsigned.ipa",
+          "size": 16716053
         }
       ],
-      "version": "1.0.20",
-      "versionDate": "2026-12-12T08:46:44Z",
-      "versionDescription": "> 升级提示：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。；核心功能与体验升级；TV 直播 OSD 遥控器全可达 & 高对比焦框\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.20",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.20/CupO-X-v1.0.20-ios-unsigned.ipa",
-      "size": 16440812
+      "version": "1.0.24",
+      "versionDate": "2026-12-15T10:19:01Z",
+      "versionDescription": "修复 Windows / 全端播放 4K / HDR 片源误弹 Failed to allocate AVHWDeviceContext. 假错误弹窗；CupO-X v1.0.24 更新内容；核心修复\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.24",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.24/CupO-X-v1.0.24-ios-unsigned.ipa",
+      "size": 16716053
     },
     {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
-      "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9",
+      "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.10",
       "iconURL": "https://avatars.githubusercontent.com/u/354704145?v=4",
       "versions": [
         {
-          "version": "1.0.9",
-          "buildVersion": "34",
-          "date": "2026-12-12T13:21:44Z",
-          "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-          "size": 7088180
+          "version": "1.0.10",
+          "buildVersion": "35",
+          "date": "2026-12-15T08:44:23Z",
+          "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.10",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+          "size": 7106333
         }
       ],
-      "version": "1.0.9",
-      "versionDate": "2026-12-12T13:21:44Z",
-      "versionDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-      "size": 7088180
+      "version": "1.0.10",
+      "versionDate": "2026-12-15T08:44:23Z",
+      "versionDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.10",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+      "size": 7106333
     },
     {
       "name": "WQFiles",
