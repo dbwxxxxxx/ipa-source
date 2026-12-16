@@ -9,23 +9,23 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "升级后引擎卡在残留锁上的剩余情况。 手机重启后进程号被别的程序复用、以及 DSH 0.2.2 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。；手机安装：只需下载 [dsh-go-1.9.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.2",
+      "localizedDescription": "一脉相承的深度对话与完整会话操控：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接。；手机安装：只需下载 [dsh-go-2.0.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "1.9.2",
+          "version": "2.0.0",
           "buildVersion": "1",
-          "date": "2026-12-13T19:56:03Z",
-          "localizedDescription": "升级后引擎卡在残留锁上的剩余情况。 手机重启后进程号被别的程序复用、以及 DSH 0.2.2 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。；手机安装：只需下载 [dsh-go-1.9.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.2",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-          "size": 159356049
+          "date": "2026-12-15T20:36:54Z",
+          "localizedDescription": "一脉相承的深度对话与完整会话操控：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接。；手机安装：只需下载 [dsh-go-2.0.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+          "size": 166595323
         }
       ],
-      "version": "1.9.2",
-      "versionDate": "2026-12-13T19:56:03Z",
-      "versionDescription": "升级后引擎卡在残留锁上的剩余情况。 手机重启后进程号被别的程序复用、以及 DSH 0.2.2 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。；手机安装：只需下载 [dsh-go-1.9.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.2",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-      "size": 159356049
+      "version": "2.0.0",
+      "versionDate": "2026-12-15T20:36:54Z",
+      "versionDescription": "一脉相承的深度对话与完整会话操控：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接。；手机安装：只需下载 [dsh-go-2.0.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+      "size": 166595323
     },
     {
       "name": "Mori",
@@ -251,23 +251,23 @@
       "name": "crossdesk",
       "bundleIdentifier": "com.chunkdash.crossdesk",
       "developerName": "kunkundi",
-      "localizedDescription": "Windows 切换音频输出 被控电脑在扬声器和耳机之间切换默认输出时，控制端仍能听到声音。开启「仅在控制端播放音频」后，新的默认播放设备也会保持静音。；1.7.11-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.11-2-20261215",
+      "localizedDescription": "双向同步剪贴板文本 在 iPhone、iPad 或 Android 设备上打开「悬浮菜单 → 剪贴板 → 双向自动同步文本剪贴板」，并在电脑端开启剪贴板同步。从下一次复制开始，即可在一端复制文字、在另一端粘贴。此选项默认关闭，仅本次会话有效，每次最多同步 128 KiB 的 UTF-8 文本。；新增功能与改进；手机与平板\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.12-20261215",
       "iconURL": "https://avatars.githubusercontent.com/u/29698109?v=4",
       "versions": [
         {
-          "version": "1.7.11",
-          "buildVersion": "11",
-          "date": "2026-12-14T20:35:54Z",
-          "localizedDescription": "Windows 切换音频输出 被控电脑在扬声器和耳机之间切换默认输出时，控制端仍能听到声音。开启「仅在控制端播放音频」后，新的默认播放设备也会保持静音。；1.7.11-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.11-2-20261215",
-          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.11-2-20261215/crossdesk-ios-arm64-unsigned-v1.7.11-2-20261215.ipa",
-          "size": 10541595
+          "version": "1.7.12",
+          "buildVersion": "12",
+          "date": "2026-12-15T11:00:19Z",
+          "localizedDescription": "双向同步剪贴板文本 在 iPhone、iPad 或 Android 设备上打开「悬浮菜单 → 剪贴板 → 双向自动同步文本剪贴板」，并在电脑端开启剪贴板同步。从下一次复制开始，即可在一端复制文字、在另一端粘贴。此选项默认关闭，仅本次会话有效，每次最多同步 128 KiB 的 UTF-8 文本。；新增功能与改进；手机与平板\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.12-20261215",
+          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.12-20261215/crossdesk-ios-arm64-unsigned-v1.7.12-20261215.ipa",
+          "size": 10563391
         }
       ],
-      "version": "1.7.11",
-      "versionDate": "2026-12-14T20:35:54Z",
-      "versionDescription": "Windows 切换音频输出 被控电脑在扬声器和耳机之间切换默认输出时，控制端仍能听到声音。开启「仅在控制端播放音频」后，新的默认播放设备也会保持静音。；1.7.11-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.11-2-20261215",
-      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.11-2-20261215/crossdesk-ios-arm64-unsigned-v1.7.11-2-20261215.ipa",
-      "size": 10541595
+      "version": "1.7.12",
+      "versionDate": "2026-12-15T11:00:19Z",
+      "versionDescription": "双向同步剪贴板文本 在 iPhone、iPad 或 Android 设备上打开「悬浮菜单 → 剪贴板 → 双向自动同步文本剪贴板」，并在电脑端开启剪贴板同步。从下一次复制开始，即可在一端复制文字、在另一端粘贴。此选项默认关闭，仅本次会话有效，每次最多同步 128 KiB 的 UTF-8 文本。；新增功能与改进；手机与平板\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.12-20261215",
+      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.12-20261215/crossdesk-ios-arm64-unsigned-v1.7.12-20261215.ipa",
+      "size": 10563391
     },
     {
       "name": "Husk",
