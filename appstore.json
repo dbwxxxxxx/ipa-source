@@ -75,23 +75,23 @@
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
-      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.3",
+      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.5",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
-          "version": "0.2.3",
+          "version": "0.2.5",
           "buildVersion": "1",
-          "date": "2026-12-14T12:46:40Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.3",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-          "size": 1597951
+          "date": "2026-12-16T08:44:08Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.5",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341
         }
       ],
-      "version": "0.2.3",
-      "versionDate": "2026-12-14T12:46:40Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.3",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-      "size": 1597951
+      "version": "0.2.5",
+      "versionDate": "2026-12-16T08:44:08Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.5",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+      "size": 1621341
     },
     {
       "name": "GestaltX",
@@ -119,23 +119,23 @@
       "name": "WCLab",
       "bundleIdentifier": "com.huami.wclab",
       "developerName": "huami1314",
-      "localizedDescription": "修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」；修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.3",
+      "localizedDescription": "修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.5",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
-          "version": "2.0.3",
-          "buildVersion": "12121654",
-          "date": "2026-12-12T08:55:43Z",
-          "localizedDescription": "修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」；修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.3",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-          "size": 1138249
+          "version": "2.0.5",
+          "buildVersion": "12161641",
+          "date": "2026-12-16T08:43:18Z",
+          "localizedDescription": "修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.5",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "size": 1152643
         }
       ],
-      "version": "2.0.3",
-      "versionDate": "2026-12-12T08:55:43Z",
-      "versionDescription": "修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」；修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.3",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-      "size": 1138249
+      "version": "2.0.5",
+      "versionDate": "2026-12-16T08:43:18Z",
+      "versionDescription": "修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.5",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "size": 1152643
     },
     {
       "name": "S2Arm",
@@ -185,45 +185,45 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "修复 Windows / 全端播放 4K / HDR 片源误弹 Failed to allocate AVHWDeviceContext. 假错误弹窗；CupO-X v1.0.24 更新内容；核心修复\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.24",
+      "localizedDescription": "局域网扫码推送安全加固；CupO-X v1.0.26 更新内容；核心修复与加固\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.26",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.24",
-          "buildVersion": "25",
-          "date": "2026-12-15T10:19:01Z",
-          "localizedDescription": "修复 Windows / 全端播放 4K / HDR 片源误弹 Failed to allocate AVHWDeviceContext. 假错误弹窗；CupO-X v1.0.24 更新内容；核心修复\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.24",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.24/CupO-X-v1.0.24-ios-unsigned.ipa",
-          "size": 16716053
+          "version": "1.0.26",
+          "buildVersion": "27",
+          "date": "2026-12-16T04:55:56Z",
+          "localizedDescription": "局域网扫码推送安全加固；CupO-X v1.0.26 更新内容；核心修复与加固\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.26",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.26/CupO-X-v1.0.26-ios-unsigned.ipa",
+          "size": 16733950
         }
       ],
-      "version": "1.0.24",
-      "versionDate": "2026-12-15T10:19:01Z",
-      "versionDescription": "修复 Windows / 全端播放 4K / HDR 片源误弹 Failed to allocate AVHWDeviceContext. 假错误弹窗；CupO-X v1.0.24 更新内容；核心修复\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.24",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.24/CupO-X-v1.0.24-ios-unsigned.ipa",
-      "size": 16716053
+      "version": "1.0.26",
+      "versionDate": "2026-12-16T04:55:56Z",
+      "versionDescription": "局域网扫码推送安全加固；CupO-X v1.0.26 更新内容；核心修复与加固\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.26",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.26/CupO-X-v1.0.26-ios-unsigned.ipa",
+      "size": 16733950
     },
     {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
-      "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.10",
+      "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11",
       "iconURL": "https://avatars.githubusercontent.com/u/354704145?v=4",
       "versions": [
         {
-          "version": "1.0.10",
-          "buildVersion": "35",
-          "date": "2026-12-15T08:44:23Z",
-          "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.10",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "size": 7106333
+          "version": "1.0.11",
+          "buildVersion": "36",
+          "date": "2026-12-16T03:08:01Z",
+          "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594
         }
       ],
-      "version": "1.0.10",
-      "versionDate": "2026-12-15T08:44:23Z",
-      "versionDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.10",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-      "size": 7106333
+      "version": "1.0.11",
+      "versionDate": "2026-12-16T03:08:01Z",
+      "versionDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+      "size": 7104594
     },
     {
       "name": "WQFiles",
@@ -405,23 +405,23 @@
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
-      "localizedDescription": "从 LocalDevVPN 迁移到单盒 MT。注意：sing-box 删除了它们的环回功能，很抱歉在我们寻找其他行动方案时打扰了您。仍然存在环回，但我们不想引起人们的注意并给它们命名或任何东西；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+      "localizedDescription": "另一种环回 VPN 迁移；适当的 Apple TV 支持；其他修复，包括 #507\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.4.0",
       "iconURL": "https://avatars.githubusercontent.com/u/311607461?v=4",
       "versions": [
         {
-          "version": "3.3.0",
+          "version": "3.4.0",
           "buildVersion": "1",
-          "date": "2026-12-10T01:26:49Z",
-          "localizedDescription": "从 LocalDevVPN 迁移到单盒 MT。注意：sing-box 删除了它们的环回功能，很抱歉在我们寻找其他行动方案时打扰了您。仍然存在环回，但我们不想引起人们的注意并给它们命名或任何东西；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-          "size": 17353262
+          "date": "2026-12-16T06:07:23Z",
+          "localizedDescription": "另一种环回 VPN 迁移；适当的 Apple TV 支持；其他修复，包括 #507\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.4.0",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661
         }
       ],
-      "version": "3.3.0",
-      "versionDate": "2026-12-10T01:26:49Z",
-      "versionDescription": "从 LocalDevVPN 迁移到单盒 MT。注意：sing-box 删除了它们的环回功能，很抱歉在我们寻找其他行动方案时打扰了您。仍然存在环回，但我们不想引起人们的注意并给它们命名或任何东西；位置模拟和路线屏幕检修。；现场活动！尝试新的路线模拟，然后离开应用程序！ （在 LC 中不起作用）这真的很有趣，哈哈。\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-      "size": 17353262
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T06:07:23Z",
+      "versionDescription": "另一种环回 VPN 迁移；适当的 Apple TV 支持；其他修复，包括 #507\nRelease 原文：https://github.com/StikDebug/StikDebug/releases/tag/3.4.0",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+      "size": 17399661
     },
     {
       "name": "Coda",
