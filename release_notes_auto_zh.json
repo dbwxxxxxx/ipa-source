@@ -112,5 +112,11 @@
     "tag": "v4.9.0",
     "body_sha256": "3e82e11d90cca4f5a11351a0d027bd7acd88bf293d6789ca3dc27b5815d6a994",
     "summary": "隐私页面：[PRIVACY.md](https://github.com/coflyn/Mori/blob/main/PRIVACY.md) 列出了 Mori 联系人的第三方服务。；Mori 4.9.0 的新增功能；新功能和增强功能"
+  },
+  "kolbicz/WQFiles@v0.9.74": {
+    "repo": "kolbicz/WQFiles",
+    "tag": "v0.9.74",
+    "body_sha256": "ce140fb8b7329dbfa2a660dcda111e39e2e3079c2045aca3dfe3245ff6db1113",
+    "summary": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.74"
   }
 }
