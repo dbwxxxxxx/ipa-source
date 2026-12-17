@@ -53,23 +53,23 @@
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
-      "localizedDescription": "隐私锁定范围：选择锁定图库和历史记录、仅锁定图库或仅锁定历史记录。；Mori 4.8.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.8.0",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.9.0",
       "iconURL": "https://avatars.githubusercontent.com/u/153605562?v=4",
       "versions": [
         {
-          "version": "4.8.0",
-          "buildVersion": "27",
-          "date": "2026-12-04T23:22:24Z",
-          "localizedDescription": "隐私锁定范围：选择锁定图库和历史记录、仅锁定图库或仅锁定历史记录。；Mori 4.8.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.8.0",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
-          "size": 2289238
+          "version": "4.9.0",
+          "buildVersion": "28",
+          "date": "2026-12-16T23:25:27Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.9.0",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+          "size": 2293453
         }
       ],
-      "version": "4.8.0",
-      "versionDate": "2026-12-04T23:22:24Z",
-      "versionDescription": "隐私锁定范围：选择锁定图库和历史记录、仅锁定图库或仅锁定历史记录。；Mori 4.8.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.8.0",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
-      "size": 2289238
+      "version": "4.9.0",
+      "versionDate": "2026-12-16T23:25:27Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.9.0",
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+      "size": 2293453
     },
     {
       "name": "YumEdit",
