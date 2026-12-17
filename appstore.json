@@ -31,43 +31,43 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "一脉相承的深度对话与完整会话操控：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接。；手机安装：只需下载 [dsh-go-2.0.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
+      "localizedDescription": "一键拉群与两种协作方式：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——「分工做」（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与「各想各的」（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。；手机安装：只需下载 [dsh-go-2.1.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.0",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "2.0.0",
+          "version": "2.1.0",
           "buildVersion": "1",
-          "date": "2026-12-15T20:36:54Z",
-          "localizedDescription": "一脉相承的深度对话与完整会话操控：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接。；手机安装：只需下载 [dsh-go-2.0.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-          "size": 166595323
+          "date": "2026-12-17T08:08:35Z",
+          "localizedDescription": "一键拉群与两种协作方式：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——「分工做」（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与「各想各的」（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。；手机安装：只需下载 [dsh-go-2.1.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.0",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+          "size": 167368416
         }
       ],
-      "version": "2.0.0",
-      "versionDate": "2026-12-15T20:36:54Z",
-      "versionDescription": "一脉相承的深度对话与完整会话操控：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接。；手机安装：只需下载 [dsh-go-2.0.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-      "size": 166595323
+      "version": "2.1.0",
+      "versionDate": "2026-12-17T08:08:35Z",
+      "versionDescription": "一键拉群与两种协作方式：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——「分工做」（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与「各想各的」（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。；手机安装：只需下载 [dsh-go-2.1.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.0",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+      "size": 167368416
     },
     {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.9.0",
+      "localizedDescription": "隐私页面：[PRIVACY.md](https://github.com/coflyn/Mori/blob/main/PRIVACY.md) 列出了 Mori 联系人的第三方服务。；Mori 4.9.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.9.0",
       "iconURL": "https://avatars.githubusercontent.com/u/153605562?v=4",
       "versions": [
         {
           "version": "4.9.0",
           "buildVersion": "28",
           "date": "2026-12-16T23:25:27Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.9.0",
+          "localizedDescription": "隐私页面：[PRIVACY.md](https://github.com/coflyn/Mori/blob/main/PRIVACY.md) 列出了 Mori 联系人的第三方服务。；Mori 4.9.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.9.0",
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
           "size": 2293453
         }
       ],
       "version": "4.9.0",
       "versionDate": "2026-12-16T23:25:27Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.9.0",
+      "versionDescription": "隐私页面：[PRIVACY.md](https://github.com/coflyn/Mori/blob/main/PRIVACY.md) 列出了 Mori 联系人的第三方服务。；Mori 4.9.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.9.0",
       "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
       "size": 2293453
     },
