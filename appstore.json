@@ -207,23 +207,23 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "更新亮点；夸克 / UC 非会员原画满速引擎升级：改用 32 路桌面 / 24 路移动（晚高峰 19–23 点自动 16 路）× 64 KB 短突发分片策略，配合 AIMD 429 冷却保护与 DoH 多边缘 IP 轮询分散连接，显著提升非会员原画下载聚合速率；；串行 puus 会话锁定与原画优先兜底：消除 file/download 与 v2/play 并发 Cookie 覆盖竞态并清理冗余 Origin 头，恢复非会员优先原画起播（遇真限速卡顿或 429 仍自动无缝切入可用转码流，真 VIP 4K 零重试秒开）。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.28",
+      "localizedDescription": "TVBox 多仓订阅与五端一键切仓：新增单层（urls）与双层（storeHouse）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；；更新亮点；零配置无感局域网历史续播同步：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.29",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.28",
-          "buildVersion": "29",
-          "date": "2026-12-16T13:58:03Z",
-          "localizedDescription": "更新亮点；夸克 / UC 非会员原画满速引擎升级：改用 32 路桌面 / 24 路移动（晚高峰 19–23 点自动 16 路）× 64 KB 短突发分片策略，配合 AIMD 429 冷却保护与 DoH 多边缘 IP 轮询分散连接，显著提升非会员原画下载聚合速率；；串行 puus 会话锁定与原画优先兜底：消除 file/download 与 v2/play 并发 Cookie 覆盖竞态并清理冗余 Origin 头，恢复非会员优先原画起播（遇真限速卡顿或 429 仍自动无缝切入可用转码流，真 VIP 4K 零重试秒开）。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.28",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.28/CupO-X-v1.0.28-ios-unsigned.ipa",
-          "size": 16750764
+          "version": "1.0.29",
+          "buildVersion": "30",
+          "date": "2026-12-17T17:57:48Z",
+          "localizedDescription": "TVBox 多仓订阅与五端一键切仓：新增单层（urls）与双层（storeHouse）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；；更新亮点；零配置无感局域网历史续播同步：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.29",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.29/CupO-X-v1.0.29-ios-unsigned.ipa",
+          "size": 16857642
         }
       ],
-      "version": "1.0.28",
-      "versionDate": "2026-12-16T13:58:03Z",
-      "versionDescription": "更新亮点；夸克 / UC 非会员原画满速引擎升级：改用 32 路桌面 / 24 路移动（晚高峰 19–23 点自动 16 路）× 64 KB 短突发分片策略，配合 AIMD 429 冷却保护与 DoH 多边缘 IP 轮询分散连接，显著提升非会员原画下载聚合速率；；串行 puus 会话锁定与原画优先兜底：消除 file/download 与 v2/play 并发 Cookie 覆盖竞态并清理冗余 Origin 头，恢复非会员优先原画起播（遇真限速卡顿或 429 仍自动无缝切入可用转码流，真 VIP 4K 零重试秒开）。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.28",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.28/CupO-X-v1.0.28-ios-unsigned.ipa",
-      "size": 16750764
+      "version": "1.0.29",
+      "versionDate": "2026-12-17T17:57:48Z",
+      "versionDescription": "TVBox 多仓订阅与五端一键切仓：新增单层（urls）与双层（storeHouse）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；；更新亮点；零配置无感局域网历史续播同步：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.29",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.29/CupO-X-v1.0.29-ios-unsigned.ipa",
+      "size": 16857642
     },
     {
       "name": "Erosion-CN",
