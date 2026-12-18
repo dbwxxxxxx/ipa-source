@@ -72,6 +72,50 @@
       "size": 2293453
     },
     {
+      "name": "stardive",
+      "bundleIdentifier": "com.openminis.ictrl.uitests.xctrunner",
+      "developerName": "DanielOu1208",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "iconURL": "https://avatars.githubusercontent.com/u/100881404?v=4",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-18T07:21:11Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+          "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/iCTRLUITests-Runner.ipa",
+          "size": 1590431
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-18T07:21:11Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/iCTRLUITests-Runner.ipa",
+      "size": 1590431
+    },
+    {
+      "name": "stardive",
+      "bundleIdentifier": "io.github.danielou1208.stardive",
+      "developerName": "DanielOu1208",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "iconURL": "https://avatars.githubusercontent.com/u/100881404?v=4",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-18T07:21:11Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+          "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/Stardive.ipa",
+          "size": 524650
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-18T07:21:11Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/Stardive.ipa",
+      "size": 524650
+    },
+    {
       "name": "YumEdit",
       "bundleIdentifier": "com.hyumpix.yumedit",
       "developerName": "H4CNPE",
@@ -378,28 +422,6 @@
       "versionDescription": "更新：新增单指连续拖动路径，支持无签名构建 IPA。注意：Runner 是必需的自动化引擎，iCTRL 为可选辅助程序；安装需签名并挂载开发者磁盘映像。\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.16",
       "downloadURL": "https://github.com/OpenMinis/iCTRL/releases/download/v1.98.16/iCTRL.ipa",
       "size": 8832078
-    },
-    {
-      "name": "iCTRL",
-      "bundleIdentifier": "com.openminis.ictrl.uitests.xctrunner",
-      "developerName": "OpenMinis",
-      "localizedDescription": "更新：新增单指连续拖动路径，支持无签名构建 IPA。注意：Runner 是必需的自动化引擎，iCTRL 为可选辅助程序；安装需签名并挂载开发者磁盘映像。\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.16",
-      "iconURL": "https://avatars.githubusercontent.com/u/258441988?v=4",
-      "versions": [
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-10-26T15:06:32Z",
-          "localizedDescription": "更新：新增单指连续拖动路径，支持无签名构建 IPA。注意：Runner 是必需的自动化引擎，iCTRL 为可选辅助程序；安装需签名并挂载开发者磁盘映像。\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.16",
-          "downloadURL": "https://github.com/OpenMinis/iCTRL/releases/download/v1.98.16/iCTRLUITests-Runner.ipa",
-          "size": 1678644
-        }
-      ],
-      "version": "1.0",
-      "versionDate": "2026-10-26T15:06:32Z",
-      "versionDescription": "更新：新增单指连续拖动路径，支持无签名构建 IPA。注意：Runner 是必需的自动化引擎，iCTRL 为可选辅助程序；安装需签名并挂载开发者磁盘映像。\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.16",
-      "downloadURL": "https://github.com/OpenMinis/iCTRL/releases/download/v1.98.16/iCTRLUITests-Runner.ipa",
-      "size": 1678644
     },
     {
       "name": "WCDuoGlass",
