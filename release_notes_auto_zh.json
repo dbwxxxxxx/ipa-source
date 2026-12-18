@@ -118,5 +118,17 @@
     "tag": "v0.9.74",
     "body_sha256": "ce140fb8b7329dbfa2a660dcda111e39e2e3079c2045aca3dfe3245ff6db1113",
     "summary": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.74"
+  },
+  "DanielOu1208/stardive@v0.1.0-beta.1": {
+    "repo": "DanielOu1208/stardive",
+    "tag": "v0.1.0-beta.1",
+    "body_sha256": "c73d075c9124f778305fa09475d6ef0b7df0b658e7b4e875579add0f6ea7d93f",
+    "summary": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。"
+  },
+  "JosssphZhou/poki@app-0.5.5": {
+    "repo": "JosssphZhou/poki",
+    "tag": "app-0.5.5",
+    "body_sha256": "12d2d99f12e806b764cefe61d66aea9de220955ce6b6027c25b8ce6f8953b132",
+    "summary": "为快速语音添加了三个流式转录提供程序：Soniox（已安装应用程序名称热词）、阿里云白联和无需 API 密钥的设备上听写。；版本 3047。Poki 设置 0.2.11。；设置 > 语音交互中新增快速语音模式。您可以通过分组模式、转录和模型设置在实时转录和执行执行与标准语音来回对话之间切换。"
   }
 }

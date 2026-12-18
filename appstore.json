@@ -9,23 +9,23 @@
       "name": "ipadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
-      "localizedDescription": "2.4.9 更新；• 本机应用、应用数据目录优化；• 优化支持应用组目录浏览、备份、清除及媒体文件支持图片、视频、音频播放预览等\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.4.9",
+      "localizedDescription": "iPadn 2.5.0 更新说明；优化本机应用扫描速度，应用列表优先显示。；增加手动重新扫描本机应用功能。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.0",
       "iconURL": "https://avatars.githubusercontent.com/u/22722447?v=4",
       "versions": [
         {
-          "version": "2.4.9",
-          "buildVersion": "50",
-          "date": "2026-12-17T14:51:07Z",
-          "localizedDescription": "2.4.9 更新；• 本机应用、应用数据目录优化；• 优化支持应用组目录浏览、备份、清除及媒体文件支持图片、视频、音频播放预览等\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.4.9",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa",
-          "size": 55122374
+          "version": "2.5.0",
+          "buildVersion": "51",
+          "date": "2026-12-18T14:22:47Z",
+          "localizedDescription": "iPadn 2.5.0 更新说明；优化本机应用扫描速度，应用列表优先显示。；增加手动重新扫描本机应用功能。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.0",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa",
+          "size": 55194096
         }
       ],
-      "version": "2.4.9",
-      "versionDate": "2026-12-17T14:51:07Z",
-      "versionDescription": "2.4.9 更新；• 本机应用、应用数据目录优化；• 优化支持应用组目录浏览、备份、清除及媒体文件支持图片、视频、音频播放预览等\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.4.9",
-      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa",
-      "size": 55122374
+      "version": "2.5.0",
+      "versionDate": "2026-12-18T14:22:47Z",
+      "versionDescription": "iPadn 2.5.0 更新说明；优化本机应用扫描速度，应用列表优先显示。；增加手动重新扫描本机应用功能。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.0",
+      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa",
+      "size": 55194096
     },
     {
       "name": "dsh-Go",
@@ -75,21 +75,21 @@
       "name": "stardive",
       "bundleIdentifier": "com.openminis.ictrl.uitests.xctrunner",
       "developerName": "DanielOu1208",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "localizedDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
       "iconURL": "https://avatars.githubusercontent.com/u/100881404?v=4",
       "versions": [
         {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-18T07:21:11Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+          "localizedDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
           "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/iCTRLUITests-Runner.ipa",
           "size": 1590431
         }
       ],
       "version": "1.0",
       "versionDate": "2026-12-18T07:21:11Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "versionDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
       "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/iCTRLUITests-Runner.ipa",
       "size": 1590431
     },
@@ -97,21 +97,21 @@
       "name": "stardive",
       "bundleIdentifier": "io.github.danielou1208.stardive",
       "developerName": "DanielOu1208",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "localizedDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
       "iconURL": "https://avatars.githubusercontent.com/u/100881404?v=4",
       "versions": [
         {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-18T07:21:11Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+          "localizedDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
           "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/Stardive.ipa",
           "size": 524650
         }
       ],
       "version": "0.1.0",
       "versionDate": "2026-12-18T07:21:11Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "versionDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
       "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/Stardive.ipa",
       "size": 524650
     },
@@ -229,23 +229,23 @@
       "name": "poki",
       "bundleIdentifier": "nz.zheha.poki",
       "developerName": "JosssphZhou",
-      "localizedDescription": "单步操作（打开应用程序、返回、主页、单次滑动）现在可立即完成，每步节省 3-5 秒，并且语音任务期间的图像传输减少 96%。；Poki 0.5.4 Beta 1 发行说明；Gemini 现场配音和模特\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1",
+      "localizedDescription": "为快速语音添加了三个流式转录提供程序：Soniox（已安装应用程序名称热词）、阿里云白联和无需 API 密钥的设备上听写。；版本 3047。Poki 设置 0.2.11。；设置 > 语音交互中新增快速语音模式。您可以通过分组模式、转录和模型设置在实时转录和执行执行与标准语音来回对话之间切换。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.5",
       "iconURL": "https://avatars.githubusercontent.com/u/260232027?v=4",
       "versions": [
         {
-          "version": "0.5.4",
-          "buildVersion": "3043",
-          "date": "2026-12-09T14:52:07Z",
-          "localizedDescription": "单步操作（打开应用程序、返回、主页、单次滑动）现在可立即完成，每步节省 3-5 秒，并且语音任务期间的图像传输减少 96%。；Poki 0.5.4 Beta 1 发行说明；Gemini 现场配音和模特\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
-          "size": 155268802
+          "version": "0.5.5",
+          "buildVersion": "3047",
+          "date": "2026-12-18T09:58:52Z",
+          "localizedDescription": "为快速语音添加了三个流式转录提供程序：Soniox（已安装应用程序名称热词）、阿里云白联和无需 API 密钥的设备上听写。；版本 3047。Poki 设置 0.2.11。；设置 > 语音交互中新增快速语音模式。您可以通过分组模式、转录和模型设置在实时转录和执行执行与标准语音来回对话之间切换。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.5",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
+          "size": 156220183
         }
       ],
-      "version": "0.5.4",
-      "versionDate": "2026-12-09T14:52:07Z",
-      "versionDescription": "单步操作（打开应用程序、返回、主页、单次滑动）现在可立即完成，每步节省 3-5 秒，并且语音任务期间的图像传输减少 96%。；Poki 0.5.4 Beta 1 发行说明；Gemini 现场配音和模特\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1",
-      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
-      "size": 155268802
+      "version": "0.5.5",
+      "versionDate": "2026-12-18T09:58:52Z",
+      "versionDescription": "为快速语音添加了三个流式转录提供程序：Soniox（已安装应用程序名称热词）、阿里云白联和无需 API 密钥的设备上听写。；版本 3047。Poki 设置 0.2.11。；设置 > 语音交互中新增快速语音模式。您可以通过分组模式、转录和模型设置在实时转录和执行执行与标准语音来回对话之间切换。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.5",
+      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
+      "size": 156220183
     },
     {
       "name": "CupO-X",
