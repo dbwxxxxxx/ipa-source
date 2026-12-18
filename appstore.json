@@ -9,45 +9,45 @@
       "name": "ipadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
-      "localizedDescription": "iPadn 2.5.0 更新说明；优化本机应用扫描速度，应用列表优先显示。；增加手动重新扫描本机应用功能。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.0",
+      "localizedDescription": "iPadn 2.5.1 更新说明；关注列表新增左右手动滑动切换；保留关注应用自动轮播功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.1",
       "iconURL": "https://avatars.githubusercontent.com/u/22722447?v=4",
       "versions": [
         {
-          "version": "2.5.0",
-          "buildVersion": "51",
-          "date": "2026-12-18T14:22:47Z",
-          "localizedDescription": "iPadn 2.5.0 更新说明；优化本机应用扫描速度，应用列表优先显示。；增加手动重新扫描本机应用功能。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.0",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa",
-          "size": 55194096
+          "version": "2.5.1",
+          "buildVersion": "52",
+          "date": "2026-12-18T15:17:46Z",
+          "localizedDescription": "iPadn 2.5.1 更新说明；关注列表新增左右手动滑动切换；保留关注应用自动轮播功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.1",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
+          "size": 55218743
         }
       ],
-      "version": "2.5.0",
-      "versionDate": "2026-12-18T14:22:47Z",
-      "versionDescription": "iPadn 2.5.0 更新说明；优化本机应用扫描速度，应用列表优先显示。；增加手动重新扫描本机应用功能。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.0",
-      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa",
-      "size": 55194096
+      "version": "2.5.1",
+      "versionDate": "2026-12-18T15:17:46Z",
+      "versionDescription": "iPadn 2.5.1 更新说明；关注列表新增左右手动滑动切换；保留关注应用自动轮播功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.1",
+      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
+      "size": 55218743
     },
     {
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "一键拉群与两种协作方式：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——「分工做」（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与「各想各的」（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。；手机安装：只需下载 [dsh-go-2.1.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.0",
+      "localizedDescription": "本机与 WSL Agent CLI 扫描引擎升级：支持实时 PATH 解析、冷启动安全的 WSL 扫描、渐进式后台刷新（SWR）与自定义 CLI 路径覆盖，检测更准、刷新更轻快。；手机安装：只需下载 [dsh-go-2.1.1-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-2.1.1-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.1.1-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1-setup.exe)（66.4 MiB，含全新四步安装向导、应用内自动更新与 PR #3955 侧栏拖动修复）；免安装便携版：[dsh-go-windows-x64-2.1.1.zip](https://github.com/ccch1mneyyy/dsh-go/releas\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "2.1.0",
+          "version": "2.1.1",
           "buildVersion": "1",
-          "date": "2026-12-17T08:08:35Z",
-          "localizedDescription": "一键拉群与两种协作方式：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——「分工做」（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与「各想各的」（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。；手机安装：只需下载 [dsh-go-2.1.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.0",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-          "size": 167368416
+          "date": "2026-12-18T16:02:48Z",
+          "localizedDescription": "本机与 WSL Agent CLI 扫描引擎升级：支持实时 PATH 解析、冷启动安全的 WSL 扫描、渐进式后台刷新（SWR）与自定义 CLI 路径覆盖，检测更准、刷新更轻快。；手机安装：只需下载 [dsh-go-2.1.1-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-2.1.1-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.1.1-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1-setup.exe)（66.4 MiB，含全新四步安装向导、应用内自动更新与 PR #3955 侧栏拖动修复）；免安装便携版：[dsh-go-windows-x64-2.1.1.zip](https://github.com/ccch1mneyyy/dsh-go/releas\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+          "size": 170492291
         }
       ],
-      "version": "2.1.0",
-      "versionDate": "2026-12-17T08:08:35Z",
-      "versionDescription": "一键拉群与两种协作方式：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——「分工做」（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与「各想各的」（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。；手机安装：只需下载 [dsh-go-2.1.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。；update.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-      "size": 167368416
+      "version": "2.1.1",
+      "versionDate": "2026-12-18T16:02:48Z",
+      "versionDescription": "本机与 WSL Agent CLI 扫描引擎升级：支持实时 PATH 解析、冷启动安全的 WSL 扫描、渐进式后台刷新（SWR）与自定义 CLI 路径覆盖，检测更准、刷新更轻快。；手机安装：只需下载 [dsh-go-2.1.1-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-2.1.1-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.1.1-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1-setup.exe)（66.4 MiB，含全新四步安装向导、应用内自动更新与 PR #3955 侧栏拖动修复）；免安装便携版：[dsh-go-windows-x64-2.1.1.zip](https://github.com/ccch1mneyyy/dsh-go/releas\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+      "size": 170492291
     },
     {
       "name": "Mori",
@@ -295,23 +295,23 @@
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.74\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.74",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.74",
-          "buildVersion": "140",
-          "date": "2026-12-17T12:20:40Z",
-          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.74\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.74",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-          "size": 4032978
+          "version": "0.9.75",
+          "buildVersion": "141",
+          "date": "2026-12-18T17:00:09Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+          "size": 4056626
         }
       ],
-      "version": "0.9.74",
-      "versionDate": "2026-12-17T12:20:40Z",
-      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.74\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.74",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-      "size": 4032978
+      "version": "0.9.75",
+      "versionDate": "2026-12-18T17:00:09Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+      "size": 4056626
     },
     {
       "name": "crossdesk",
