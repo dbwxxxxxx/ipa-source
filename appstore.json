@@ -273,23 +273,23 @@
       "name": "crossdesk",
       "bundleIdentifier": "com.chunkdash.crossdesk",
       "developerName": "kunkundi",
-      "localizedDescription": "支持 macOS 13 桌面版最低系统要求降至 macOS 13.0。搭载 Intel 或 Apple 芯片的 Mac 均可控制其他设备，也可作为被控端。；新增功能与改进；远控画面与文件传输\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-20261217",
+      "localizedDescription": "Windows 隐私屏 在支持现代待机的电脑上使用「关闭实体显示器」时，修复最后一个控制端选择锁屏并断开后，实体显示器可能再次亮起的问题。电脑锁定且无人操作期间，实体显示器会保持关闭。；1.7.13-1 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-1-20261218",
       "iconURL": "https://avatars.githubusercontent.com/u/29698109?v=4",
       "versions": [
         {
           "version": "1.7.13",
           "buildVersion": "13",
-          "date": "2026-12-17T11:08:28Z",
-          "localizedDescription": "支持 macOS 13 桌面版最低系统要求降至 macOS 13.0。搭载 Intel 或 Apple 芯片的 Mac 均可控制其他设备，也可作为被控端。；新增功能与改进；远控画面与文件传输\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-20261217",
-          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-20261217/crossdesk-ios-arm64-unsigned-v1.7.13-20261217.ipa",
-          "size": 10684399
+          "date": "2026-12-17T22:08:17Z",
+          "localizedDescription": "Windows 隐私屏 在支持现代待机的电脑上使用「关闭实体显示器」时，修复最后一个控制端选择锁屏并断开后，实体显示器可能再次亮起的问题。电脑锁定且无人操作期间，实体显示器会保持关闭。；1.7.13-1 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-1-20261218",
+          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-1-20261218/crossdesk-ios-arm64-unsigned-v1.7.13-1-20261218.ipa",
+          "size": 10664377
         }
       ],
       "version": "1.7.13",
-      "versionDate": "2026-12-17T11:08:28Z",
-      "versionDescription": "支持 macOS 13 桌面版最低系统要求降至 macOS 13.0。搭载 Intel 或 Apple 芯片的 Mac 均可控制其他设备，也可作为被控端。；新增功能与改进；远控画面与文件传输\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-20261217",
-      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-20261217/crossdesk-ios-arm64-unsigned-v1.7.13-20261217.ipa",
-      "size": 10684399
+      "versionDate": "2026-12-17T22:08:17Z",
+      "versionDescription": "Windows 隐私屏 在支持现代待机的电脑上使用「关闭实体显示器」时，修复最后一个控制端选择锁屏并断开后，实体显示器可能再次亮起的问题。电脑锁定且无人操作期间，实体显示器会保持关闭。；1.7.13-1 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-1-20261218",
+      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-1-20261218/crossdesk-ios-arm64-unsigned-v1.7.13-1-20261218.ipa",
+      "size": 10664377
     },
     {
       "name": "Husk",
