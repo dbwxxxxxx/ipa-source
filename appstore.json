@@ -9,23 +9,23 @@
       "name": "ipadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
-      "localizedDescription": "iPadn 2.5.1 更新说明；关注列表新增左右手动滑动切换；保留关注应用自动轮播功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.1",
+      "localizedDescription": "iPadn 2.5.2 更新说明；新增功能；增加 Mac App Store .pkg 安装包处理组件。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.2",
       "iconURL": "https://avatars.githubusercontent.com/u/22722447?v=4",
       "versions": [
         {
-          "version": "2.5.1",
-          "buildVersion": "52",
-          "date": "2026-12-18T15:17:46Z",
-          "localizedDescription": "iPadn 2.5.1 更新说明；关注列表新增左右手动滑动切换；保留关注应用自动轮播功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.1",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
-          "size": 55218743
+          "version": "2.5.2",
+          "buildVersion": "53",
+          "date": "2026-12-19T15:02:59Z",
+          "localizedDescription": "iPadn 2.5.2 更新说明；新增功能；增加 Mac App Store .pkg 安装包处理组件。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.2",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.2/iPadn-2.5.2.ipa",
+          "size": 59420689
         }
       ],
-      "version": "2.5.1",
-      "versionDate": "2026-12-18T15:17:46Z",
-      "versionDescription": "iPadn 2.5.1 更新说明；关注列表新增左右手动滑动切换；保留关注应用自动轮播功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.1",
-      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
-      "size": 55218743
+      "version": "2.5.2",
+      "versionDate": "2026-12-19T15:02:59Z",
+      "versionDescription": "iPadn 2.5.2 更新说明；新增功能；增加 Mac App Store .pkg 安装包处理组件。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.2",
+      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.2/iPadn-2.5.2.ipa",
+      "size": 59420689
     },
     {
       "name": "dsh-Go",
