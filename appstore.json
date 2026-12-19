@@ -31,23 +31,23 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "本机与 WSL Agent CLI 扫描引擎升级：支持实时 PATH 解析、冷启动安全的 WSL 扫描、渐进式后台刷新（SWR）与自定义 CLI 路径覆盖，检测更准、刷新更轻快。；手机安装：只需下载 [dsh-go-2.1.1-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-2.1.1-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.1.1-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1-setup.exe)（66.4 MiB，含全新四步安装向导、应用内自动更新与 PR #3955 侧栏拖动修复）；免安装便携版：[dsh-go-windows-x64-2.1.1.zip](https://github.com/ccch1mneyyy/dsh-go/releas\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1",
+      "localizedDescription": "双端补齐蜂巢解散房间、移出成员与成员自定义改名能力（不中断当前会话、跨设备 CRDT 同步，完整支持中文昵称与多词 @提及）。；手机安装：只需下载 [dsh-go-2.1.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-2.1.2-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.1.2-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2-setup.exe)（66.4 MiB，含四步安装向导、应用内自动更新与全新水晶成员轮盘）；免安装便携版：[dsh-go-windows-x64-2.1.2.zip](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x6\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.2",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "2.1.1",
+          "version": "2.1.2",
           "buildVersion": "1",
-          "date": "2026-12-18T16:02:48Z",
-          "localizedDescription": "本机与 WSL Agent CLI 扫描引擎升级：支持实时 PATH 解析、冷启动安全的 WSL 扫描、渐进式后台刷新（SWR）与自定义 CLI 路径覆盖，检测更准、刷新更轻快。；手机安装：只需下载 [dsh-go-2.1.1-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-2.1.1-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.1.1-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1-setup.exe)（66.4 MiB，含全新四步安装向导、应用内自动更新与 PR #3955 侧栏拖动修复）；免安装便携版：[dsh-go-windows-x64-2.1.1.zip](https://github.com/ccch1mneyyy/dsh-go/releas\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
-          "size": 170492291
+          "date": "2026-12-19T00:58:31Z",
+          "localizedDescription": "双端补齐蜂巢解散房间、移出成员与成员自定义改名能力（不中断当前会话、跨设备 CRDT 同步，完整支持中文昵称与多词 @提及）。；手机安装：只需下载 [dsh-go-2.1.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-2.1.2-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.1.2-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2-setup.exe)（66.4 MiB，含四步安装向导、应用内自动更新与全新水晶成员轮盘）；免安装便携版：[dsh-go-windows-x64-2.1.2.zip](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x6\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.2",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+          "size": 170557456
         }
       ],
-      "version": "2.1.1",
-      "versionDate": "2026-12-18T16:02:48Z",
-      "versionDescription": "本机与 WSL Agent CLI 扫描引擎升级：支持实时 PATH 解析、冷启动安全的 WSL 扫描、渐进式后台刷新（SWR）与自定义 CLI 路径覆盖，检测更准、刷新更轻快。；手机安装：只需下载 [dsh-go-2.1.1-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-2.1.1-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.1.1-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1-setup.exe)（66.4 MiB，含全新四步安装向导、应用内自动更新与 PR #3955 侧栏拖动修复）；免安装便携版：[dsh-go-windows-x64-2.1.1.zip](https://github.com/ccch1mneyyy/dsh-go/releas\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
-      "size": 170492291
+      "version": "2.1.2",
+      "versionDate": "2026-12-19T00:58:31Z",
+      "versionDescription": "双端补齐蜂巢解散房间、移出成员与成员自定义改名能力（不中断当前会话、跨设备 CRDT 同步，完整支持中文昵称与多词 @提及）。；手机安装：只需下载 [dsh-go-2.1.2-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-2.1.2-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.1.2-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2-setup.exe)（66.4 MiB，含四步安装向导、应用内自动更新与全新水晶成员轮盘）；免安装便携版：[dsh-go-windows-x64-2.1.2.zip](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x6\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.2",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+      "size": 170557456
     },
     {
       "name": "Mori",
@@ -75,45 +75,45 @@
       "name": "stardive",
       "bundleIdentifier": "com.openminis.ictrl.uitests.xctrunner",
       "developerName": "DanielOu1208",
-      "localizedDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "localizedDescription": "安全和诊断：倒计时保护默认保持打开状态。设置 → 安全允许您在警告后将其禁用。停止 Talk 后，检查设置 → 诊断 → 最近点击次数以了解最近 20 次尝试。该列表保留在手机内存中。；更新两个 IPA。即使旧的跑步者仍然连接，打字修复也需要新的跑步者。；发生了什么变化\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2",
       "iconURL": "https://avatars.githubusercontent.com/u/100881404?v=4",
       "versions": [
         {
           "version": "1.0",
           "buildVersion": "1",
-          "date": "2026-12-18T07:21:11Z",
-          "localizedDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
-          "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/iCTRLUITests-Runner.ipa",
-          "size": 1590431
+          "date": "2026-12-18T23:19:38Z",
+          "localizedDescription": "安全和诊断：倒计时保护默认保持打开状态。设置 → 安全允许您在警告后将其禁用。停止 Talk 后，检查设置 → 诊断 → 最近点击次数以了解最近 20 次尝试。该列表保留在手机内存中。；更新两个 IPA。即使旧的跑步者仍然连接，打字修复也需要新的跑步者。；发生了什么变化\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2",
+          "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.2/iCTRLUITests-Runner.ipa",
+          "size": 1592241
         }
       ],
       "version": "1.0",
-      "versionDate": "2026-12-18T07:21:11Z",
-      "versionDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
-      "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/iCTRLUITests-Runner.ipa",
-      "size": 1590431
+      "versionDate": "2026-12-18T23:19:38Z",
+      "versionDescription": "安全和诊断：倒计时保护默认保持打开状态。设置 → 安全允许您在警告后将其禁用。停止 Talk 后，检查设置 → 诊断 → 最近点击次数以了解最近 20 次尝试。该列表保留在手机内存中。；更新两个 IPA。即使旧的跑步者仍然连接，打字修复也需要新的跑步者。；发生了什么变化\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2",
+      "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.2/iCTRLUITests-Runner.ipa",
+      "size": 1592241
     },
     {
       "name": "stardive",
       "bundleIdentifier": "io.github.danielou1208.stardive",
       "developerName": "DanielOu1208",
-      "localizedDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
+      "localizedDescription": "安全和诊断：倒计时保护默认保持打开状态。设置 → 安全允许您在警告后将其禁用。停止 Talk 后，检查设置 → 诊断 → 最近点击次数以了解最近 20 次尝试。该列表保留在手机内存中。；更新两个 IPA。即使旧的跑步者仍然连接，打字修复也需要新的跑步者。；发生了什么变化\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2",
       "iconURL": "https://avatars.githubusercontent.com/u/100881404?v=4",
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-18T07:21:11Z",
-          "localizedDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
-          "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/Stardive.ipa",
-          "size": 524650
+          "buildVersion": "7",
+          "date": "2026-12-18T23:19:38Z",
+          "localizedDescription": "安全和诊断：倒计时保护默认保持打开状态。设置 → 安全允许您在警告后将其禁用。停止 Talk 后，检查设置 → 诊断 → 最近点击次数以了解最近 20 次尝试。该列表保留在手机内存中。；更新两个 IPA。即使旧的跑步者仍然连接，打字修复也需要新的跑步者。；发生了什么变化\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2",
+          "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.2/Stardive.ipa",
+          "size": 582888
         }
       ],
       "version": "0.1.0",
-      "versionDate": "2026-12-18T07:21:11Z",
-      "versionDescription": "请阅读下面的 INSTALL.md 了解步骤，包括签署嵌套运行器测试包和准备开发人员磁盘映像。更喜欢从源代码构建？请参阅[设置指南](https://github.com/DanielOu1208/stardive/tree/v0.1.0-beta.1#getting-started)。；选择分别控制您的 iPhone 和转录您的语音的服务的型号。搜索 OpenRouter 的视觉模型，比较代币价格，固定收藏夹，并选择是否优先考虑响应延迟、生成速度或价格。；现在，通过“设置”，您可以测试、保存、替换和删除 iPhone 钥匙串中自己的 OpenRouter 和 Soniox 密钥。 Soniox 是可选的。\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1",
-      "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.1/Stardive.ipa",
-      "size": 524650
+      "versionDate": "2026-12-18T23:19:38Z",
+      "versionDescription": "安全和诊断：倒计时保护默认保持打开状态。设置 → 安全允许您在警告后将其禁用。停止 Talk 后，检查设置 → 诊断 → 最近点击次数以了解最近 20 次尝试。该列表保留在手机内存中。；更新两个 IPA。即使旧的跑步者仍然连接，打字修复也需要新的跑步者。；发生了什么变化\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2",
+      "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.2/Stardive.ipa",
+      "size": 582888
     },
     {
       "name": "YumEdit",
@@ -295,21 +295,21 @@
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75",
+      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.75\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
           "version": "0.9.75",
           "buildVersion": "141",
           "date": "2026-12-18T17:00:09Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75",
+          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.75\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
           "size": 4056626
         }
       ],
       "version": "0.9.75",
       "versionDate": "2026-12-18T17:00:09Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75",
+      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.75\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75",
       "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
       "size": 4056626
     },
@@ -317,23 +317,23 @@
       "name": "crossdesk",
       "bundleIdentifier": "com.chunkdash.crossdesk",
       "developerName": "kunkundi",
-      "localizedDescription": "Windows 隐私屏 在支持现代待机的电脑上使用「关闭实体显示器」时，修复最后一个控制端选择锁屏并断开后，实体显示器可能再次亮起的问题。电脑锁定且无人操作期间，实体显示器会保持关闭。；1.7.13-1 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-1-20261218",
+      "localizedDescription": "Windows 触控与隐私屏 使用原生触控轻点 Windows 桌面时，先将光标移到触点，避免部分桌面工具在上次的光标位置响应。修复切换隐私屏时，处理光标隐藏可能导致界面卡住的问题。；1.7.13-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-2-20261219",
       "iconURL": "https://avatars.githubusercontent.com/u/29698109?v=4",
       "versions": [
         {
           "version": "1.7.13",
           "buildVersion": "13",
-          "date": "2026-12-17T22:08:17Z",
-          "localizedDescription": "Windows 隐私屏 在支持现代待机的电脑上使用「关闭实体显示器」时，修复最后一个控制端选择锁屏并断开后，实体显示器可能再次亮起的问题。电脑锁定且无人操作期间，实体显示器会保持关闭。；1.7.13-1 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-1-20261218",
-          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-1-20261218/crossdesk-ios-arm64-unsigned-v1.7.13-1-20261218.ipa",
-          "size": 10664377
+          "date": "2026-12-18T22:07:12Z",
+          "localizedDescription": "Windows 触控与隐私屏 使用原生触控轻点 Windows 桌面时，先将光标移到触点，避免部分桌面工具在上次的光标位置响应。修复切换隐私屏时，处理光标隐藏可能导致界面卡住的问题。；1.7.13-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-2-20261219",
+          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-2-20261219/crossdesk-ios-arm64-unsigned-v1.7.13-2-20261219.ipa",
+          "size": 10701326
         }
       ],
       "version": "1.7.13",
-      "versionDate": "2026-12-17T22:08:17Z",
-      "versionDescription": "Windows 隐私屏 在支持现代待机的电脑上使用「关闭实体显示器」时，修复最后一个控制端选择锁屏并断开后，实体显示器可能再次亮起的问题。电脑锁定且无人操作期间，实体显示器会保持关闭。；1.7.13-1 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-1-20261218",
-      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-1-20261218/crossdesk-ios-arm64-unsigned-v1.7.13-1-20261218.ipa",
-      "size": 10664377
+      "versionDate": "2026-12-18T22:07:12Z",
+      "versionDescription": "Windows 触控与隐私屏 使用原生触控轻点 Windows 桌面时，先将光标移到触点，避免部分桌面工具在上次的光标位置响应。修复切换隐私屏时，处理光标隐藏可能导致界面卡住的问题。；1.7.13-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-2-20261219",
+      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-2-20261219/crossdesk-ios-arm64-unsigned-v1.7.13-2-20261219.ipa",
+      "size": 10701326
     },
     {
       "name": "Husk",
