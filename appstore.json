@@ -317,23 +317,23 @@
       "name": "crossdesk",
       "bundleIdentifier": "com.chunkdash.crossdesk",
       "developerName": "kunkundi",
-      "localizedDescription": "Windows 触控与隐私屏 使用原生触控轻点 Windows 桌面时，先将光标移到触点，避免部分桌面工具在上次的光标位置响应。修复切换隐私屏时，处理光标隐藏可能导致界面卡住的问题。；1.7.13-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-2-20261219",
+      "localizedDescription": "鸿蒙移动端兼容性 修复鸿蒙 API 20 下虚拟手柄摇杆和菜单圆点的绘制兼容性问题。；1.7.13-3 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-3-20261220",
       "iconURL": "https://avatars.githubusercontent.com/u/29698109?v=4",
       "versions": [
         {
           "version": "1.7.13",
           "buildVersion": "13",
-          "date": "2026-12-18T22:07:12Z",
-          "localizedDescription": "Windows 触控与隐私屏 使用原生触控轻点 Windows 桌面时，先将光标移到触点，避免部分桌面工具在上次的光标位置响应。修复切换隐私屏时，处理光标隐藏可能导致界面卡住的问题。；1.7.13-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-2-20261219",
-          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-2-20261219/crossdesk-ios-arm64-unsigned-v1.7.13-2-20261219.ipa",
-          "size": 10701326
+          "date": "2026-12-20T02:43:08Z",
+          "localizedDescription": "鸿蒙移动端兼容性 修复鸿蒙 API 20 下虚拟手柄摇杆和菜单圆点的绘制兼容性问题。；1.7.13-3 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-3-20261220",
+          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-3-20261220/crossdesk-ios-arm64-unsigned-v1.7.13-3-20261220.ipa",
+          "size": 10714103
         }
       ],
       "version": "1.7.13",
-      "versionDate": "2026-12-18T22:07:12Z",
-      "versionDescription": "Windows 触控与隐私屏 使用原生触控轻点 Windows 桌面时，先将光标移到触点，避免部分桌面工具在上次的光标位置响应。修复切换隐私屏时，处理光标隐藏可能导致界面卡住的问题。；1.7.13-2 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-2-20261219",
-      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-2-20261219/crossdesk-ios-arm64-unsigned-v1.7.13-2-20261219.ipa",
-      "size": 10701326
+      "versionDate": "2026-12-20T02:43:08Z",
+      "versionDescription": "鸿蒙移动端兼容性 修复鸿蒙 API 20 下虚拟手柄摇杆和菜单圆点的绘制兼容性问题。；1.7.13-3 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-3-20261220",
+      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-3-20261220/crossdesk-ios-arm64-unsigned-v1.7.13-3-20261220.ipa",
+      "size": 10714103
     },
     {
       "name": "Husk",
