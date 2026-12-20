@@ -229,23 +229,23 @@
       "name": "poki",
       "bundleIdentifier": "nz.zheha.poki",
       "developerName": "JosssphZhou",
-      "localizedDescription": "为快速语音添加了三个流式转录提供程序：Soniox（已安装应用程序名称热词）、阿里云白联和无需 API 密钥的设备上听写。；版本 3047。Poki 设置 0.2.11。；设置 > 语音交互中新增快速语音模式。您可以通过分组模式、转录和模型设置在实时转录和执行执行与标准语音来回对话之间切换。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.5",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.6-beta.1",
       "iconURL": "https://avatars.githubusercontent.com/u/260232027?v=4",
       "versions": [
         {
-          "version": "0.5.5",
-          "buildVersion": "3047",
-          "date": "2026-12-18T09:58:52Z",
-          "localizedDescription": "为快速语音添加了三个流式转录提供程序：Soniox（已安装应用程序名称热词）、阿里云白联和无需 API 密钥的设备上听写。；版本 3047。Poki 设置 0.2.11。；设置 > 语音交互中新增快速语音模式。您可以通过分组模式、转录和模型设置在实时转录和执行执行与标准语音来回对话之间切换。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.5",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
-          "size": 156220183
+          "version": "0.5.6",
+          "buildVersion": "3093",
+          "date": "2026-12-20T09:49:14Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.6-beta.1",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.6-beta.1/Poki-external-0.5.6-3093.ipa",
+          "size": 156347264
         }
       ],
-      "version": "0.5.5",
-      "versionDate": "2026-12-18T09:58:52Z",
-      "versionDescription": "为快速语音添加了三个流式转录提供程序：Soniox（已安装应用程序名称热词）、阿里云白联和无需 API 密钥的设备上听写。；版本 3047。Poki 设置 0.2.11。；设置 > 语音交互中新增快速语音模式。您可以通过分组模式、转录和模型设置在实时转录和执行执行与标准语音来回对话之间切换。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.5",
-      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
-      "size": 156220183
+      "version": "0.5.6",
+      "versionDate": "2026-12-20T09:49:14Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.6-beta.1",
+      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.6-beta.1/Poki-external-0.5.6-3093.ipa",
+      "size": 156347264
     },
     {
       "name": "CupO-X",
@@ -446,6 +446,28 @@
       "size": 677731
     },
     {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "localizedDescription": "附件 3uFPSync-iOS-1.0.4-unsigned.ipa 是未签名 IPA，安装前需自行重签名并注入：；新增；补全日志、状态/错误信息、隧道名称与 Live Activity（灵动岛/锁屏）的本地化文案，覆盖 6 种语言（含阿拉伯语）\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.4",
+      "iconURL": "https://avatars.githubusercontent.com/u/94174242?v=4",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "1",
+          "date": "2026-12-20T10:29:43Z",
+          "localizedDescription": "附件 3uFPSync-iOS-1.0.4-unsigned.ipa 是未签名 IPA，安装前需自行重签名并注入：；新增；补全日志、状态/错误信息、隧道名称与 Live Activity（灵动岛/锁屏）的本地化文案，覆盖 6 种语言（含阿拉伯语）\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.4",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
+          "size": 5957882
+        }
+      ],
+      "version": "1.0.4",
+      "versionDate": "2026-12-20T10:29:43Z",
+      "versionDescription": "附件 3uFPSync-iOS-1.0.4-unsigned.ipa 是未签名 IPA，安装前需自行重签名并注入：；新增；补全日志、状态/错误信息、隧道名称与 Live Activity（灵动岛/锁屏）的本地化文案，覆盖 6 种语言（含阿拉伯语）\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.4",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
+      "size": 5957882
+    },
+    {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
@@ -488,6 +510,28 @@
       "versionDescription": "Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。；新增；登录窗口支持「短信验证码」与「网页登录」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.7",
       "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
       "size": 11253583
+    },
+    {
+      "name": "LiquidGlassHelper",
+      "bundleIdentifier": "com.zhosix.glass",
+      "developerName": "zhosix",
+      "localizedDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。\nRelease 原文：https://github.com/zhosix/LiquidGlassHelper/releases/tag/v1.0.5",
+      "iconURL": "https://avatars.githubusercontent.com/u/111703871?v=4",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "6",
+          "date": "2026-12-19T18:29:14Z",
+          "localizedDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。\nRelease 原文：https://github.com/zhosix/LiquidGlassHelper/releases/tag/v1.0.5",
+          "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa",
+          "size": 1938883
+        }
+      ],
+      "version": "1.0.5",
+      "versionDate": "2026-12-19T18:29:14Z",
+      "versionDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。\nRelease 原文：https://github.com/zhosix/LiquidGlassHelper/releases/tag/v1.0.5",
+      "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa",
+      "size": 1938883
     }
   ],
   "news": [],
