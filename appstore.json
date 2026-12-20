@@ -141,23 +141,23 @@
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
-      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.6/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.6",
+      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOGZH-CN.md)；简体中文: [FacetSwitchesVerificationGuideZH.pdf](https://github.com/huami1314/Facet/releases/download/v0.2.6/FacetSwitchesVerificationGuideZH.pdf)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.6",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
           "version": "0.2.6",
           "buildVersion": "1",
           "date": "2026-12-20T17:15:54Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.6/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.6",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOGZH-CN.md)；简体中文: [FacetSwitchesVerificationGuideZH.pdf](https://github.com/huami1314/Facet/releases/download/v0.2.6/FacetSwitchesVerificationGuideZH.pdf)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.6",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2607200
+          "size": 2621336
         }
       ],
       "version": "0.2.6",
       "versionDate": "2026-12-20T17:15:54Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.6/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.6",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOGZH-CN.md)；简体中文: [FacetSwitchesVerificationGuideZH.pdf](https://github.com/huami1314/Facet/releases/download/v0.2.6/FacetSwitchesVerificationGuideZH.pdf)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.6",
       "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-      "size": 2607200
+      "size": 2621336
     },
     {
       "name": "GestaltX",
