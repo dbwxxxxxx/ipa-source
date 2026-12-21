@@ -9,23 +9,23 @@
       "name": "ipadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
-      "localizedDescription": "iPadn 2.5.2 更新说明；新增功能；增加 Mac App Store .pkg 安装包处理组件。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.2",
+      "localizedDescription": "2.5.4重要说明：；同步官方aid 通道只安装 aid 原生包；本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.4",
       "iconURL": "https://avatars.githubusercontent.com/u/22722447?v=4",
       "versions": [
         {
-          "version": "2.5.2",
-          "buildVersion": "53",
-          "date": "2026-12-19T15:02:59Z",
-          "localizedDescription": "iPadn 2.5.2 更新说明；新增功能；增加 Mac App Store .pkg 安装包处理组件。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.2",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.2/iPadn-2.5.2.ipa",
-          "size": 59420689
+          "version": "2.5.4",
+          "buildVersion": "64",
+          "date": "2026-12-21T16:33:21Z",
+          "localizedDescription": "2.5.4重要说明：；同步官方aid 通道只安装 aid 原生包；本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.4",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
+          "size": 66298618
         }
       ],
-      "version": "2.5.2",
-      "versionDate": "2026-12-19T15:02:59Z",
-      "versionDescription": "iPadn 2.5.2 更新说明；新增功能；增加 Mac App Store .pkg 安装包处理组件。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.2",
-      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.2/iPadn-2.5.2.ipa",
-      "size": 59420689
+      "version": "2.5.4",
+      "versionDate": "2026-12-21T16:33:21Z",
+      "versionDescription": "2.5.4重要说明：；同步官方aid 通道只安装 aid 原生包；本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.4",
+      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
+      "size": 66298618
     },
     {
       "name": "dsh-Go",
@@ -207,23 +207,23 @@
       "name": "S2Arm",
       "bundleIdentifier": "io.s2arm.games",
       "developerName": "jhaizhou-ops",
-      "localizedDescription": "热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。；升级须知；用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。安卓包不会自动提示，请重新出一次包。 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3",
+      "localizedDescription": "Mac / Linux：Apple ID 登录：升级到 0.8.4 后，如果登录时提示「登录已过期 / 会话已过期」，请完整重新登录一次——点「登录 Apple ID / 换一个 Apple ID」，输入邮箱、密码并完成苹果设备上的双重认证验证码，不要只点「续签」。这是正常的：之前连不上服务器（503）挡住了重新登录，0.8.4 修好后这一步就能走通。；这一版主要是修复和体验改进：安卓可以两只手柄分给两个玩家、导入金手指 zip 和其他工具的存档；iPhone / iPad 显存紧张时停住的情况减少；电脑端出包的报错更清楚，Windows 出 iPhone 包的几处缺漏补上了。；升级须知\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.4",
       "iconURL": "https://avatars.githubusercontent.com/u/258432107?v=4",
       "versions": [
         {
-          "version": "0.8.3",
+          "version": "0.8.4",
           "buildVersion": "1",
-          "date": "2026-12-14T04:29:05Z",
-          "localizedDescription": "热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。；升级须知；用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。安卓包不会自动提示，请重新出一次包。 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
-          "size": 75903170
+          "date": "2026-12-21T13:40:16Z",
+          "localizedDescription": "Mac / Linux：Apple ID 登录：升级到 0.8.4 后，如果登录时提示「登录已过期 / 会话已过期」，请完整重新登录一次——点「登录 Apple ID / 换一个 Apple ID」，输入邮箱、密码并完成苹果设备上的双重认证验证码，不要只点「续签」。这是正常的：之前连不上服务器（503）挡住了重新登录，0.8.4 修好后这一步就能走通。；这一版主要是修复和体验改进：安卓可以两只手柄分给两个玩家、导入金手指 zip 和其他工具的存档；iPhone / iPad 显存紧张时停住的情况减少；电脑端出包的报错更清楚，Windows 出 iPhone 包的几处缺漏补上了。；升级须知\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.4",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
+          "size": 76234273
         }
       ],
-      "version": "0.8.3",
-      "versionDate": "2026-12-14T04:29:05Z",
-      "versionDescription": "热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。；升级须知；用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。安卓包不会自动提示，请重新出一次包。 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
-      "size": 75903170
+      "version": "0.8.4",
+      "versionDate": "2026-12-21T13:40:16Z",
+      "versionDescription": "Mac / Linux：Apple ID 登录：升级到 0.8.4 后，如果登录时提示「登录已过期 / 会话已过期」，请完整重新登录一次——点「登录 Apple ID / 换一个 Apple ID」，输入邮箱、密码并完成苹果设备上的双重认证验证码，不要只点「续签」。这是正常的：之前连不上服务器（503）挡住了重新登录，0.8.4 修好后这一步就能走通。；这一版主要是修复和体验改进：安卓可以两只手柄分给两个玩家、导入金手指 zip 和其他工具的存档；iPhone / iPad 显存紧张时停住的情况减少；电脑端出包的报错更清楚，Windows 出 iPhone 包的几处缺漏补上了。；升级须知\nRelease 原文：https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.4",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
+      "size": 76234273
     },
     {
       "name": "poki",
@@ -251,23 +251,23 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "TVBox 多仓订阅与五端一键切仓：新增单层（urls）与双层（storeHouse）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；；更新亮点；零配置无感局域网历史续播同步：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.29",
+      "localizedDescription": "低内存电视防 OOM 强杀：WebView JS 池覆写 onRenderProcessGone 防连坐杀进程并按内存收敛并发与空闲回收；TV/低内存设备自适应收敛 libmpv、图片缓存与本地流代理水位（桌面/iOS/高配手机 4K 与高速策略零退化）；；更新亮点；Android TV 深度防闪退专项加固：Android 端显式切回稳定 Skia 渲染并启用 largeHeap，根治老 Mali/晶晨/联发科电视驱动因 Impeller 与全屏大模糊导致的底层闪退；\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.30",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.29",
-          "buildVersion": "30",
-          "date": "2026-12-17T17:57:48Z",
-          "localizedDescription": "TVBox 多仓订阅与五端一键切仓：新增单层（urls）与双层（storeHouse）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；；更新亮点；零配置无感局域网历史续播同步：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.29",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.29/CupO-X-v1.0.29-ios-unsigned.ipa",
-          "size": 16857642
+          "version": "1.0.30",
+          "buildVersion": "31",
+          "date": "2026-12-21T18:21:03Z",
+          "localizedDescription": "低内存电视防 OOM 强杀：WebView JS 池覆写 onRenderProcessGone 防连坐杀进程并按内存收敛并发与空闲回收；TV/低内存设备自适应收敛 libmpv、图片缓存与本地流代理水位（桌面/iOS/高配手机 4K 与高速策略零退化）；；更新亮点；Android TV 深度防闪退专项加固：Android 端显式切回稳定 Skia 渲染并启用 largeHeap，根治老 Mali/晶晨/联发科电视驱动因 Impeller 与全屏大模糊导致的底层闪退；\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.30",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.30/CupO-X-v1.0.30-ios-unsigned.ipa",
+          "size": 16881294
         }
       ],
-      "version": "1.0.29",
-      "versionDate": "2026-12-17T17:57:48Z",
-      "versionDescription": "TVBox 多仓订阅与五端一键切仓：新增单层（urls）与双层（storeHouse）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；；更新亮点；零配置无感局域网历史续播同步：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.29",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.29/CupO-X-v1.0.29-ios-unsigned.ipa",
-      "size": 16857642
+      "version": "1.0.30",
+      "versionDate": "2026-12-21T18:21:03Z",
+      "versionDescription": "低内存电视防 OOM 强杀：WebView JS 池覆写 onRenderProcessGone 防连坐杀进程并按内存收敛并发与空闲回收；TV/低内存设备自适应收敛 libmpv、图片缓存与本地流代理水位（桌面/iOS/高配手机 4K 与高速策略零退化）；；更新亮点；Android TV 深度防闪退专项加固：Android 端显式切回稳定 Skia 渲染并启用 largeHeap，根治老 Mali/晶晨/联发科电视驱动因 Impeller 与全屏大模糊导致的底层闪退；\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.30",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.30/CupO-X-v1.0.30-ios-unsigned.ipa",
+      "size": 16881294
     },
     {
       "name": "Erosion-CN",
@@ -446,26 +446,48 @@
       "size": 677731
     },
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；；1.修改：修复已知问题；1.2 一个导致崩溃问题的低级错误；\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.2.8",
+      "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
+      "versions": [
+        {
+          "version": "3.2.8",
+          "buildVersion": "1",
+          "date": "2026-12-21T17:31:01Z",
+          "localizedDescription": "1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；；1.修改：修复已知问题；1.2 一个导致崩溃问题的低级错误；\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.2.8",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+          "size": 70067686
+        }
+      ],
+      "version": "3.2.8",
+      "versionDate": "2026-12-21T17:31:01Z",
+      "versionDescription": "1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；；1.修改：修复已知问题；1.2 一个导致崩溃问题的低级错误；\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.2.8",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+      "size": 70067686
+    },
+    {
       "name": "3uFPSync-iOS",
       "bundleIdentifier": "com.sociart.fpsync",
       "developerName": "soci-art",
-      "localizedDescription": "附件 3uFPSync-iOS-1.0.4-unsigned.ipa 是未签名 IPA，安装前需自行重签名并注入：；新增；补全日志、状态/错误信息、隧道名称与 Live Activity（灵动岛/锁屏）的本地化文案，覆盖 6 种语言（含阿拉伯语）\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.4",
+      "localizedDescription": "> 1.0.6 默认使用 aid；已经完成 3uTools/c1f2 授权的设备，可以在「设置 → 授权服务」切换到 3uTools 模式，继续离线安装 c1f2 包。；> aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。；重要说明：aid 通道只安装 aid 原生包\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.6",
       "iconURL": "https://avatars.githubusercontent.com/u/94174242?v=4",
       "versions": [
         {
-          "version": "1.0.4",
-          "buildVersion": "1",
-          "date": "2026-12-20T10:29:43Z",
-          "localizedDescription": "附件 3uFPSync-iOS-1.0.4-unsigned.ipa 是未签名 IPA，安装前需自行重签名并注入：；新增；补全日志、状态/错误信息、隧道名称与 Live Activity（灵动岛/锁屏）的本地化文案，覆盖 6 种语言（含阿拉伯语）\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.4",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
-          "size": 5957882
+          "version": "1.0.6",
+          "buildVersion": "6",
+          "date": "2026-12-21T16:04:17Z",
+          "localizedDescription": "> 1.0.6 默认使用 aid；已经完成 3uTools/c1f2 授权的设备，可以在「设置 → 授权服务」切换到 3uTools 模式，继续离线安装 c1f2 包。；> aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。；重要说明：aid 通道只安装 aid 原生包\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.6",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "size": 6033058
         }
       ],
-      "version": "1.0.4",
-      "versionDate": "2026-12-20T10:29:43Z",
-      "versionDescription": "附件 3uFPSync-iOS-1.0.4-unsigned.ipa 是未签名 IPA，安装前需自行重签名并注入：；新增；补全日志、状态/错误信息、隧道名称与 Live Activity（灵动岛/锁屏）的本地化文案，覆盖 6 种语言（含阿拉伯语）\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.4",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
-      "size": 5957882
+      "version": "1.0.6",
+      "versionDate": "2026-12-21T16:04:17Z",
+      "versionDescription": "> 1.0.6 默认使用 aid；已经完成 3uTools/c1f2 授权的设备，可以在「设置 → 授权服务」切换到 3uTools 模式，继续离线安装 c1f2 包。；> aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。；重要说明：aid 通道只安装 aid 原生包\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.6",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+      "size": 6033058
     },
     {
       "name": "StikDebug",
