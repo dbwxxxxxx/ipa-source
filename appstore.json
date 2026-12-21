@@ -317,23 +317,23 @@
       "name": "crossdesk",
       "bundleIdentifier": "com.chunkdash.crossdesk",
       "developerName": "kunkundi",
-      "localizedDescription": "鸿蒙移动端兼容性 修复鸿蒙 API 20 下虚拟手柄摇杆和菜单圆点的绘制兼容性问题。；1.7.13-3 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-3-20261220",
+      "localizedDescription": "远控 Linux 登录界面 使用 Linux DEB 安装版时，在被控端开启「设置 → 开机自启」并完成授权，即可在重启或注销后用原设备 ID 和连接密码进入 X11 登录界面。手动登录 Linux 后，等待 CrossDesk 随桌面启动，再用同一 ID 重新连接。登录前仅支持查看画面和键鼠操作，暂不支持 Wayland 登录界面。；1.7.13-4 更新内容；新增功能与改进\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-4-20261221",
       "iconURL": "https://avatars.githubusercontent.com/u/29698109?v=4",
       "versions": [
         {
           "version": "1.7.13",
           "buildVersion": "13",
-          "date": "2026-12-20T02:43:08Z",
-          "localizedDescription": "鸿蒙移动端兼容性 修复鸿蒙 API 20 下虚拟手柄摇杆和菜单圆点的绘制兼容性问题。；1.7.13-3 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-3-20261220",
-          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-3-20261220/crossdesk-ios-arm64-unsigned-v1.7.13-3-20261220.ipa",
-          "size": 10714103
+          "date": "2026-12-20T21:41:59Z",
+          "localizedDescription": "远控 Linux 登录界面 使用 Linux DEB 安装版时，在被控端开启「设置 → 开机自启」并完成授权，即可在重启或注销后用原设备 ID 和连接密码进入 X11 登录界面。手动登录 Linux 后，等待 CrossDesk 随桌面启动，再用同一 ID 重新连接。登录前仅支持查看画面和键鼠操作，暂不支持 Wayland 登录界面。；1.7.13-4 更新内容；新增功能与改进\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-4-20261221",
+          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-4-20261221/crossdesk-ios-arm64-unsigned-v1.7.13-4-20261221.ipa",
+          "size": 10695916
         }
       ],
       "version": "1.7.13",
-      "versionDate": "2026-12-20T02:43:08Z",
-      "versionDescription": "鸿蒙移动端兼容性 修复鸿蒙 API 20 下虚拟手柄摇杆和菜单圆点的绘制兼容性问题。；1.7.13-3 更新内容；问题修复\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-3-20261220",
-      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-3-20261220/crossdesk-ios-arm64-unsigned-v1.7.13-3-20261220.ipa",
-      "size": 10714103
+      "versionDate": "2026-12-20T21:41:59Z",
+      "versionDescription": "远控 Linux 登录界面 使用 Linux DEB 安装版时，在被控端开启「设置 → 开机自启」并完成授权，即可在重启或注销后用原设备 ID 和连接密码进入 X11 登录界面。手动登录 Linux 后，等待 CrossDesk 随桌面启动，再用同一 ID 重新连接。登录前仅支持查看画面和键鼠操作，暂不支持 Wayland 登录界面。；1.7.13-4 更新内容；新增功能与改进\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-4-20261221",
+      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-4-20261221/crossdesk-ios-arm64-unsigned-v1.7.13-4-20261221.ipa",
+      "size": 10695916
     },
     {
       "name": "Husk",
