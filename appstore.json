@@ -14,40 +14,40 @@
       "versions": [
         {
           "version": "2.5.4",
-          "buildVersion": "64",
+          "buildVersion": "67",
           "date": "2026-12-21T16:33:21Z",
           "localizedDescription": "2.5.4重要说明：；同步官方aid 通道只安装 aid 原生包；本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.4",
           "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-          "size": 66298618
+          "size": 66556358
         }
       ],
       "version": "2.5.4",
       "versionDate": "2026-12-21T16:33:21Z",
       "versionDescription": "2.5.4重要说明：；同步官方aid 通道只安装 aid 原生包；本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.4",
       "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-      "size": 66298618
+      "size": 66556358
     },
     {
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "插件门控的 Android 通用 Root 基建（默认不自带、不开启）：DSH Go 应用本身不附带 Root 能力，也不默认开放 Root 权限，App 侧对 Root 权限保持严格限制与中性协议门控（停用/卸载对应插件或进入安全模式时立即回收全部授权与进程）；本次仅预留底层插件门控基建，如有进阶需求请在充分了解系统与数据风险的前提下自行探索。；手机安装：只需下载 [dsh-go-2.2.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.2.0-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[dsh-go-windo\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.2.0",
+      "localizedDescription": "iOS 未签名包（自签安装）：[dsh-go-2.3.0-ios-unsigned.ipa](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）；手机与平板安装：；Android（推荐）：[dsh-go-2.3.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "2.2.0",
+          "version": "2.3.0",
           "buildVersion": "1",
-          "date": "2026-12-20T14:20:57Z",
-          "localizedDescription": "插件门控的 Android 通用 Root 基建（默认不自带、不开启）：DSH Go 应用本身不附带 Root 能力，也不默认开放 Root 权限，App 侧对 Root 权限保持严格限制与中性协议门控（停用/卸载对应插件或进入安全模式时立即回收全部授权与进程）；本次仅预留底层插件门控基建，如有进阶需求请在充分了解系统与数据风险的前提下自行探索。；手机安装：只需下载 [dsh-go-2.2.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.2.0-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[dsh-go-windo\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.2.0",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
-          "size": 171337977
+          "date": "2026-12-22T17:28:23Z",
+          "localizedDescription": "iOS 未签名包（自签安装）：[dsh-go-2.3.0-ios-unsigned.ipa](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）；手机与平板安装：；Android（推荐）：[dsh-go-2.3.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+          "size": 171934776
         }
       ],
-      "version": "2.2.0",
-      "versionDate": "2026-12-20T14:20:57Z",
-      "versionDescription": "插件门控的 Android 通用 Root 基建（默认不自带、不开启）：DSH Go 应用本身不附带 Root 能力，也不默认开放 Root 权限，App 侧对 Root 权限保持严格限制与中性协议门控（停用/卸载对应插件或进入安全模式时立即回收全部授权与进程）；本次仅预留底层插件门控基建，如有进阶需求请在充分了解系统与数据风险的前提下自行探索。；手机安装：只需下载 [dsh-go-2.2.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。；Windows 桌面端一键安装包（推荐）：下载 [dsh-go-windows-x64-2.2.0-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[dsh-go-windo\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.2.0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
-      "size": 171337977
+      "version": "2.3.0",
+      "versionDate": "2026-12-22T17:28:23Z",
+      "versionDescription": "iOS 未签名包（自签安装）：[dsh-go-2.3.0-ios-unsigned.ipa](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）；手机与平板安装：；Android（推荐）：[dsh-go-2.3.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+      "size": 171934776
     },
     {
       "name": "Mori",
@@ -163,23 +163,23 @@
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
-      "localizedDescription": "更新：新增应用通知音频库和设备配对功能；修复侧载版配对、音频选择及开启苹果智能后 Face ID 相关问题。\nRelease 原文：https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
+      "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/GestaltX/releases/tag/v1.2.4",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
-          "version": "1.1.1",
-          "buildVersion": "11140102",
-          "date": "2026-11-13T16:46:05Z",
-          "localizedDescription": "更新：新增应用通知音频库和设备配对功能；修复侧载版配对、音频选择及开启苹果智能后 Face ID 相关问题。\nRelease 原文：https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-          "size": 6774794
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/GestaltX/releases/tag/v1.2.4",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403
         }
       ],
-      "version": "1.1.1",
-      "versionDate": "2026-11-13T16:46:05Z",
-      "versionDescription": "更新：新增应用通知音频库和设备配对功能；修复侧载版配对、音频选择及开启苹果智能后 Face ID 相关问题。\nRelease 原文：https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-      "size": 6774794
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/GestaltX/releases/tag/v1.2.4",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403
     },
     {
       "name": "WCLab",
@@ -295,23 +295,23 @@
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.80\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.80",
+      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.90\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.80",
-          "buildVersion": "143",
-          "date": "2026-12-20T15:32:46Z",
-          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.80\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.80",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-          "size": 4250537
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22T12:24:13Z",
+          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.90\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521
         }
       ],
-      "version": "0.9.80",
-      "versionDate": "2026-12-20T15:32:46Z",
-      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.80\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.80",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-      "size": 4250537
+      "version": "0.9.90",
+      "versionDate": "2026-12-22T12:24:13Z",
+      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.90\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+      "size": 4304521
     },
     {
       "name": "crossdesk",
@@ -449,23 +449,23 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "1.新增：搜索页- APP ID查询 + 可以使用ID搜索\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.2.9",
+      "localizedDescription": "1.修复：修复已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.0",
       "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
       "versions": [
         {
-          "version": "3.2.9",
+          "version": "3.3.0",
           "buildVersion": "1",
-          "date": "2026-12-22T04:48:11Z",
-          "localizedDescription": "1.新增：搜索页- APP ID查询 + 可以使用ID搜索\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.2.9",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
-          "size": 70114894
+          "date": "2026-12-22T09:21:21Z",
+          "localizedDescription": "1.修复：修复已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.0",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+          "size": 70074513
         }
       ],
-      "version": "3.2.9",
-      "versionDate": "2026-12-22T04:48:11Z",
-      "versionDescription": "1.新增：搜索页- APP ID查询 + 可以使用ID搜索\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.2.9",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
-      "size": 70114894
+      "version": "3.3.0",
+      "versionDate": "2026-12-22T09:21:21Z",
+      "versionDescription": "1.修复：修复已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.0",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+      "size": 70074513
     },
     {
       "name": "3uFPSync-iOS",
