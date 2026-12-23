@@ -9,23 +9,23 @@
       "name": "ipadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
-      "localizedDescription": "2.5.4重要说明：；同步官方aid 通道只安装 aid 原生包；本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.4",
+      "localizedDescription": "2.5.6更新说明；同步官方ipadn原版2.5.6全部功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.6",
       "iconURL": "https://avatars.githubusercontent.com/u/22722447?v=4",
       "versions": [
         {
-          "version": "2.5.4",
-          "buildVersion": "67",
-          "date": "2026-12-21T16:33:21Z",
-          "localizedDescription": "2.5.4重要说明：；同步官方aid 通道只安装 aid 原生包；本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.4",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-          "size": 66556358
+          "version": "2.5.6",
+          "buildVersion": "62",
+          "date": "2026-12-23T16:31:51Z",
+          "localizedDescription": "2.5.6更新说明；同步官方ipadn原版2.5.6全部功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.6",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
+          "size": 69518168
         }
       ],
-      "version": "2.5.4",
-      "versionDate": "2026-12-21T16:33:21Z",
-      "versionDescription": "2.5.4重要说明：；同步官方aid 通道只安装 aid 原生包；本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.4",
-      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-      "size": 66556358
+      "version": "2.5.6",
+      "versionDate": "2026-12-23T16:31:51Z",
+      "versionDescription": "2.5.6更新说明；同步官方ipadn原版2.5.6全部功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.6",
+      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
+      "size": 69518168
     },
     {
       "name": "Mori",
@@ -97,23 +97,23 @@
       "name": "YumEdit",
       "bundleIdentifier": "com.hyumpix.yumedit",
       "developerName": "H4CNPE",
-      "localizedDescription": "更新：修复旧机型设备身份误判；可选择美版地区覆写、导入原始设备参数，并优化首页。注意：旧机型流程可能导致听写失效，请先备份；IPA 未签名，需 App Group 权限。\nRelease 原文：https://github.com/H4CNPE/YumEdit/releases/tag/v1.4.0",
+      "localizedDescription": "设备状态卡中的机型名称固定在滚动区域外，滚动状态信息时保持可见。；更新内容；新增「工具实现方式」二级页面，可在 badquery、worsequery 和 Splork(hotd0g) 三种漏洞实现之间切换，默认使用 Splork(hotd0g)。\nRelease 原文：https://github.com/H4CNPE/YumEdit/releases/tag/v3.0.0",
       "iconURL": "https://avatars.githubusercontent.com/u/174303337?v=4",
       "versions": [
         {
-          "version": "1.4.0",
-          "buildVersion": "21",
-          "date": "2026-11-21T08:46:26Z",
-          "localizedDescription": "更新：修复旧机型设备身份误判；可选择美版地区覆写、导入原始设备参数，并优化首页。注意：旧机型流程可能导致听写失效，请先备份；IPA 未签名，需 App Group 权限。\nRelease 原文：https://github.com/H4CNPE/YumEdit/releases/tag/v1.4.0",
-          "downloadURL": "https://github.com/H4CNPE/YumEdit/releases/download/v1.4.0/YumEdit-1.4.0-b21-unsigned.ipa",
-          "size": 3699031
+          "version": "3.0.0",
+          "buildVersion": "29",
+          "date": "2026-12-23T19:22:58Z",
+          "localizedDescription": "设备状态卡中的机型名称固定在滚动区域外，滚动状态信息时保持可见。；更新内容；新增「工具实现方式」二级页面，可在 badquery、worsequery 和 Splork(hotd0g) 三种漏洞实现之间切换，默认使用 Splork(hotd0g)。\nRelease 原文：https://github.com/H4CNPE/YumEdit/releases/tag/v3.0.0",
+          "downloadURL": "https://github.com/H4CNPE/YumEdit/releases/download/v3.0.0/YumEdit-3.0.0-unsigned.ipa",
+          "size": 3946449
         }
       ],
-      "version": "1.4.0",
-      "versionDate": "2026-11-21T08:46:26Z",
-      "versionDescription": "更新：修复旧机型设备身份误判；可选择美版地区覆写、导入原始设备参数，并优化首页。注意：旧机型流程可能导致听写失效，请先备份；IPA 未签名，需 App Group 权限。\nRelease 原文：https://github.com/H4CNPE/YumEdit/releases/tag/v1.4.0",
-      "downloadURL": "https://github.com/H4CNPE/YumEdit/releases/download/v1.4.0/YumEdit-1.4.0-b21-unsigned.ipa",
-      "size": 3699031
+      "version": "3.0.0",
+      "versionDate": "2026-12-23T19:22:58Z",
+      "versionDescription": "设备状态卡中的机型名称固定在滚动区域外，滚动状态信息时保持可见。；更新内容；新增「工具实现方式」二级页面，可在 badquery、worsequery 和 Splork(hotd0g) 三种漏洞实现之间切换，默认使用 Splork(hotd0g)。\nRelease 原文：https://github.com/H4CNPE/YumEdit/releases/tag/v3.0.0",
+      "downloadURL": "https://github.com/H4CNPE/YumEdit/releases/download/v3.0.0/YumEdit-3.0.0-unsigned.ipa",
+      "size": 3946449
     },
     {
       "name": "Facet",
@@ -158,6 +158,28 @@
       "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/GestaltX/releases/tag/v1.2.4",
       "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
       "size": 7142403
+    },
+    {
+      "name": "mloc",
+      "bundleIdentifier": "com.huami.mloc",
+      "developerName": "huami1314",
+      "localizedDescription": "> 本机隧道依赖 Network Extension 权限，需用具备该权限的证书签名安装。仅限你自己拥有并控制的设备。；基于 CVE-2026-114015 的 gs-loc MITM 下发本机定位：locationd 读到的 isSimulatedBySoftware 与 isProducedByAccessory 都是 false，不会被判定为模拟定位。；支持版本：iOS / iPadOS 26.0 – 27.3\nRelease 原文：https://github.com/huami1314/mloc/releases/tag/v1.4",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "43",
+          "date": "2026-12-22T22:00:34Z",
+          "localizedDescription": "> 本机隧道依赖 Network Extension 权限，需用具备该权限的证书签名安装。仅限你自己拥有并控制的设备。；基于 CVE-2026-114015 的 gs-loc MITM 下发本机定位：locationd 读到的 isSimulatedBySoftware 与 isProducedByAccessory 都是 false，不会被判定为模拟定位。；支持版本：iOS / iPadOS 26.0 – 27.3\nRelease 原文：https://github.com/huami1314/mloc/releases/tag/v1.4",
+          "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+          "size": 4095886
+        }
+      ],
+      "version": "1.4",
+      "versionDate": "2026-12-22T22:00:34Z",
+      "versionDescription": "> 本机隧道依赖 Network Extension 权限，需用具备该权限的证书签名安装。仅限你自己拥有并控制的设备。；基于 CVE-2026-114015 的 gs-loc MITM 下发本机定位：locationd 读到的 isSimulatedBySoftware 与 isProducedByAccessory 都是 false，不会被判定为模拟定位。；支持版本：iOS / iPadOS 26.0 – 27.3\nRelease 原文：https://github.com/huami1314/mloc/releases/tag/v1.4",
+      "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+      "size": 4095886
     },
     {
       "name": "WCLab",
@@ -251,45 +273,45 @@
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
-      "localizedDescription": "> 系统兼容与签名提示 / Compatibility & Signing Notes；> - 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。；> - 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
+      "localizedDescription": "> 签名与兼容性提示 / Signing & Compatibility Notes；> - 支持系统范围：iOS / iPadOS 26.0 - 27.4 beta（含 27.3 / 27.3.1）。；> - 使用全能签、轻松签等付费证书工具在 iOS 27.3+ 重签时，请勾选 「使用证书 Bundle ID」（确保 Bundle ID 与证书描述文件内的 App Group 匹配），安装后卸载旧图标；免费个人自签请使用 SideStore / AltStore / Feather。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.13",
       "iconURL": "https://avatars.githubusercontent.com/u/354704145?v=4",
       "versions": [
         {
-          "version": "1.0.12",
-          "buildVersion": "37",
-          "date": "2026-12-23T05:14:41Z",
-          "localizedDescription": "> 系统兼容与签名提示 / Compatibility & Signing Notes；> - 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。；> - 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-          "size": 7186804
+          "version": "1.0.13",
+          "buildVersion": "38",
+          "date": "2026-12-23T14:54:03Z",
+          "localizedDescription": "> 签名与兼容性提示 / Signing & Compatibility Notes；> - 支持系统范围：iOS / iPadOS 26.0 - 27.4 beta（含 27.3 / 27.3.1）。；> - 使用全能签、轻松签等付费证书工具在 iOS 27.3+ 重签时，请勾选 「使用证书 Bundle ID」（确保 Bundle ID 与证书描述文件内的 App Group 匹配），安装后卸载旧图标；免费个人自签请使用 SideStore / AltStore / Feather。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.13",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+          "size": 7195573
         }
       ],
-      "version": "1.0.12",
-      "versionDate": "2026-12-23T05:14:41Z",
-      "versionDescription": "> 系统兼容与签名提示 / Compatibility & Signing Notes；> - 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。；> - 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-      "size": 7186804
+      "version": "1.0.13",
+      "versionDate": "2026-12-23T14:54:03Z",
+      "versionDescription": "> 签名与兼容性提示 / Signing & Compatibility Notes；> - 支持系统范围：iOS / iPadOS 26.0 - 27.4 beta（含 27.3 / 27.3.1）。；> - 使用全能签、轻松签等付费证书工具在 iOS 27.3+ 重签时，请勾选 「使用证书 Bundle ID」（确保 Bundle ID 与证书描述文件内的 App Group 匹配），安装后卸载旧图标；免费个人自签请使用 SideStore / AltStore / Feather。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.13",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+      "size": 7195573
     },
     {
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.90\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.90",
-          "buildVersion": "144",
-          "date": "2026-12-22T12:24:13Z",
-          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.90\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-          "size": 4304521
+          "version": "0.9.91",
+          "buildVersion": "160",
+          "date": "2026-12-23T14:59:39Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "size": 4370774
         }
       ],
-      "version": "0.9.90",
-      "versionDate": "2026-12-22T12:24:13Z",
-      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.90\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-      "size": 4304521
+      "version": "0.9.91",
+      "versionDate": "2026-12-23T14:59:39Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+      "size": 4370774
     },
     {
       "name": "crossdesk",
@@ -554,6 +576,28 @@
       "versionDescription": "更新日志；一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\nRelease 原文：https://github.com/zhosix/sidekite/releases/tag/v2.3.1",
       "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.1/SideKite_2.3.1.ipa",
       "size": 64217163
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "localizedDescription": "安装与兼容提示；标准版可以在「选集」里直接换季，切集时也能看到当前分集的标题。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.9.3",
+      "iconURL": "https://avatars.githubusercontent.com/u/88264662?v=4",
+      "versions": [
+        {
+          "version": "3.9.3",
+          "buildVersion": "3.9.3",
+          "date": "2026-12-23T01:06:10Z",
+          "localizedDescription": "安装与兼容提示；标准版可以在「选集」里直接换季，切集时也能看到当前分集的标题。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.9.3",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+          "size": 8208212
+        }
+      ],
+      "version": "3.9.3",
+      "versionDate": "2026-12-23T01:06:10Z",
+      "versionDescription": "安装与兼容提示；标准版可以在「选集」里直接换季，切集时也能看到当前分集的标题。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.9.3",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+      "size": 8208212
     }
   ],
   "news": [],
