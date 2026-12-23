@@ -273,23 +273,23 @@
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
-      "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11",
+      "localizedDescription": "> 系统兼容与签名提示 / Compatibility & Signing Notes；> - 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。；> - 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
       "iconURL": "https://avatars.githubusercontent.com/u/354704145?v=4",
       "versions": [
         {
-          "version": "1.0.11",
-          "buildVersion": "36",
-          "date": "2026-12-16T03:08:01Z",
-          "localizedDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-          "size": 7104594
+          "version": "1.0.12",
+          "buildVersion": "37",
+          "date": "2026-12-23T05:14:41Z",
+          "localizedDescription": "> 系统兼容与签名提示 / Compatibility & Signing Notes；> - 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。；> - 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+          "size": 7186804
         }
       ],
-      "version": "1.0.11",
-      "versionDate": "2026-12-16T03:08:01Z",
-      "versionDescription": "> System Compatibility / 系统兼容性提示；> - Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).；> - Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-      "size": 7104594
+      "version": "1.0.12",
+      "versionDate": "2026-12-23T05:14:41Z",
+      "versionDescription": "> 系统兼容与签名提示 / Compatibility & Signing Notes；> - 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。；> - 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+      "size": 7186804
     },
     {
       "name": "WQFiles",
@@ -559,23 +559,23 @@
       "name": "sidekite",
       "bundleIdentifier": "com.zhosix.sidekite",
       "developerName": "zhosix",
-      "localizedDescription": "更新日志；一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\nRelease 原文：https://github.com/zhosix/sidekite/releases/tag/v2.2.8",
+      "localizedDescription": "新增Entitlements权限配置功能，可自行配置内存扩充、扩充虚拟地址空间等权限功能；重磅更新：新增免回环免Wi-Fi配对，有网就能用ID签，包括续签、ID签安装、高级应用管理等操作，全都不需要开本地回环，也不需要连Wi-Fi；一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\nRelease 原文：https://github.com/zhosix/sidekite/releases/tag/v2.3.0",
       "iconURL": "https://avatars.githubusercontent.com/u/111703871?v=4",
       "versions": [
         {
-          "version": "2.2.8",
-          "buildVersion": "20261219",
-          "date": "2026-12-18T22:51:27Z",
-          "localizedDescription": "更新日志；一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\nRelease 原文：https://github.com/zhosix/sidekite/releases/tag/v2.2.8",
-          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
-          "size": 61747465
+          "version": "2.3.0",
+          "buildVersion": "20261223",
+          "date": "2026-12-23T00:54:06Z",
+          "localizedDescription": "新增Entitlements权限配置功能，可自行配置内存扩充、扩充虚拟地址空间等权限功能；重磅更新：新增免回环免Wi-Fi配对，有网就能用ID签，包括续签、ID签安装、高级应用管理等操作，全都不需要开本地回环，也不需要连Wi-Fi；一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\nRelease 原文：https://github.com/zhosix/sidekite/releases/tag/v2.3.0",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
+          "size": 64168709
         }
       ],
-      "version": "2.2.8",
-      "versionDate": "2026-12-18T22:51:27Z",
-      "versionDescription": "更新日志；一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\nRelease 原文：https://github.com/zhosix/sidekite/releases/tag/v2.2.8",
-      "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
-      "size": 61747465
+      "version": "2.3.0",
+      "versionDate": "2026-12-23T00:54:06Z",
+      "versionDescription": "新增Entitlements权限配置功能，可自行配置内存扩充、扩充虚拟地址空间等权限功能；重磅更新：新增免回环免Wi-Fi配对，有网就能用ID签，包括续签、ID签安装、高级应用管理等操作，全都不需要开本地回环，也不需要连Wi-Fi；一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\nRelease 原文：https://github.com/zhosix/sidekite/releases/tag/v2.3.0",
+      "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
+      "size": 64168709
     }
   ],
   "news": [],
