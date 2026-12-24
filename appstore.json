@@ -9,23 +9,23 @@
       "name": "ipadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
-      "localizedDescription": "2.5.6更新说明；同步官方ipadn原版2.5.6全部功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.6",
+      "localizedDescription": "更新说明；增加账号订阅功能查看订阅记录；；修复一些已知bug\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.6.0",
       "iconURL": "https://avatars.githubusercontent.com/u/22722447?v=4",
       "versions": [
         {
-          "version": "2.5.6",
-          "buildVersion": "62",
-          "date": "2026-12-23T16:31:51Z",
-          "localizedDescription": "2.5.6更新说明；同步官方ipadn原版2.5.6全部功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.6",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
-          "size": 69518168
+          "version": "2.6.0",
+          "buildVersion": "63",
+          "date": "2026-12-24T14:35:38Z",
+          "localizedDescription": "更新说明；增加账号订阅功能查看订阅记录；；修复一些已知bug\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.6.0",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
+          "size": 69736731
         }
       ],
-      "version": "2.5.6",
-      "versionDate": "2026-12-23T16:31:51Z",
-      "versionDescription": "2.5.6更新说明；同步官方ipadn原版2.5.6全部功能\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.5.6",
-      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
-      "size": 69518168
+      "version": "2.6.0",
+      "versionDate": "2026-12-24T14:35:38Z",
+      "versionDescription": "更新说明；增加账号订阅功能查看订阅记录；；修复一些已知bug\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.6.0",
+      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
+      "size": 69736731
     },
     {
       "name": "dsh-Go",
@@ -53,21 +53,21 @@
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
+      "localizedDescription": "页面滑动：向左或向右滑动仅使用经典导航栏更改页面。；Mori 4.10.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
       "iconURL": "https://avatars.githubusercontent.com/u/153605562?v=4",
       "versions": [
         {
           "version": "4.10.0",
           "buildVersion": "29",
           "date": "2026-12-24T01:37:13Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
+          "localizedDescription": "页面滑动：向左或向右滑动仅使用经典导航栏更改页面。；Mori 4.10.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
           "size": 2337623
         }
       ],
       "version": "4.10.0",
       "versionDate": "2026-12-24T01:37:13Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
+      "versionDescription": "页面滑动：向左或向右滑动仅使用经典导航栏更改页面。；Mori 4.10.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
       "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
       "size": 2337623
     },
@@ -75,21 +75,21 @@
       "name": "iCTRL",
       "bundleIdentifier": "com.openminis.ictrl.uitests.xctrunner",
       "developerName": "OpenMinis",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
+      "localizedDescription": "人工智能友好的 iOS/iPadOS 自动化服务。告诉您的代理“我的 iPhone 正在 <ip>:8200 运行 iCTRL — 弄清楚如何驱动它。”它会读取设备上的手册并从中获取。可与任何可以发出 HTTP 请求的代理配合使用：OpenClaw、Hermes、Minis、Claude Code、Codex 等。；我需要哪种 IPA？；|文件 |需要吗？ |它是什么 |\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
       "iconURL": "https://avatars.githubusercontent.com/u/258441988?v=4",
       "versions": [
         {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-24T02:43:16Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
+          "localizedDescription": "人工智能友好的 iOS/iPadOS 自动化服务。告诉您的代理“我的 iPhone 正在 <ip>:8200 运行 iCTRL — 弄清楚如何驱动它。”它会读取设备上的手册并从中获取。可与任何可以发出 HTTP 请求的代理配合使用：OpenClaw、Hermes、Minis、Claude Code、Codex 等。；我需要哪种 IPA？；|文件 |需要吗？ |它是什么 |\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
           "downloadURL": "https://github.com/OpenMinis/iCTRL/releases/download/v1.98.26/iCTRLUITests-Runner.ipa",
           "size": 1891134
         }
       ],
       "version": "1.0",
       "versionDate": "2026-12-24T02:43:16Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
+      "versionDescription": "人工智能友好的 iOS/iPadOS 自动化服务。告诉您的代理“我的 iPhone 正在 <ip>:8200 运行 iCTRL — 弄清楚如何驱动它。”它会读取设备上的手册并从中获取。可与任何可以发出 HTTP 请求的代理配合使用：OpenClaw、Hermes、Minis、Claude Code、Codex 等。；我需要哪种 IPA？；|文件 |需要吗？ |它是什么 |\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
       "downloadURL": "https://github.com/OpenMinis/iCTRL/releases/download/v1.98.26/iCTRLUITests-Runner.ipa",
       "size": 1891134
     },
@@ -273,23 +273,23 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "新增纯 Dart 零依赖 DLNA 投屏（手机 / 平板 / 桌面均可用）：自动局域网 SSDP 发现智能电视与电视盒子（兼容酒店/民宿电视，支持手动输入 IP 兜底）；播放页遥控模式支持播放/暂停、进度拖动、音量调节、选集、切换画质/转码流，以及无缝切回本机续播。；更新亮点；智能直连 / 局域网中转双模式与清晰状态提示：普通公网直链由电视独立拉流（页面绿标提示可放心锁屏或退出）；网盘及防盗链片源自动按需开启临时局域网中转端口（页面琥珀标明确提示需保持本页在前台并防息屏，停投即关端口、零 Cookie 泄露）。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.33",
+      "localizedDescription": "更新亮点；彻底修复直播页面退出死循环：固定 CupoShell 导航页面状态，防止手机横竖屏切换跨越 840dp 断点时重建 LivePage 进而再次触发自动进入直播。；彻底修复播放页无法返回与自锁：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 goBack 键路由。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.34",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.33",
-          "buildVersion": "34",
-          "date": "2026-12-24T08:13:35Z",
-          "localizedDescription": "新增纯 Dart 零依赖 DLNA 投屏（手机 / 平板 / 桌面均可用）：自动局域网 SSDP 发现智能电视与电视盒子（兼容酒店/民宿电视，支持手动输入 IP 兜底）；播放页遥控模式支持播放/暂停、进度拖动、音量调节、选集、切换画质/转码流，以及无缝切回本机续播。；更新亮点；智能直连 / 局域网中转双模式与清晰状态提示：普通公网直链由电视独立拉流（页面绿标提示可放心锁屏或退出）；网盘及防盗链片源自动按需开启临时局域网中转端口（页面琥珀标明确提示需保持本页在前台并防息屏，停投即关端口、零 Cookie 泄露）。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.33",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.33/CupO-X-v1.0.33-ios-unsigned.ipa",
-          "size": 17032975
+          "version": "1.0.34",
+          "buildVersion": "35",
+          "date": "2026-12-24T11:05:18Z",
+          "localizedDescription": "更新亮点；彻底修复直播页面退出死循环：固定 CupoShell 导航页面状态，防止手机横竖屏切换跨越 840dp 断点时重建 LivePage 进而再次触发自动进入直播。；彻底修复播放页无法返回与自锁：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 goBack 键路由。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.34",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
+          "size": 17035032
         }
       ],
-      "version": "1.0.33",
-      "versionDate": "2026-12-24T08:13:35Z",
-      "versionDescription": "新增纯 Dart 零依赖 DLNA 投屏（手机 / 平板 / 桌面均可用）：自动局域网 SSDP 发现智能电视与电视盒子（兼容酒店/民宿电视，支持手动输入 IP 兜底）；播放页遥控模式支持播放/暂停、进度拖动、音量调节、选集、切换画质/转码流，以及无缝切回本机续播。；更新亮点；智能直连 / 局域网中转双模式与清晰状态提示：普通公网直链由电视独立拉流（页面绿标提示可放心锁屏或退出）；网盘及防盗链片源自动按需开启临时局域网中转端口（页面琥珀标明确提示需保持本页在前台并防息屏，停投即关端口、零 Cookie 泄露）。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.33",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.33/CupO-X-v1.0.33-ios-unsigned.ipa",
-      "size": 17032975
+      "version": "1.0.34",
+      "versionDate": "2026-12-24T11:05:18Z",
+      "versionDescription": "更新亮点；彻底修复直播页面退出死循环：固定 CupoShell 导航页面状态，防止手机横竖屏切换跨越 840dp 断点时重建 LivePage 进而再次触发自动进入直播。；彻底修复播放页无法返回与自锁：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 goBack 键路由。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.34",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
+      "size": 17035032
     },
     {
       "name": "Erosion-CN",
@@ -317,23 +317,23 @@
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91",
+      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.92\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.92",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.91",
-          "buildVersion": "160",
-          "date": "2026-12-23T14:59:39Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-          "size": 4370774
+          "version": "0.9.92",
+          "buildVersion": "161",
+          "date": "2026-12-24T13:22:11Z",
+          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.92\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.92",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "size": 4390961
         }
       ],
-      "version": "0.9.91",
-      "versionDate": "2026-12-23T14:59:39Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-      "size": 4370774
+      "version": "0.9.92",
+      "versionDate": "2026-12-24T13:22:11Z",
+      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.92\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.92",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+      "size": 4390961
     },
     {
       "name": "crossdesk",
@@ -402,46 +402,24 @@
       "size": 35403538
     },
     {
-      "name": "ipadn",
-      "bundleIdentifier": "app.local.iPadn",
-      "developerName": "mengangs",
-      "localizedDescription": "更新：修复 iOS 16 和 iOS 27 版本记录闪退及 iPad 导航问题；TestFlight 支持 Apple TV 测试包，商店地区可自定义排序。注意：IPA 未签名，TestFlight 功能为实验性。\nRelease 原文：https://github.com/mengangs/ipadn/releases/tag/v2.3.5",
-      "iconURL": "https://avatars.githubusercontent.com/u/138592982?v=4",
-      "versions": [
-        {
-          "version": "2.3.5",
-          "buildVersion": "41",
-          "date": "2026-11-23T15:22:43Z",
-          "localizedDescription": "更新：修复 iOS 16 和 iOS 27 版本记录闪退及 iPad 导航问题；TestFlight 支持 Apple TV 测试包，商店地区可自定义排序。注意：IPA 未签名，TestFlight 功能为实验性。\nRelease 原文：https://github.com/mengangs/ipadn/releases/tag/v2.3.5",
-          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-          "size": 50052300
-        }
-      ],
-      "version": "2.3.5",
-      "versionDate": "2026-11-23T15:22:43Z",
-      "versionDescription": "更新：修复 iOS 16 和 iOS 27 版本记录闪退及 iPad 导航问题；TestFlight 支持 Apple TV 测试包，商店地区可自定义排序。注意：IPA 未签名，TestFlight 功能为实验性。\nRelease 原文：https://github.com/mengangs/ipadn/releases/tag/v2.3.5",
-      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-      "size": 50052300
-    },
-    {
       "name": "iCTRL",
       "bundleIdentifier": "com.openminis.ictrl",
       "developerName": "OpenMinis",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
+      "localizedDescription": "人工智能友好的 iOS/iPadOS 自动化服务。告诉您的代理“我的 iPhone 正在 <ip>:8200 运行 iCTRL — 弄清楚如何驱动它。”它会读取设备上的手册并从中获取。可与任何可以发出 HTTP 请求的代理配合使用：OpenClaw、Hermes、Minis、Claude Code、Codex 等。；我需要哪种 IPA？；|文件 |需要吗？ |它是什么 |\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
       "iconURL": "https://avatars.githubusercontent.com/u/258441988?v=4",
       "versions": [
         {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-24T02:43:16Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
+          "localizedDescription": "人工智能友好的 iOS/iPadOS 自动化服务。告诉您的代理“我的 iPhone 正在 <ip>:8200 运行 iCTRL — 弄清楚如何驱动它。”它会读取设备上的手册并从中获取。可与任何可以发出 HTTP 请求的代理配合使用：OpenClaw、Hermes、Minis、Claude Code、Codex 等。；我需要哪种 IPA？；|文件 |需要吗？ |它是什么 |\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
           "downloadURL": "https://github.com/OpenMinis/iCTRL/releases/download/v1.98.26/iCTRL.ipa",
           "size": 8841295
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-12-24T02:43:16Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
+      "versionDescription": "人工智能友好的 iOS/iPadOS 自动化服务。告诉您的代理“我的 iPhone 正在 <ip>:8200 运行 iCTRL — 弄清楚如何驱动它。”它会读取设备上的手册并从中获取。可与任何可以发出 HTTP 请求的代理配合使用：OpenClaw、Hermes、Minis、Claude Code、Codex 等。；我需要哪种 IPA？；|文件 |需要吗？ |它是什么 |\nRelease 原文：https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
       "downloadURL": "https://github.com/OpenMinis/iCTRL/releases/download/v1.98.26/iCTRL.ipa",
       "size": 8841295
     },
@@ -471,23 +449,23 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "1.修复：修复已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.0",
+      "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.1",
       "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
       "versions": [
         {
-          "version": "3.3.0",
+          "version": "3.3.1",
           "buildVersion": "1",
-          "date": "2026-12-22T09:21:21Z",
-          "localizedDescription": "1.修复：修复已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.0",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-          "size": 70074513
+          "date": "2026-12-24T08:52:22Z",
+          "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.1",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "size": 70117452
         }
       ],
-      "version": "3.3.0",
-      "versionDate": "2026-12-22T09:21:21Z",
-      "versionDescription": "1.修复：修复已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.0",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-      "size": 70074513
+      "version": "3.3.1",
+      "versionDate": "2026-12-24T08:52:22Z",
+      "versionDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.1",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+      "size": 70117452
     },
     {
       "name": "3uFPSync-iOS",
@@ -554,6 +532,28 @@
       "versionDescription": "Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。；新增；登录窗口支持「短信验证码」与「网页登录」。\nRelease 原文：https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.7",
       "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
       "size": 11253583
+    },
+    {
+      "name": "PureLive",
+      "bundleIdentifier": "com.mystyle.purelive.liu",
+      "developerName": "wzgrx",
+      "localizedDescription": "修复Linux自5.7.0起部分桌面环境直播画面正常但完全无声的问题：默认恢复内核音频设备探测，避免强制ALSA加载构建机插件目录。；修复专家音频输出中的auto和空值处理，按各平台默认方式选择；明确选择的驱动、禁音及Android回退策略保留。；补充Ubuntu24.04.5正式新旧库对照和真实应用音频回路验收，验证生成440Hz音频的非零PCM输出，避免仅凭视频画面判断声音正常。\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v5.7.3",
+      "iconURL": "https://avatars.githubusercontent.com/u/39661556?v=4",
+      "versions": [
+        {
+          "version": "5.7.3",
+          "buildVersion": "5149",
+          "date": "2026-11-26T15:41:20Z",
+          "localizedDescription": "修复Linux自5.7.0起部分桌面环境直播画面正常但完全无声的问题：默认恢复内核音频设备探测，避免强制ALSA加载构建机插件目录。；修复专家音频输出中的auto和空值处理，按各平台默认方式选择；明确选择的驱动、禁音及Android回退策略保留。；补充Ubuntu24.04.5正式新旧库对照和真实应用音频回路验收，验证生成440Hz音频的非零PCM输出，避免仅凭视频画面判断声音正常。\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v5.7.3",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.7.3/PureLive-5.7.3-5149-ios-trollstore.ipa",
+          "size": 60763645
+        }
+      ],
+      "version": "5.7.3",
+      "versionDate": "2026-11-26T15:41:20Z",
+      "versionDescription": "修复Linux自5.7.0起部分桌面环境直播画面正常但完全无声的问题：默认恢复内核音频设备探测，避免强制ALSA加载构建机插件目录。；修复专家音频输出中的auto和空值处理，按各平台默认方式选择；明确选择的驱动、禁音及Android回退策略保留。；补充Ubuntu24.04.5正式新旧库对照和真实应用音频回路验收，验证生成440Hz音频的非零PCM输出，避免仅凭视频画面判断声音正常。\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v5.7.3",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.7.3/PureLive-5.7.3-5149-ios-trollstore.ipa",
+      "size": 60763645
     },
     {
       "name": "LiquidGlassHelper",

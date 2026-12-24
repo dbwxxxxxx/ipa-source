@@ -160,5 +160,23 @@
     "tag": "v0.9.90",
     "body_sha256": "0df3b7caf35928071803d5d5c9cf79958676a132c6b91164b55cb0df821b62c5",
     "summary": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.90"
+  },
+  "coflyn/Mori@v4.10.0": {
+    "repo": "coflyn/Mori",
+    "tag": "v4.10.0",
+    "body_sha256": "778f14770f5563640cf17abcaa0e6b1d92fba3836b2cc85fd5530960d09e6f4a",
+    "summary": "页面滑动：向左或向右滑动仅使用经典导航栏更改页面。；Mori 4.10.0 的新增功能；新功能和增强功能"
+  },
+  "kolbicz/WQFiles@v0.9.92": {
+    "repo": "kolbicz/WQFiles",
+    "tag": "v0.9.92",
+    "body_sha256": "5ba3439fbaf13c7ea8bde33796d40965a69acb6c2c58fa7ecfd6e431623a4d61",
+    "summary": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 和 iOS 27 上，它需要 FileProvider 载体。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.92"
+  },
+  "OpenMinis/iCTRL@v1.98.26": {
+    "repo": "OpenMinis/iCTRL",
+    "tag": "v1.98.26",
+    "body_sha256": "64adcbe9d7ca8e913537c29d36f4fff2753b4468220420defa4b1dc9705d0515",
+    "summary": "人工智能友好的 iOS/iPadOS 自动化服务。告诉您的代理“我的 iPhone 正在 <ip>:8200 运行 iCTRL — 弄清楚如何驱动它。”它会读取设备上的手册并从中获取。可与任何可以发出 HTTP 请求的代理配合使用：OpenClaw、Hermes、Minis、Claude Code、Codex 等。；我需要哪种 IPA？；|文件 |需要吗？ |它是什么 |"
   }
 }
