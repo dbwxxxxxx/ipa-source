@@ -178,5 +178,17 @@
     "tag": "v1.98.26",
     "body_sha256": "64adcbe9d7ca8e913537c29d36f4fff2753b4468220420defa4b1dc9705d0515",
     "summary": "人工智能友好的 iOS/iPadOS 自动化服务。告诉您的代理“我的 iPhone 正在 <ip>:8200 运行 iCTRL — 弄清楚如何驱动它。”它会读取设备上的手册并从中获取。可与任何可以发出 HTTP 请求的代理配合使用：OpenClaw、Hermes、Minis、Claude Code、Codex 等。；我需要哪种 IPA？；|文件 |需要吗？ |它是什么 |"
+  },
+  "imxieyi/Kernarium@andarium-1.4": {
+    "repo": "imxieyi/Kernarium",
+    "tag": "andarium-1.4",
+    "body_sha256": "dbe66ed51343a25933783894e6b03f7948e7f107fd6e7a4241a4d7aa1bc6c85d",
+    "summary": "Face ID 和 Touch ID：解锁 Android 并登录应用程序。在“主页安全”下将其打开。下次启动后，在 Android 的设置中设置 PIN 并添加指纹。；剪贴板：Android 和此设备可以双向共享复制的文本。在“主页”的“功能”下将其打开，您还可以在其中看到如何允许粘贴，而无需每次 iOS 询问。；设备发现：Android 应用程序可以查找本地网络上的打印机、扬声器和其他设备。在“主页的功能”下将其打开。"
+  },
+  "NeoFreeBird/app@v6.12.0": {
+    "repo": "NeoFreeBird/app",
+    "tag": "v6.12.0",
+    "body_sha256": "38ad79044958aaf68e78b39db32a938efae8e423f1d73b9cd3879e40cf3eb208",
+    "summary": "版本6.12.0；X 更新至 12.53；更新了“复制个人资料详细信息”菜单以使用更新的菜单设计"
   }
 }

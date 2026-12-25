@@ -229,23 +229,23 @@
       "name": "Kernarium",
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.3",
+      "localizedDescription": "Face ID 和 Touch ID：解锁 Android 并登录应用程序。在“主页安全”下将其打开。下次启动后，在 Android 的设置中设置 PIN 并添加指纹。；剪贴板：Android 和此设备可以双向共享复制的文本。在“主页”的“功能”下将其打开，您还可以在其中看到如何允许粘贴，而无需每次 iOS 询问。；设备发现：Android 应用程序可以查找本地网络上的打印机、扬声器和其他设备。在“主页的功能”下将其打开。\nRelease 原文：https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.4",
       "iconURL": "https://avatars.githubusercontent.com/u/20365903?v=4",
       "versions": [
         {
-          "version": "1.3",
-          "buildVersion": "20",
-          "date": "2026-12-15T00:13:32Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.3",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
-          "size": 1274099672
+          "version": "1.4",
+          "buildVersion": "27",
+          "date": "2026-12-25T17:17:42Z",
+          "localizedDescription": "Face ID 和 Touch ID：解锁 Android 并登录应用程序。在“主页安全”下将其打开。下次启动后，在 Android 的设置中设置 PIN 并添加指纹。；剪贴板：Android 和此设备可以双向共享复制的文本。在“主页”的“功能”下将其打开，您还可以在其中看到如何允许粘贴，而无需每次 iOS 询问。；设备发现：Android 应用程序可以查找本地网络上的打印机、扬声器和其他设备。在“主页的功能”下将其打开。\nRelease 原文：https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.4",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+          "size": 1288224509
         }
       ],
-      "version": "1.3",
-      "versionDate": "2026-12-15T00:13:32Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.3",
-      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
-      "size": 1274099672
+      "version": "1.4",
+      "versionDate": "2026-12-25T17:17:42Z",
+      "versionDescription": "Face ID 和 Touch ID：解锁 Android 并登录应用程序。在“主页安全”下将其打开。下次启动后，在 Android 的设置中设置 PIN 并添加指纹。；剪贴板：Android 和此设备可以双向共享复制的文本。在“主页”的“功能”下将其打开，您还可以在其中看到如何允许粘贴，而无需每次 iOS 询问。；设备发现：Android 应用程序可以查找本地网络上的打印机、扬声器和其他设备。在“主页的功能”下将其打开。\nRelease 原文：https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.4",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+      "size": 1288224509
     },
     {
       "name": "S2Arm",
@@ -427,21 +427,21 @@
       "name": "app",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/NeoFreeBird/app/releases/tag/v6.12.0",
+      "localizedDescription": "版本6.12.0；X 更新至 12.53；更新了“复制个人资料详细信息”菜单以使用更新的菜单设计\nRelease 原文：https://github.com/NeoFreeBird/app/releases/tag/v6.12.0",
       "iconURL": "https://avatars.githubusercontent.com/u/223575074?v=4",
       "versions": [
         {
           "version": "12.53",
           "buildVersion": "29",
           "date": "2026-12-17T18:54:31Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/NeoFreeBird/app/releases/tag/v6.12.0",
+          "localizedDescription": "版本6.12.0；X 更新至 12.53；更新了“复制个人资料详细信息”菜单以使用更新的菜单设计\nRelease 原文：https://github.com/NeoFreeBird/app/releases/tag/v6.12.0",
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
           "size": 307178053
         }
       ],
       "version": "12.53",
       "versionDate": "2026-12-17T18:54:31Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/NeoFreeBird/app/releases/tag/v6.12.0",
+      "versionDescription": "版本6.12.0；X 更新至 12.53；更新了“复制个人资料详细信息”菜单以使用更新的菜单设计\nRelease 原文：https://github.com/NeoFreeBird/app/releases/tag/v6.12.0",
       "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
       "size": 307178053
     },
@@ -493,23 +493,23 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.1",
+      "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.2",
       "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
       "versions": [
         {
-          "version": "3.3.1",
+          "version": "3.3.2",
           "buildVersion": "1",
-          "date": "2026-12-24T08:52:22Z",
-          "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.1",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-          "size": 70117452
+          "date": "2026-12-25T17:39:02Z",
+          "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.2",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+          "size": 70257601
         }
       ],
-      "version": "3.3.1",
-      "versionDate": "2026-12-24T08:52:22Z",
-      "versionDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.1",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-      "size": 70117452
+      "version": "3.3.2",
+      "versionDate": "2026-12-25T17:39:02Z",
+      "versionDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.2",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+      "size": 70257601
     },
     {
       "name": "3uFPSync-iOS",
