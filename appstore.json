@@ -9,23 +9,23 @@
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "iPhone SE2、iPhone 11系列；iPhone Duo 预装版本；iPhone 17 Pro 最大\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.3",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
-          "date": "2026-12-26T12:36:13Z",
-          "localizedDescription": "iPhone SE2、iPhone 11系列；iPhone Duo 预装版本；iPhone 17 Pro 最大\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.3",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.3/FilzaJailed27.ipa",
-          "size": 21255578
+          "date": "2026-12-26T23:03:26Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
+          "size": 21282612
         }
       ],
       "version": "5.0.1",
-      "versionDate": "2026-12-26T12:36:13Z",
-      "versionDescription": "iPhone SE2、iPhone 11系列；iPhone Duo 预装版本；iPhone 17 Pro 最大\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.3",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.3/FilzaJailed27.ipa",
-      "size": 21255578
+      "versionDate": "2026-12-26T23:03:26Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
+      "size": 21282612
     },
     {
       "name": "ipadn",
@@ -510,6 +510,28 @@
       "versionDescription": "> 只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。；> 其他机型、iOS 版本、微信版本均未测试。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。；> 使用造成的任何后果由使用者自行承担，作者不承担任何责任。\nRelease 原文：https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.2",
       "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
       "size": 677731
+    },
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.example.calk1.lara",
+      "developerName": "Ping-2o",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.11",
+      "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
+      "versions": [
+        {
+          "version": "1.0.11",
+          "buildVersion": "12",
+          "date": "2026-12-26T18:15:54Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.11",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.11/lara-f2.ipa",
+          "size": 6186319
+        }
+      ],
+      "version": "1.0.11",
+      "versionDate": "2026-12-26T18:15:54Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.11",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.11/lara-f2.ipa",
+      "size": 6186319
     },
     {
       "name": "APP",
