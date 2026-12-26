@@ -196,5 +196,11 @@
     "tag": "v0.9.93",
     "body_sha256": "33db9bfd453a6048f76d6551f54d6f029d863a53cd795505b189a26d95e142fd",
     "summary": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.93"
+  },
+  "34306/FilzaJailed27@3.3": {
+    "repo": "34306/FilzaJailed27",
+    "tag": "3.3",
+    "body_sha256": "71f7fcfff80c667dc8bcbd6cd4d9850b67bef2a943f216b8e4d551492a8ffac2",
+    "summary": "iPhone SE2、iPhone 11系列；iPhone Duo 预装版本；iPhone 17 Pro 最大"
   }
 }
