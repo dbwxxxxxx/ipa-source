@@ -202,5 +202,23 @@
     "tag": "3.3",
     "body_sha256": "71f7fcfff80c667dc8bcbd6cd4d9850b67bef2a943f216b8e4d551492a8ffac2",
     "summary": "iPhone SE2、iPhone 11系列；iPhone Duo 预装版本；iPhone 17 Pro 最大"
+  },
+  "34306/FilzaJailed27@3.4": {
+    "repo": "34306/FilzaJailed27",
+    "tag": "3.4",
+    "body_sha256": "d8cea83a4363093724bfba9abb4bba98e5528dece879451af04724ad72f46b0f",
+    "summary": "文件权限；希望修复：；稳定的东西"
+  },
+  "Leviidev/Husk@3.5": {
+    "repo": "Leviidev/Husk",
+    "tag": "3.5",
+    "body_sha256": "3ab8284c5b8fe44cf6845029c3da55d46e5588b58f43d120613f044d2c4b7da4",
+    "summary": "较旧的模拟 Android 的大小取决于您的设备实际可以提供的内存；3.5 获得在 iOS 27 上运行的内置 JIT，启动 Ren'Py 游戏，并添加了一个实验性的 Android 17，您可以在 Husk 中下载。该库还获得文件夹和隐藏的应用程序，并且修复了许多崩溃和内存问题。；iOS 27 上的内置 JIT"
+  },
+  "Ping-2o/lara-f2@v1.0.13": {
+    "repo": "Ping-2o/lara-f2",
+    "tag": "v1.0.13",
+    "body_sha256": "864df2c14d83e40627b25d40da43c456bd27bf569b3af67ebf42cfe2f14fc1cf",
+    "summary": "检查滑动地址是逻辑内核VA。没有针对每台设备的硬编码；拉拉-f2 v1.0.13；针对宽 VA 签名指针的自测试/套接字载体划痕修复（问题 #34）。"
   }
 }

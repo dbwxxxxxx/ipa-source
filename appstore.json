@@ -9,21 +9,21 @@
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
+      "localizedDescription": "文件权限；希望修复：；稳定的东西\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
           "date": "2026-12-26T23:03:26Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
+          "localizedDescription": "文件权限；希望修复：；稳定的东西\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
           "size": 21282612
         }
       ],
       "version": "5.0.1",
       "versionDate": "2026-12-26T23:03:26Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
+      "versionDescription": "文件权限；希望修复：；稳定的东西\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
       "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
       "size": 21282612
     },
@@ -405,23 +405,23 @@
       "name": "Husk",
       "bundleIdentifier": "com.husk.app",
       "developerName": "Leviidev",
-      "localizedDescription": "更新：提升 Android 应用、图形与框架兼容性，减少内存不足崩溃；修复 iOS 27 导入证书崩溃。注意：部分游戏需 JIT；依赖 Google Play 服务的应用仍无法运行。\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.4",
+      "localizedDescription": "较旧的模拟 Android 的大小取决于您的设备实际可以提供的内存；3.5 获得在 iOS 27 上运行的内置 JIT，启动 Ren'Py 游戏，并添加了一个实验性的 Android 17，您可以在 Husk 中下载。该库还获得文件夹和隐藏的应用程序，并且修复了许多崩溃和内存问题。；iOS 27 上的内置 JIT\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.5",
       "iconURL": "https://avatars.githubusercontent.com/u/281482210?v=4",
       "versions": [
         {
-          "version": "3.4",
-          "buildVersion": "149",
-          "date": "2026-11-05T03:33:53Z",
-          "localizedDescription": "更新：提升 Android 应用、图形与框架兼容性，减少内存不足崩溃；修复 iOS 27 导入证书崩溃。注意：部分游戏需 JIT；依赖 Google Play 服务的应用仍无法运行。\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.4",
-          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
-          "size": 142303569
+          "version": "3.5",
+          "buildVersion": "150",
+          "date": "2026-12-27T05:00:57Z",
+          "localizedDescription": "较旧的模拟 Android 的大小取决于您的设备实际可以提供的内存；3.5 获得在 iOS 27 上运行的内置 JIT，启动 Ren'Py 游戏，并添加了一个实验性的 Android 17，您可以在 Husk 中下载。该库还获得文件夹和隐藏的应用程序，并且修复了许多崩溃和内存问题。；iOS 27 上的内置 JIT\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.5",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+          "size": 316417852
         }
       ],
-      "version": "3.4",
-      "versionDate": "2026-11-05T03:33:53Z",
-      "versionDescription": "更新：提升 Android 应用、图形与框架兼容性，减少内存不足崩溃；修复 iOS 27 导入证书崩溃。注意：部分游戏需 JIT；依赖 Google Play 服务的应用仍无法运行。\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.4",
-      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
-      "size": 142303569
+      "version": "3.5",
+      "versionDate": "2026-12-27T05:00:57Z",
+      "versionDescription": "较旧的模拟 Android 的大小取决于您的设备实际可以提供的内存；3.5 获得在 iOS 27 上运行的内置 JIT，启动 Ren'Py 游戏，并添加了一个实验性的 Android 17，您可以在 Husk 中下载。该库还获得文件夹和隐藏的应用程序，并且修复了许多崩溃和内存问题。；iOS 27 上的内置 JIT\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.5",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+      "size": 316417852
     },
     {
       "name": "LiveContainer",
@@ -515,23 +515,23 @@
       "name": "lara-f2",
       "bundleIdentifier": "com.example.calk1.lara",
       "developerName": "Ping-2o",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.11",
+      "localizedDescription": "检查滑动地址是逻辑内核VA。没有针对每台设备的硬编码；拉拉-f2 v1.0.13；针对宽 VA 签名指针的自测试/套接字载体划痕修复（问题 #34）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.13",
       "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
       "versions": [
         {
-          "version": "1.0.11",
-          "buildVersion": "12",
-          "date": "2026-12-26T18:15:54Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.11",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.11/lara-f2.ipa",
-          "size": 6186319
+          "version": "1.0.13",
+          "buildVersion": "14",
+          "date": "2026-12-27T05:27:04Z",
+          "localizedDescription": "检查滑动地址是逻辑内核VA。没有针对每台设备的硬编码；拉拉-f2 v1.0.13；针对宽 VA 签名指针的自测试/套接字载体划痕修复（问题 #34）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.13",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.13/lara-f2.ipa",
+          "size": 6192945
         }
       ],
-      "version": "1.0.11",
-      "versionDate": "2026-12-26T18:15:54Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.11",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.11/lara-f2.ipa",
-      "size": 6186319
+      "version": "1.0.13",
+      "versionDate": "2026-12-27T05:27:04Z",
+      "versionDescription": "检查滑动地址是逻辑内核VA。没有针对每台设备的硬编码；拉拉-f2 v1.0.13；针对宽 VA 签名指针的自测试/套接字载体划痕修复（问题 #34）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.13",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.13/lara-f2.ipa",
+      "size": 6192945
     },
     {
       "name": "APP",
