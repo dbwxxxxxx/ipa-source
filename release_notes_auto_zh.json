@@ -256,5 +256,23 @@
     "tag": "30",
     "body_sha256": "12bd4290192968bb884a3fe67be77833b10b2e5007ef083fd8227de7cc986f3e",
     "summary": "错误修复和稳定性增强"
+  },
+  "34306/FilzaJailed27@3.6": {
+    "repo": "34306/FilzaJailed27",
+    "tag": "3.6",
+    "body_sha256": "fb45dba1b9cee1fed04dea66e7ccfb6aee7d5a3ef7695485004d00b45894b485",
+    "summary": "此修复仅在 iPad M5 上进行了检查；我没有 A13 设备。在 A13 上，打开应用程序后第一次权限更改仍可能需要几分钟，并且应用程序在此期间不会响应。请稍等。；iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1：更改文件所有者失败，pid N 不在 allproc 上（#114）。在这些手机上，内核读取大约需要两秒钟，因此进程列表在运行时可能会发生变化。现在步行已恢复 (564b4ab)。；尚未修复：27.0 和 27.0.1 上的 iPhone 11 / 11 Pro / SE 2 (#110)。"
+  },
+  "kolbicz/WQFiles@v0.9.94": {
+    "repo": "kolbicz/WQFiles",
+    "tag": "v0.9.94",
+    "body_sha256": "f12956279d420b1dca94bcd2bb345a5757684fbc640fb091c798c72bf70bcdae",
+    "summary": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.94"
+  },
+  "Ping-2o/lara-f2@v1.0.30": {
+    "repo": "Ping-2o/lara-f2",
+    "tag": "v1.0.30",
+    "body_sha256": "fcf3107c9d77cb384270da17a8cce2142f6f80caa6a55f8fb24e322ae66f1b90",
+    "summary": "kIOReturnBadArgument 上的输入/输出大小一次（无设备/构建门）并保持；拉拉-f2 v1.0.30；P2 修复：后台/前台生命周期冻结 (#94)、A19 Pro 沙盒 MTE 标签恐慌"
   }
 }

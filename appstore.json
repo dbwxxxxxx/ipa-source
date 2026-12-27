@@ -9,23 +9,23 @@
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "文件权限：在root或installd拥有的文件夹（应用程序包、/var/preferences等）中粘贴/替换/删除/重命名/创建。当操作被拒绝时，挡道的物品将被交给移动设备并重复操作。系统卷（/sbin、/System、...）上的所有内容都保持只读状态。；可以列出只有 root 可以打开的文件夹（模式 700，例如 /var/root）；错误警报的复制按钮现在也包含日志的开头\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.5",
+      "localizedDescription": "此修复仅在 iPad M5 上进行了检查；我没有 A13 设备。在 A13 上，打开应用程序后第一次权限更改仍可能需要几分钟，并且应用程序在此期间不会响应。请稍等。；iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1：更改文件所有者失败，pid N 不在 allproc 上（#114）。在这些手机上，内核读取大约需要两秒钟，因此进程列表在运行时可能会发生变化。现在步行已恢复 (564b4ab)。；尚未修复：27.0 和 27.0.1 上的 iPhone 11 / 11 Pro / SE 2 (#110)。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.6",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
-          "date": "2026-12-27T10:24:13Z",
-          "localizedDescription": "文件权限：在root或installd拥有的文件夹（应用程序包、/var/preferences等）中粘贴/替换/删除/重命名/创建。当操作被拒绝时，挡道的物品将被交给移动设备并重复操作。系统卷（/sbin、/System、...）上的所有内容都保持只读状态。；可以列出只有 root 可以打开的文件夹（模式 700，例如 /var/root）；错误警报的复制按钮现在也包含日志的开头\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.5",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
-          "size": 21303642
+          "date": "2026-12-27T14:01:13Z",
+          "localizedDescription": "此修复仅在 iPad M5 上进行了检查；我没有 A13 设备。在 A13 上，打开应用程序后第一次权限更改仍可能需要几分钟，并且应用程序在此期间不会响应。请稍等。；iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1：更改文件所有者失败，pid N 不在 allproc 上（#114）。在这些手机上，内核读取大约需要两秒钟，因此进程列表在运行时可能会发生变化。现在步行已恢复 (564b4ab)。；尚未修复：27.0 和 27.0.1 上的 iPhone 11 / 11 Pro / SE 2 (#110)。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.6",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
+          "size": 21304979
         }
       ],
       "version": "5.0.1",
-      "versionDate": "2026-12-27T10:24:13Z",
-      "versionDescription": "文件权限：在root或installd拥有的文件夹（应用程序包、/var/preferences等）中粘贴/替换/删除/重命名/创建。当操作被拒绝时，挡道的物品将被交给移动设备并重复操作。系统卷（/sbin、/System、...）上的所有内容都保持只读状态。；可以列出只有 root 可以打开的文件夹（模式 700，例如 /var/root）；错误警报的复制按钮现在也包含日志的开头\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.5",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
-      "size": 21303642
+      "versionDate": "2026-12-27T14:01:13Z",
+      "versionDescription": "此修复仅在 iPad M5 上进行了检查；我没有 A13 设备。在 A13 上，打开应用程序后第一次权限更改仍可能需要几分钟，并且应用程序在此期间不会响应。请稍等。；iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1：更改文件所有者失败，pid N 不在 allproc 上（#114）。在这些手机上，内核读取大约需要两秒钟，因此进程列表在运行时可能会发生变化。现在步行已恢复 (564b4ab)。；尚未修复：27.0 和 27.0.1 上的 iPhone 11 / 11 Pro / SE 2 (#110)。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.6",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
+      "size": 21304979
     },
     {
       "name": "ipadn",
@@ -361,23 +361,23 @@
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.93\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.93",
+      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.94\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.94",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.93",
-          "buildVersion": "162",
-          "date": "2026-12-25T22:20:46Z",
-          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.93\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.93",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-          "size": 4409193
+          "version": "0.9.94",
+          "buildVersion": "163",
+          "date": "2026-12-27T15:44:10Z",
+          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.94\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.94",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+          "size": 4429123
         }
       ],
-      "version": "0.9.93",
-      "versionDate": "2026-12-25T22:20:46Z",
-      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.93\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.93",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-      "size": 4409193
+      "version": "0.9.94",
+      "versionDate": "2026-12-27T15:44:10Z",
+      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.94\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.94",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+      "size": 4429123
     },
     {
       "name": "crossdesk",
@@ -559,23 +559,23 @@
       "name": "lara-f2",
       "bundleIdentifier": "com.example.calk1.lara",
       "developerName": "Ping-2o",
-      "localizedDescription": "设备端手动刷新验证标志（普通 UI 使用设置 →；劳拉-f2 v1.0.27；查看配置文件请求优化的修复：静态 404 回退、URLCache/ETag\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.27",
+      "localizedDescription": "kIOReturnBadArgument 上的输入/输出大小一次（无设备/构建门）并保持；拉拉-f2 v1.0.30；P2 修复：后台/前台生命周期冻结 (#94)、A19 Pro 沙盒 MTE 标签恐慌\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.30",
       "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
       "versions": [
         {
-          "version": "1.0.27",
-          "buildVersion": "28",
-          "date": "2026-12-27T12:14:38Z",
-          "localizedDescription": "设备端手动刷新验证标志（普通 UI 使用设置 →；劳拉-f2 v1.0.27；查看配置文件请求优化的修复：静态 404 回退、URLCache/ETag\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.27",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.27/lara-f2.ipa",
-          "size": 7155541
+          "version": "1.0.30",
+          "buildVersion": "31",
+          "date": "2026-12-27T18:17:51Z",
+          "localizedDescription": "kIOReturnBadArgument 上的输入/输出大小一次（无设备/构建门）并保持；拉拉-f2 v1.0.30；P2 修复：后台/前台生命周期冻结 (#94)、A19 Pro 沙盒 MTE 标签恐慌\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.30",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
+          "size": 11984616
         }
       ],
-      "version": "1.0.27",
-      "versionDate": "2026-12-27T12:14:38Z",
-      "versionDescription": "设备端手动刷新验证标志（普通 UI 使用设置 →；劳拉-f2 v1.0.27；查看配置文件请求优化的修复：静态 404 回退、URLCache/ETag\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.27",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.27/lara-f2.ipa",
-      "size": 7155541
+      "version": "1.0.30",
+      "versionDate": "2026-12-27T18:17:51Z",
+      "versionDescription": "kIOReturnBadArgument 上的输入/输出大小一次（无设备/构建门）并保持；拉拉-f2 v1.0.30；P2 修复：后台/前台生命周期冻结 (#94)、A19 Pro 沙盒 MTE 标签恐慌\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.30",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
+      "size": 11984616
     },
     {
       "name": "APP",
