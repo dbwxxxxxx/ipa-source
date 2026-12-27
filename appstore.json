@@ -383,45 +383,45 @@
       "name": "crossdesk",
       "bundleIdentifier": "com.chunkdash.crossdesk",
       "developerName": "kunkundi",
-      "localizedDescription": "远控 Linux 登录界面 使用 Linux DEB 安装版时，在被控端开启「设置 → 开机自启」并完成授权，即可在重启或注销后用原设备 ID 和连接密码进入 X11 登录界面。手动登录 Linux 后，等待 CrossDesk 随桌面启动，再用同一 ID 重新连接。登录前仅支持查看画面和键鼠操作，暂不支持 Wayland 登录界面。；1.7.13-4 更新内容；新增功能与改进\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-4-20261221",
+      "localizedDescription": "不打开远程桌面也能传文件 在桌面端「近期连接 → 主控记录」或桌面墙的设备卡片上点击文件夹，验证通过后直接打开双栏文件窗口。设备 ID 和 IP 直连都可使用。独立文件连接只传文件，不传画面、声音或键鼠操作。若对方版本过旧，CrossDesk 会提示升级，不会自动转为远控。；新增功能与改进；文件传输与剪贴板\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-20261228",
       "iconURL": "https://avatars.githubusercontent.com/u/29698109?v=4",
       "versions": [
         {
-          "version": "1.7.13",
-          "buildVersion": "13",
-          "date": "2026-12-20T21:41:59Z",
-          "localizedDescription": "远控 Linux 登录界面 使用 Linux DEB 安装版时，在被控端开启「设置 → 开机自启」并完成授权，即可在重启或注销后用原设备 ID 和连接密码进入 X11 登录界面。手动登录 Linux 后，等待 CrossDesk 随桌面启动，再用同一 ID 重新连接。登录前仅支持查看画面和键鼠操作，暂不支持 Wayland 登录界面。；1.7.13-4 更新内容；新增功能与改进\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-4-20261221",
-          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-4-20261221/crossdesk-ios-arm64-unsigned-v1.7.13-4-20261221.ipa",
-          "size": 10695916
+          "version": "1.7.14",
+          "buildVersion": "14",
+          "date": "2026-12-27T21:08:24Z",
+          "localizedDescription": "不打开远程桌面也能传文件 在桌面端「近期连接 → 主控记录」或桌面墙的设备卡片上点击文件夹，验证通过后直接打开双栏文件窗口。设备 ID 和 IP 直连都可使用。独立文件连接只传文件，不传画面、声音或键鼠操作。若对方版本过旧，CrossDesk 会提示升级，不会自动转为远控。；新增功能与改进；文件传输与剪贴板\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-20261228",
+          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.14-20261228/crossdesk-ios-arm64-unsigned-v1.7.14-20261228.ipa",
+          "size": 10882487
         }
       ],
-      "version": "1.7.13",
-      "versionDate": "2026-12-20T21:41:59Z",
-      "versionDescription": "远控 Linux 登录界面 使用 Linux DEB 安装版时，在被控端开启「设置 → 开机自启」并完成授权，即可在重启或注销后用原设备 ID 和连接密码进入 X11 登录界面。手动登录 Linux 后，等待 CrossDesk 随桌面启动，再用同一 ID 重新连接。登录前仅支持查看画面和键鼠操作，暂不支持 Wayland 登录界面。；1.7.13-4 更新内容；新增功能与改进\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.13-4-20261221",
-      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-4-20261221/crossdesk-ios-arm64-unsigned-v1.7.13-4-20261221.ipa",
-      "size": 10695916
+      "version": "1.7.14",
+      "versionDate": "2026-12-27T21:08:24Z",
+      "versionDescription": "不打开远程桌面也能传文件 在桌面端「近期连接 → 主控记录」或桌面墙的设备卡片上点击文件夹，验证通过后直接打开双栏文件窗口。设备 ID 和 IP 直连都可使用。独立文件连接只传文件，不传画面、声音或键鼠操作。若对方版本过旧，CrossDesk 会提示升级，不会自动转为远控。；新增功能与改进；文件传输与剪贴板\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-20261228",
+      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.14-20261228/crossdesk-ios-arm64-unsigned-v1.7.14-20261228.ipa",
+      "size": 10882487
     },
     {
       "name": "Husk",
       "bundleIdentifier": "com.husk.app",
       "developerName": "Leviidev",
-      "localizedDescription": "较旧的模拟 Android 的大小取决于您的设备实际可以提供的内存；3.5 获得在 iOS 27 上运行的内置 JIT，启动 Ren'Py 游戏，并添加了一个实验性的 Android 17，您可以在 Husk 中下载。该库还获得文件夹和隐藏的应用程序，并且修复了许多崩溃和内存问题。；iOS 27 上的内置 JIT\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.5",
+      "localizedDescription": "3.5.1 修复了 iOS 27 上的应用内文件导入器。当工作表将文件和文件夹一起列出时，选择文件永远不会回调，因此以这种方式选择的 APK 和其他文件永远不会到达。；iOS 27 上的文件导入器；当您从还列出文件夹的工作表中选取文件时，应用程序内选取器完成\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.5.1",
       "iconURL": "https://avatars.githubusercontent.com/u/281482210?v=4",
       "versions": [
         {
-          "version": "3.5",
-          "buildVersion": "150",
-          "date": "2026-12-27T05:00:57Z",
-          "localizedDescription": "较旧的模拟 Android 的大小取决于您的设备实际可以提供的内存；3.5 获得在 iOS 27 上运行的内置 JIT，启动 Ren'Py 游戏，并添加了一个实验性的 Android 17，您可以在 Husk 中下载。该库还获得文件夹和隐藏的应用程序，并且修复了许多崩溃和内存问题。；iOS 27 上的内置 JIT\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.5",
-          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
-          "size": 316417852
+          "version": "3.5.1",
+          "buildVersion": "151",
+          "date": "2026-12-27T22:20:24Z",
+          "localizedDescription": "3.5.1 修复了 iOS 27 上的应用内文件导入器。当工作表将文件和文件夹一起列出时，选择文件永远不会回调，因此以这种方式选择的 APK 和其他文件永远不会到达。；iOS 27 上的文件导入器；当您从还列出文件夹的工作表中选取文件时，应用程序内选取器完成\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.5.1",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+          "size": 316418382
         }
       ],
-      "version": "3.5",
-      "versionDate": "2026-12-27T05:00:57Z",
-      "versionDescription": "较旧的模拟 Android 的大小取决于您的设备实际可以提供的内存；3.5 获得在 iOS 27 上运行的内置 JIT，启动 Ren'Py 游戏，并添加了一个实验性的 Android 17，您可以在 Husk 中下载。该库还获得文件夹和隐藏的应用程序，并且修复了许多崩溃和内存问题。；iOS 27 上的内置 JIT\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.5",
-      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
-      "size": 316417852
+      "version": "3.5.1",
+      "versionDate": "2026-12-27T22:20:24Z",
+      "versionDescription": "3.5.1 修复了 iOS 27 上的应用内文件导入器。当工作表将文件和文件夹一起列出时，选择文件永远不会回调，因此以这种方式选择的 APK 和其他文件永远不会到达。；iOS 27 上的文件导入器；当您从还列出文件夹的工作表中选取文件时，应用程序内选取器完成\nRelease 原文：https://github.com/Leviidev/Husk/releases/tag/3.5.1",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+      "size": 316418382
     },
     {
       "name": "LiveContainer",
@@ -559,23 +559,23 @@
       "name": "lara-f2",
       "bundleIdentifier": "com.example.calk1.lara",
       "developerName": "Ping-2o",
-      "localizedDescription": "kIOReturnBadArgument 上的输入/输出大小一次（无设备/构建门）并保持；拉拉-f2 v1.0.30；P2 修复：后台/前台生命周期冻结 (#94)、A19 Pro 沙盒 MTE 标签恐慌\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.30",
+      "localizedDescription": "警告; FontPatcher 使用相同的检查。；拉拉-f2 v1.0.31；P3 批处理：表情符号/字体覆盖安全性 (#105)、不支持的构建失败关闭 (#106)、\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.31",
       "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
       "versions": [
         {
-          "version": "1.0.30",
-          "buildVersion": "31",
-          "date": "2026-12-27T18:17:51Z",
-          "localizedDescription": "kIOReturnBadArgument 上的输入/输出大小一次（无设备/构建门）并保持；拉拉-f2 v1.0.30；P2 修复：后台/前台生命周期冻结 (#94)、A19 Pro 沙盒 MTE 标签恐慌\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.30",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
-          "size": 11984616
+          "version": "1.0.31",
+          "buildVersion": "32",
+          "date": "2026-12-27T19:07:23Z",
+          "localizedDescription": "警告; FontPatcher 使用相同的检查。；拉拉-f2 v1.0.31；P3 批处理：表情符号/字体覆盖安全性 (#105)、不支持的构建失败关闭 (#106)、\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.31",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.31/lara-f2.ipa",
+          "size": 11966175
         }
       ],
-      "version": "1.0.30",
-      "versionDate": "2026-12-27T18:17:51Z",
-      "versionDescription": "kIOReturnBadArgument 上的输入/输出大小一次（无设备/构建门）并保持；拉拉-f2 v1.0.30；P2 修复：后台/前台生命周期冻结 (#94)、A19 Pro 沙盒 MTE 标签恐慌\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.30",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
-      "size": 11984616
+      "version": "1.0.31",
+      "versionDate": "2026-12-27T19:07:23Z",
+      "versionDescription": "警告; FontPatcher 使用相同的检查。；拉拉-f2 v1.0.31；P3 批处理：表情符号/字体覆盖安全性 (#105)、不支持的构建失败关闭 (#106)、\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.31",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.31/lara-f2.ipa",
+      "size": 11966175
     },
     {
       "name": "APP",

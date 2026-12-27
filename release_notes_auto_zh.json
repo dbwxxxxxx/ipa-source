@@ -274,5 +274,17 @@
     "tag": "v1.0.30",
     "body_sha256": "fcf3107c9d77cb384270da17a8cce2142f6f80caa6a55f8fb24e322ae66f1b90",
     "summary": "kIOReturnBadArgument 上的输入/输出大小一次（无设备/构建门）并保持；拉拉-f2 v1.0.30；P2 修复：后台/前台生命周期冻结 (#94)、A19 Pro 沙盒 MTE 标签恐慌"
+  },
+  "Leviidev/Husk@3.5.1": {
+    "repo": "Leviidev/Husk",
+    "tag": "3.5.1",
+    "body_sha256": "b20dd50ebd075896bd2719abbef9ac12c334c04d59b709f7ab1ac553cfc5d83f",
+    "summary": "3.5.1 修复了 iOS 27 上的应用内文件导入器。当工作表将文件和文件夹一起列出时，选择文件永远不会回调，因此以这种方式选择的 APK 和其他文件永远不会到达。；iOS 27 上的文件导入器；当您从还列出文件夹的工作表中选取文件时，应用程序内选取器完成"
+  },
+  "Ping-2o/lara-f2@v1.0.31": {
+    "repo": "Ping-2o/lara-f2",
+    "tag": "v1.0.31",
+    "body_sha256": "a9c0d0c8f75966cc49bc4e234dabb01e90db8310731a46a217cc7f2dbbfc59f4",
+    "summary": "警告; FontPatcher 使用相同的检查。；拉拉-f2 v1.0.31；P3 批处理：表情符号/字体覆盖安全性 (#105)、不支持的构建失败关闭 (#106)、"
   }
 }
