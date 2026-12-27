@@ -9,45 +9,45 @@
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "文件权限；希望修复：；稳定的东西\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
+      "localizedDescription": "文件权限：在root或installd拥有的文件夹（应用程序包、/var/preferences等）中粘贴/替换/删除/重命名/创建。当操作被拒绝时，挡道的物品将被交给移动设备并重复操作。系统卷（/sbin、/System、...）上的所有内容都保持只读状态。；可以列出只有 root 可以打开的文件夹（模式 700，例如 /var/root）；错误警报的复制按钮现在也包含日志的开头\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.5",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
-          "date": "2026-12-26T23:03:26Z",
-          "localizedDescription": "文件权限；希望修复：；稳定的东西\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
-          "size": 21282612
+          "date": "2026-12-27T10:24:13Z",
+          "localizedDescription": "文件权限：在root或installd拥有的文件夹（应用程序包、/var/preferences等）中粘贴/替换/删除/重命名/创建。当操作被拒绝时，挡道的物品将被交给移动设备并重复操作。系统卷（/sbin、/System、...）上的所有内容都保持只读状态。；可以列出只有 root 可以打开的文件夹（模式 700，例如 /var/root）；错误警报的复制按钮现在也包含日志的开头\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.5",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
+          "size": 21303642
         }
       ],
       "version": "5.0.1",
-      "versionDate": "2026-12-26T23:03:26Z",
-      "versionDescription": "文件权限；希望修复：；稳定的东西\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.4",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
-      "size": 21282612
+      "versionDate": "2026-12-27T10:24:13Z",
+      "versionDescription": "文件权限：在root或installd拥有的文件夹（应用程序包、/var/preferences等）中粘贴/替换/删除/重命名/创建。当操作被拒绝时，挡道的物品将被交给移动设备并重复操作。系统卷（/sbin、/System、...）上的所有内容都保持只读状态。；可以列出只有 root 可以打开的文件夹（模式 700，例如 /var/root）；错误警报的复制按钮现在也包含日志的开头\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.5",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
+      "size": 21303642
     },
     {
       "name": "ipadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
-      "localizedDescription": "更新说明；增加账号订阅功能查看订阅记录；；修复一些已知bug\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.6.0",
+      "localizedDescription": "2.6.2版本更新说明；修复 TestFlight 登录验证问题；修复登录时出现 -29004 验证错误。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.6.2",
       "iconURL": "https://avatars.githubusercontent.com/u/22722447?v=4",
       "versions": [
         {
-          "version": "2.6.0",
-          "buildVersion": "63",
-          "date": "2026-12-24T14:35:38Z",
-          "localizedDescription": "更新说明；增加账号订阅功能查看订阅记录；；修复一些已知bug\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.6.0",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
-          "size": 69736731
+          "version": "2.6.2",
+          "buildVersion": "64",
+          "date": "2026-12-27T10:10:16Z",
+          "localizedDescription": "2.6.2版本更新说明；修复 TestFlight 登录验证问题；修复登录时出现 -29004 验证错误。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.6.2",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.2/iPadn-2.6.2.ipa",
+          "size": 69814791
         }
       ],
-      "version": "2.6.0",
-      "versionDate": "2026-12-24T14:35:38Z",
-      "versionDescription": "更新说明；增加账号订阅功能查看订阅记录；；修复一些已知bug\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.6.0",
-      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
-      "size": 69736731
+      "version": "2.6.2",
+      "versionDate": "2026-12-27T10:10:16Z",
+      "versionDescription": "2.6.2版本更新说明；修复 TestFlight 登录验证问题；修复登录时出现 -29004 验证错误。\nRelease 原文：https://github.com/Alex0510/ipadn/releases/tag/2.6.2",
+      "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.2/iPadn-2.6.2.ipa",
+      "size": 69814791
     },
     {
       "name": "dsh-Go",
@@ -295,23 +295,23 @@
       "name": "poki",
       "bundleIdentifier": "nz.zheha.poki",
       "developerName": "JosssphZhou",
-      "localizedDescription": "立即开始聊天。要稍后启用手机控制，请通过 USB 连接 iPhone 并为现有安装运行 poki-setup prepare-device --bundle-id <bundle-id> 。这会使应用程序及其签名保持不变。；内部版本 3093。Poki 设置 0.2.12。；打开后，将文本或屏幕截图从快捷方式发送到屏幕历史记录。 Poki 会读取 iPhone 上的屏幕截图文本并丢弃图像。应用程序过滤器、锁定状态和活动电话任务限制了可以保存示例的时间。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.6-beta.1",
+      "localizedDescription": "跨帐户切换验证了 iOS 签名缓存，并使 libTestingInterop 成为可选 (#1186)。；版本 3214。Poki 设置 0.2.13。；添加了只读发布预检命令（npm run release:preflight），并跨预发布渠道自动同步经过验证的 Poki 安装程序（#1100、#1101）。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.7",
       "iconURL": "https://avatars.githubusercontent.com/u/260232027?v=4",
       "versions": [
         {
-          "version": "0.5.6",
-          "buildVersion": "3093",
-          "date": "2026-12-20T09:49:14Z",
-          "localizedDescription": "立即开始聊天。要稍后启用手机控制，请通过 USB 连接 iPhone 并为现有安装运行 poki-setup prepare-device --bundle-id <bundle-id> 。这会使应用程序及其签名保持不变。；内部版本 3093。Poki 设置 0.2.12。；打开后，将文本或屏幕截图从快捷方式发送到屏幕历史记录。 Poki 会读取 iPhone 上的屏幕截图文本并丢弃图像。应用程序过滤器、锁定状态和活动电话任务限制了可以保存示例的时间。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.6-beta.1",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.6-beta.1/Poki-external-0.5.6-3093.ipa",
-          "size": 156347264
+          "version": "0.5.7",
+          "buildVersion": "3214",
+          "date": "2026-12-27T08:25:44Z",
+          "localizedDescription": "跨帐户切换验证了 iOS 签名缓存，并使 libTestingInterop 成为可选 (#1186)。；版本 3214。Poki 设置 0.2.13。；添加了只读发布预检命令（npm run release:preflight），并跨预发布渠道自动同步经过验证的 Poki 安装程序（#1100、#1101）。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.7",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.7/Poki-external-0.5.7-3214.ipa",
+          "size": 156170360
         }
       ],
-      "version": "0.5.6",
-      "versionDate": "2026-12-20T09:49:14Z",
-      "versionDescription": "立即开始聊天。要稍后启用手机控制，请通过 USB 连接 iPhone 并为现有安装运行 poki-setup prepare-device --bundle-id <bundle-id> 。这会使应用程序及其签名保持不变。；内部版本 3093。Poki 设置 0.2.12。；打开后，将文本或屏幕截图从快捷方式发送到屏幕历史记录。 Poki 会读取 iPhone 上的屏幕截图文本并丢弃图像。应用程序过滤器、锁定状态和活动电话任务限制了可以保存示例的时间。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.6-beta.1",
-      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.6-beta.1/Poki-external-0.5.6-3093.ipa",
-      "size": 156347264
+      "version": "0.5.7",
+      "versionDate": "2026-12-27T08:25:44Z",
+      "versionDescription": "跨帐户切换验证了 iOS 签名缓存，并使 libTestingInterop 成为可选 (#1186)。；版本 3214。Poki 设置 0.2.13。；添加了只读发布预检命令（npm run release:preflight），并跨预发布渠道自动同步经过验证的 Poki 安装程序（#1100、#1101）。\nRelease 原文：https://github.com/JosssphZhou/poki/releases/tag/app-0.5.7",
+      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.7/Poki-external-0.5.7-3214.ipa",
+      "size": 156170360
     },
     {
       "name": "CupO-X",
@@ -468,6 +468,50 @@
       "size": 307178053
     },
     {
+      "name": "Dopamine",
+      "bundleIdentifier": "com.opa334.Dopamine",
+      "developerName": "opa334",
+      "localizedDescription": "修复了 posixspawn 挂钩中的一个错误，即函数返回后，对传递的属性结构的更改将持续存在，导致调用者在另一个调用中重用相同的属性结构时发生不需要的行为（实际上，这修复了 Zebra 在 iOS 17.6+ 上无法正常工作的问题）；改进在 rootlesshook 中重定向 SpringBoard 快照的逻辑（由 @verygenericname 贡献）\nRelease 原文：https://github.com/opa334/Dopamine/releases/tag/3.0.13",
+      "iconURL": "https://avatars.githubusercontent.com/u/18235760?v=4",
+      "versions": [
+        {
+          "version": "3.0.13",
+          "buildVersion": "1",
+          "date": "2026-11-03T16:28:05Z",
+          "localizedDescription": "修复了 posixspawn 挂钩中的一个错误，即函数返回后，对传递的属性结构的更改将持续存在，导致调用者在另一个调用中重用相同的属性结构时发生不需要的行为（实际上，这修复了 Zebra 在 iOS 17.6+ 上无法正常工作的问题）；改进在 rootlesshook 中重定向 SpringBoard 快照的逻辑（由 @verygenericname 贡献）\nRelease 原文：https://github.com/opa334/Dopamine/releases/tag/3.0.13",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.ipa",
+          "size": 55422988
+        }
+      ],
+      "version": "3.0.13",
+      "versionDate": "2026-11-03T16:28:05Z",
+      "versionDescription": "修复了 posixspawn 挂钩中的一个错误，即函数返回后，对传递的属性结构的更改将持续存在，导致调用者在另一个调用中重用相同的属性结构时发生不需要的行为（实际上，这修复了 Zebra 在 iOS 17.6+ 上无法正常工作的问题）；改进在 rootlesshook 中重定向 SpringBoard 快照的逻辑（由 @verygenericname 贡献）\nRelease 原文：https://github.com/opa334/Dopamine/releases/tag/3.0.13",
+      "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.ipa",
+      "size": 55422988
+    },
+    {
+      "name": "TrollStore",
+      "bundleIdentifier": "com.opa334.TrollInstaller",
+      "developerName": "opa334",
+      "localizedDescription": "支持打开/安装 .tipa 文件，这些只是 .ipa 文件但已重命名，与 .ipa 文件不同，它们可以空投到您的设备\nRelease 原文：https://github.com/opa334/TrollStore/releases/tag/1.1.2",
+      "iconURL": "https://avatars.githubusercontent.com/u/18235760?v=4",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2022-09-30T18:50:47Z",
+          "localizedDescription": "支持打开/安装 .tipa 文件，这些只是 .ipa 文件但已重命名，与 .ipa 文件不同，它们可以空投到您的设备\nRelease 原文：https://github.com/opa334/TrollStore/releases/tag/1.1.2",
+          "downloadURL": "https://github.com/opa334/TrollStore/releases/download/1.1.2/TrollInstaller.ipa",
+          "size": 663650
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2022-09-30T18:50:47Z",
+      "versionDescription": "支持打开/安装 .tipa 文件，这些只是 .ipa 文件但已重命名，与 .ipa 文件不同，它们可以空投到您的设备\nRelease 原文：https://github.com/opa334/TrollStore/releases/tag/1.1.2",
+      "downloadURL": "https://github.com/opa334/TrollStore/releases/download/1.1.2/TrollInstaller.ipa",
+      "size": 663650
+    },
+    {
       "name": "iCTRL",
       "bundleIdentifier": "com.openminis.ictrl",
       "developerName": "OpenMinis",
@@ -515,23 +559,23 @@
       "name": "lara-f2",
       "bundleIdentifier": "com.example.calk1.lara",
       "developerName": "Ping-2o",
-      "localizedDescription": "检查滑动地址是逻辑内核VA。没有针对每台设备的硬编码；拉拉-f2 v1.0.13；针对宽 VA 签名指针的自测试/套接字载体划痕修复（问题 #34）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.13",
+      "localizedDescription": "设备端手动刷新验证标志（普通 UI 使用设置 →；劳拉-f2 v1.0.27；查看配置文件请求优化的修复：静态 404 回退、URLCache/ETag\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.27",
       "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
       "versions": [
         {
-          "version": "1.0.13",
-          "buildVersion": "14",
-          "date": "2026-12-27T05:27:04Z",
-          "localizedDescription": "检查滑动地址是逻辑内核VA。没有针对每台设备的硬编码；拉拉-f2 v1.0.13；针对宽 VA 签名指针的自测试/套接字载体划痕修复（问题 #34）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.13",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.13/lara-f2.ipa",
-          "size": 6192945
+          "version": "1.0.27",
+          "buildVersion": "28",
+          "date": "2026-12-27T12:14:38Z",
+          "localizedDescription": "设备端手动刷新验证标志（普通 UI 使用设置 →；劳拉-f2 v1.0.27；查看配置文件请求优化的修复：静态 404 回退、URLCache/ETag\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.27",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.27/lara-f2.ipa",
+          "size": 7155541
         }
       ],
-      "version": "1.0.13",
-      "versionDate": "2026-12-27T05:27:04Z",
-      "versionDescription": "检查滑动地址是逻辑内核VA。没有针对每台设备的硬编码；拉拉-f2 v1.0.13；针对宽 VA 签名指针的自测试/套接字载体划痕修复（问题 #34）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.13",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.13/lara-f2.ipa",
-      "size": 6192945
+      "version": "1.0.27",
+      "versionDate": "2026-12-27T12:14:38Z",
+      "versionDescription": "设备端手动刷新验证标志（普通 UI 使用设置 →；劳拉-f2 v1.0.27；查看配置文件请求优化的修复：静态 404 回退、URLCache/ETag\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.27",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.27/lara-f2.ipa",
+      "size": 7155541
     },
     {
       "name": "APP",
@@ -554,6 +598,28 @@
       "versionDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.4",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
       "size": 70370411
+    },
+    {
+      "name": "Dopamine-roothide",
+      "bundleIdentifier": "com.opa334.Dopamine-roothide",
+      "developerName": "roothide",
+      "localizedDescription": "错误修复和稳定性增强\nRelease 原文：https://github.com/roothide/Dopamine-roothide/releases/tag/30",
+      "iconURL": "https://avatars.githubusercontent.com/u/134120506?v=4",
+      "versions": [
+        {
+          "version": "3.0.13-30",
+          "buildVersion": "1",
+          "date": "2026-11-06T02:18:04Z",
+          "localizedDescription": "错误修复和稳定性增强\nRelease 原文：https://github.com/roothide/Dopamine-roothide/releases/tag/30",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
+          "size": 55348740
+        }
+      ],
+      "version": "3.0.13-30",
+      "versionDate": "2026-11-06T02:18:04Z",
+      "versionDescription": "错误修复和稳定性增强\nRelease 原文：https://github.com/roothide/Dopamine-roothide/releases/tag/30",
+      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
+      "size": 55348740
     },
     {
       "name": "3uFPSync-iOS",

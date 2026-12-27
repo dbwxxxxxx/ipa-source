@@ -220,5 +220,41 @@
     "tag": "v1.0.13",
     "body_sha256": "864df2c14d83e40627b25d40da43c456bd27bf569b3af67ebf42cfe2f14fc1cf",
     "summary": "检查滑动地址是逻辑内核VA。没有针对每台设备的硬编码；拉拉-f2 v1.0.13；针对宽 VA 签名指针的自测试/套接字载体划痕修复（问题 #34）。"
+  },
+  "34306/FilzaJailed27@3.5": {
+    "repo": "34306/FilzaJailed27",
+    "tag": "3.5",
+    "body_sha256": "f8773212bb559fe5a0954bc8b197d3eaca94fa9c45a50f7faeecbbc1878fdc70",
+    "summary": "文件权限：在root或installd拥有的文件夹（应用程序包、/var/preferences等）中粘贴/替换/删除/重命名/创建。当操作被拒绝时，挡道的物品将被交给移动设备并重复操作。系统卷（/sbin、/System、...）上的所有内容都保持只读状态。；可以列出只有 root 可以打开的文件夹（模式 700，例如 /var/root）；错误警报的复制按钮现在也包含日志的开头"
+  },
+  "JosssphZhou/poki@app-0.5.7": {
+    "repo": "JosssphZhou/poki",
+    "tag": "app-0.5.7",
+    "body_sha256": "bf96c424478b38851414344993cd447cdddad0d511d0e60f4640c32b948fdbcd",
+    "summary": "跨帐户切换验证了 iOS 签名缓存，并使 libTestingInterop 成为可选 (#1186)。；版本 3214。Poki 设置 0.2.13。；添加了只读发布预检命令（npm run release:preflight），并跨预发布渠道自动同步经过验证的 Poki 安装程序（#1100、#1101）。"
+  },
+  "opa334/Dopamine@3.0.13": {
+    "repo": "opa334/Dopamine",
+    "tag": "3.0.13",
+    "body_sha256": "6b2d4ec8b92eea3dca69abf46e947ac70d274e0028f49de85aab4368def2ff13",
+    "summary": "修复了 posixspawn 挂钩中的一个错误，即函数返回后，对传递的属性结构的更改将持续存在，导致调用者在另一个调用中重用相同的属性结构时发生不需要的行为（实际上，这修复了 Zebra 在 iOS 17.6+ 上无法正常工作的问题）；改进在 rootlesshook 中重定向 SpringBoard 快照的逻辑（由 @verygenericname 贡献）"
+  },
+  "opa334/TrollStore@1.1.2": {
+    "repo": "opa334/TrollStore",
+    "tag": "1.1.2",
+    "body_sha256": "c6b5d881e8c20dc7c3f228d8bf5bf485550afb308ebf07446a156be9ae207c08",
+    "summary": "支持打开/安装 .tipa 文件，这些只是 .ipa 文件但已重命名，与 .ipa 文件不同，它们可以空投到您的设备"
+  },
+  "Ping-2o/lara-f2@v1.0.27": {
+    "repo": "Ping-2o/lara-f2",
+    "tag": "v1.0.27",
+    "body_sha256": "bcda504290382c0756e52d668fdf675ef43fc92498e3d21e7a60a471f6918744",
+    "summary": "设备端手动刷新验证标志（普通 UI 使用设置 →；劳拉-f2 v1.0.27；查看配置文件请求优化的修复：静态 404 回退、URLCache/ETag"
+  },
+  "roothide/Dopamine-roothide@30": {
+    "repo": "roothide/Dopamine-roothide",
+    "tag": "30",
+    "body_sha256": "12bd4290192968bb884a3fe67be77833b10b2e5007ef083fd8227de7cc986f3e",
+    "summary": "错误修复和稳定性增强"
   }
 }
