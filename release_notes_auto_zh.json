@@ -286,5 +286,23 @@
     "tag": "v1.0.31",
     "body_sha256": "a9c0d0c8f75966cc49bc4e234dabb01e90db8310731a46a217cc7f2dbbfc59f4",
     "summary": "警告; FontPatcher 使用相同的检查。；拉拉-f2 v1.0.31；P3 批处理：表情符号/字体覆盖安全性 (#105)、不支持的构建失败关闭 (#106)、"
+  },
+  "34306/FilzaJailed27@3.7.3": {
+    "repo": "34306/FilzaJailed27",
+    "tag": "3.7.3",
+    "body_sha256": "cb3179e51180446ba371022520954610a4101fa83215899a2e778b3a33150dce",
+    "summary": "#124 中的重启是可以理解的：在某些设备上，用于应用程序包的内核写入会通过垃圾中间值，然后内核会读取它。现在仅在已知写入安全的情况下才启用写入应用程序包 (/var/containers/Bundle/Application/...) (6e57586)：；已启用：iOS 27.0 – 27.0.x 上的 A15 及更高版本。；暂时关闭：iOS 27.2 – 27.2.1 上的所有设备以及所有 A13/A14 设备。 Filza 显示一条消息而不是尝试。"
+  },
+  "kolbicz/Cyanide@v1.42.0": {
+    "repo": "kolbicz/Cyanide",
+    "tag": "v1.42.0",
+    "body_sha256": "75304b673ad5b692beea61d4a9ed3e5512273cd88b2b26e1444f4d2241de5a7d",
+    "summary": "> 支持版本的任何其他设备都可以使用。 [详情](https://github.com/kolbicz/Cyanide#supported-devices)；> 支持：iOS/iPadOS 17.0 – 18.7.1 或 26.0 – 26.0.1 上的 iPhone / iPad。；> 不支持：iPhone 17 (A19 / A19 Pro) 和 M5 — 内存完整性强制。"
+  },
+  "Ping-2o/lara-f2@v1.0.37": {
+    "repo": "Ping-2o/lara-f2",
+    "tag": "v1.0.37",
+    "body_sha256": "ecfe3a6a40bf64a32ef35227a6a43f58811de43e5cfcee24714478e253f004ea",
+    "summary": "劳拉-f2 v1.0.37；MTE/宽 VA 运营商强化、RemoteCall 配置文件偏移/安全、模板哈希绑定、；并消除有风险的 MTE 降级 ANE 后备。"
   }
 }

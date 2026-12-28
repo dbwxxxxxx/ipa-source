@@ -9,23 +9,23 @@
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "此修复仅在 iPad M5 上进行了检查；我没有 A13 设备。在 A13 上，打开应用程序后第一次权限更改仍可能需要几分钟，并且应用程序在此期间不会响应。请稍等。；iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1：更改文件所有者失败，pid N 不在 allproc 上（#114）。在这些手机上，内核读取大约需要两秒钟，因此进程列表在运行时可能会发生变化。现在步行已恢复 (564b4ab)。；尚未修复：27.0 和 27.0.1 上的 iPhone 11 / 11 Pro / SE 2 (#110)。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.6",
+      "localizedDescription": "#124 中的重启是可以理解的：在某些设备上，用于应用程序包的内核写入会通过垃圾中间值，然后内核会读取它。现在仅在已知写入安全的情况下才启用写入应用程序包 (/var/containers/Bundle/Application/...) (6e57586)：；已启用：iOS 27.0 – 27.0.x 上的 A15 及更高版本。；暂时关闭：iOS 27.2 – 27.2.1 上的所有设备以及所有 A13/A14 设备。 Filza 显示一条消息而不是尝试。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.7.3",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
-          "date": "2026-12-27T14:01:13Z",
-          "localizedDescription": "此修复仅在 iPad M5 上进行了检查；我没有 A13 设备。在 A13 上，打开应用程序后第一次权限更改仍可能需要几分钟，并且应用程序在此期间不会响应。请稍等。；iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1：更改文件所有者失败，pid N 不在 allproc 上（#114）。在这些手机上，内核读取大约需要两秒钟，因此进程列表在运行时可能会发生变化。现在步行已恢复 (564b4ab)。；尚未修复：27.0 和 27.0.1 上的 iPhone 11 / 11 Pro / SE 2 (#110)。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.6",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
-          "size": 21304979
+          "date": "2026-12-28T03:53:50Z",
+          "localizedDescription": "#124 中的重启是可以理解的：在某些设备上，用于应用程序包的内核写入会通过垃圾中间值，然后内核会读取它。现在仅在已知写入安全的情况下才启用写入应用程序包 (/var/containers/Bundle/Application/...) (6e57586)：；已启用：iOS 27.0 – 27.0.x 上的 A15 及更高版本。；暂时关闭：iOS 27.2 – 27.2.1 上的所有设备以及所有 A13/A14 设备。 Filza 显示一条消息而不是尝试。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.7.3",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
+          "size": 21333602
         }
       ],
       "version": "5.0.1",
-      "versionDate": "2026-12-27T14:01:13Z",
-      "versionDescription": "此修复仅在 iPad M5 上进行了检查；我没有 A13 设备。在 A13 上，打开应用程序后第一次权限更改仍可能需要几分钟，并且应用程序在此期间不会响应。请稍等。；iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1：更改文件所有者失败，pid N 不在 allproc 上（#114）。在这些手机上，内核读取大约需要两秒钟，因此进程列表在运行时可能会发生变化。现在步行已恢复 (564b4ab)。；尚未修复：27.0 和 27.0.1 上的 iPhone 11 / 11 Pro / SE 2 (#110)。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.6",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
-      "size": 21304979
+      "versionDate": "2026-12-28T03:53:50Z",
+      "versionDescription": "#124 中的重启是可以理解的：在某些设备上，用于应用程序包的内核写入会通过垃圾中间值，然后内核会读取它。现在仅在已知写入安全的情况下才启用写入应用程序包 (/var/containers/Bundle/Application/...) (6e57586)：；已启用：iOS 27.0 – 27.0.x 上的 A15 及更高版本。；暂时关闭：iOS 27.2 – 27.2.1 上的所有设备以及所有 A13/A14 设备。 Filza 显示一条消息而不是尝试。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.7.3",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
+      "size": 21333602
     },
     {
       "name": "ipadn",
@@ -317,23 +317,23 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "更新亮点；彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧：Android 端硬解切换为零拷贝直出（hwdec=mediacodec,mediacodec-copy）并启用轻量化渲染参数（bilinear + framedrop=vo），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。；修复 Android 端多路下载加速偶发退化为 1 路的问题：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.35",
+      "localizedDescription": "本地崩溃诊断黑匣子增强：记录播放首帧渲染快照（vo / hwdec / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。；更新亮点；Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）：设置页支持在默认 GPU 渲染 (vo=gpu) 与 硬件直出 (vo=mediacodecembed) 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.36",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.35",
-          "buildVersion": "36",
-          "date": "2026-12-26T16:57:53Z",
-          "localizedDescription": "更新亮点；彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧：Android 端硬解切换为零拷贝直出（hwdec=mediacodec,mediacodec-copy）并启用轻量化渲染参数（bilinear + framedrop=vo），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。；修复 Android 端多路下载加速偶发退化为 1 路的问题：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.35",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
-          "size": 17035161
+          "version": "1.0.36",
+          "buildVersion": "37",
+          "date": "2026-12-28T05:52:08Z",
+          "localizedDescription": "本地崩溃诊断黑匣子增强：记录播放首帧渲染快照（vo / hwdec / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。；更新亮点；Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）：设置页支持在默认 GPU 渲染 (vo=gpu) 与 硬件直出 (vo=mediacodecembed) 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.36",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa",
+          "size": 17039623
         }
       ],
-      "version": "1.0.35",
-      "versionDate": "2026-12-26T16:57:53Z",
-      "versionDescription": "更新亮点；彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧：Android 端硬解切换为零拷贝直出（hwdec=mediacodec,mediacodec-copy）并启用轻量化渲染参数（bilinear + framedrop=vo），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。；修复 Android 端多路下载加速偶发退化为 1 路的问题：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.35",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
-      "size": 17035161
+      "version": "1.0.36",
+      "versionDate": "2026-12-28T05:52:08Z",
+      "versionDescription": "本地崩溃诊断黑匣子增强：记录播放首帧渲染快照（vo / hwdec / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。；更新亮点；Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）：设置页支持在默认 GPU 渲染 (vo=gpu) 与 硬件直出 (vo=mediacodecembed) 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.36",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa",
+      "size": 17039623
     },
     {
       "name": "Erosion-CN",
@@ -356,6 +356,28 @@
       "versionDescription": "更新内容 / What's New；简体中文；修了 /var/mobile/Library 本地载体授权的参数格式与快速目录定位，真机实测已打通 iOS / iPadOS 26.0 - 27.4 beta 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.19",
       "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
       "size": 7494917
+    },
+    {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "localizedDescription": "> 支持版本的任何其他设备都可以使用。 [详情](https://github.com/kolbicz/Cyanide#supported-devices)；> 支持：iOS/iPadOS 17.0 – 18.7.1 或 26.0 – 26.0.1 上的 iPhone / iPad。；> 不支持：iPhone 17 (A19 / A19 Pro) 和 M5 — 内存完整性强制。\nRelease 原文：https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0",
+      "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
+      "versions": [
+        {
+          "version": "1.42.0",
+          "buildVersion": "1042000",
+          "date": "2026-12-14T00:17:10Z",
+          "localizedDescription": "> 支持版本的任何其他设备都可以使用。 [详情](https://github.com/kolbicz/Cyanide#supported-devices)；> 支持：iOS/iPadOS 17.0 – 18.7.1 或 26.0 – 26.0.1 上的 iPhone / iPad。；> 不支持：iPhone 17 (A19 / A19 Pro) 和 M5 — 内存完整性强制。\nRelease 原文：https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
+          "size": 7389946
+        }
+      ],
+      "version": "1.42.0",
+      "versionDate": "2026-12-14T00:17:10Z",
+      "versionDescription": "> 支持版本的任何其他设备都可以使用。 [详情](https://github.com/kolbicz/Cyanide#supported-devices)；> 支持：iOS/iPadOS 17.0 – 18.7.1 或 26.0 – 26.0.1 上的 iPhone / iPad。；> 不支持：iPhone 17 (A19 / A19 Pro) 和 M5 — 内存完整性强制。\nRelease 原文：https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0",
+      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
+      "size": 7389946
     },
     {
       "name": "WQFiles",
@@ -383,23 +405,23 @@
       "name": "crossdesk",
       "bundleIdentifier": "com.chunkdash.crossdesk",
       "developerName": "kunkundi",
-      "localizedDescription": "不打开远程桌面也能传文件 在桌面端「近期连接 → 主控记录」或桌面墙的设备卡片上点击文件夹，验证通过后直接打开双栏文件窗口。设备 ID 和 IP 直连都可使用。独立文件连接只传文件，不传画面、声音或键鼠操作。若对方版本过旧，CrossDesk 会提示升级，不会自动转为远控。；新增功能与改进；文件传输与剪贴板\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-20261228",
+      "localizedDescription": "桌面端默认关闭分辨率跟随 从 1.7.14 升级后，如需让远端分辨率随窗口大小自动调整，请在「画面设置」的分辨率选择框下方开启「跟随控制端窗口」。CrossDesk 会按被控设备和显示器记住选择。重新连接或切换显示器时，只有已开启跟随的屏幕才会自动匹配。已保存的固定分辨率仍然有效。；1.7.14-1 更新内容；分辨率与鼠标操作\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-1-20261228",
       "iconURL": "https://avatars.githubusercontent.com/u/29698109?v=4",
       "versions": [
         {
           "version": "1.7.14",
           "buildVersion": "14",
-          "date": "2026-12-27T21:08:24Z",
-          "localizedDescription": "不打开远程桌面也能传文件 在桌面端「近期连接 → 主控记录」或桌面墙的设备卡片上点击文件夹，验证通过后直接打开双栏文件窗口。设备 ID 和 IP 直连都可使用。独立文件连接只传文件，不传画面、声音或键鼠操作。若对方版本过旧，CrossDesk 会提示升级，不会自动转为远控。；新增功能与改进；文件传输与剪贴板\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-20261228",
-          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.14-20261228/crossdesk-ios-arm64-unsigned-v1.7.14-20261228.ipa",
-          "size": 10882487
+          "date": "2026-12-28T04:14:15Z",
+          "localizedDescription": "桌面端默认关闭分辨率跟随 从 1.7.14 升级后，如需让远端分辨率随窗口大小自动调整，请在「画面设置」的分辨率选择框下方开启「跟随控制端窗口」。CrossDesk 会按被控设备和显示器记住选择。重新连接或切换显示器时，只有已开启跟随的屏幕才会自动匹配。已保存的固定分辨率仍然有效。；1.7.14-1 更新内容；分辨率与鼠标操作\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-1-20261228",
+          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.14-1-20261228/crossdesk-ios-arm64-unsigned-v1.7.14-1-20261228.ipa",
+          "size": 10882485
         }
       ],
       "version": "1.7.14",
-      "versionDate": "2026-12-27T21:08:24Z",
-      "versionDescription": "不打开远程桌面也能传文件 在桌面端「近期连接 → 主控记录」或桌面墙的设备卡片上点击文件夹，验证通过后直接打开双栏文件窗口。设备 ID 和 IP 直连都可使用。独立文件连接只传文件，不传画面、声音或键鼠操作。若对方版本过旧，CrossDesk 会提示升级，不会自动转为远控。；新增功能与改进；文件传输与剪贴板\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-20261228",
-      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.14-20261228/crossdesk-ios-arm64-unsigned-v1.7.14-20261228.ipa",
-      "size": 10882487
+      "versionDate": "2026-12-28T04:14:15Z",
+      "versionDescription": "桌面端默认关闭分辨率跟随 从 1.7.14 升级后，如需让远端分辨率随窗口大小自动调整，请在「画面设置」的分辨率选择框下方开启「跟随控制端窗口」。CrossDesk 会按被控设备和显示器记住选择。重新连接或切换显示器时，只有已开启跟随的屏幕才会自动匹配。已保存的固定分辨率仍然有效。；1.7.14-1 更新内容；分辨率与鼠标操作\nRelease 原文：https://github.com/kunkundi/crossdesk/releases/tag/v1.7.14-1-20261228",
+      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.14-1-20261228/crossdesk-ios-arm64-unsigned-v1.7.14-1-20261228.ipa",
+      "size": 10882485
     },
     {
       "name": "Husk",
@@ -559,45 +581,45 @@
       "name": "lara-f2",
       "bundleIdentifier": "com.example.calk1.lara",
       "developerName": "Ping-2o",
-      "localizedDescription": "警告; FontPatcher 使用相同的检查。；拉拉-f2 v1.0.31；P3 批处理：表情符号/字体覆盖安全性 (#105)、不支持的构建失败关闭 (#106)、\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.31",
+      "localizedDescription": "劳拉-f2 v1.0.37；MTE/宽 VA 运营商强化、RemoteCall 配置文件偏移/安全、模板哈希绑定、；并消除有风险的 MTE 降级 ANE 后备。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.37",
       "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
       "versions": [
         {
-          "version": "1.0.31",
-          "buildVersion": "32",
-          "date": "2026-12-27T19:07:23Z",
-          "localizedDescription": "警告; FontPatcher 使用相同的检查。；拉拉-f2 v1.0.31；P3 批处理：表情符号/字体覆盖安全性 (#105)、不支持的构建失败关闭 (#106)、\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.31",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.31/lara-f2.ipa",
-          "size": 11966175
+          "version": "1.0.37",
+          "buildVersion": "38",
+          "date": "2026-12-28T06:07:42Z",
+          "localizedDescription": "劳拉-f2 v1.0.37；MTE/宽 VA 运营商强化、RemoteCall 配置文件偏移/安全、模板哈希绑定、；并消除有风险的 MTE 降级 ANE 后备。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.37",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.37/lara-f2.ipa",
+          "size": 12329031
         }
       ],
-      "version": "1.0.31",
-      "versionDate": "2026-12-27T19:07:23Z",
-      "versionDescription": "警告; FontPatcher 使用相同的检查。；拉拉-f2 v1.0.31；P3 批处理：表情符号/字体覆盖安全性 (#105)、不支持的构建失败关闭 (#106)、\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.31",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.31/lara-f2.ipa",
-      "size": 11966175
+      "version": "1.0.37",
+      "versionDate": "2026-12-28T06:07:42Z",
+      "versionDescription": "劳拉-f2 v1.0.37；MTE/宽 VA 运营商强化、RemoteCall 配置文件偏移/安全、模板哈希绑定、；并消除有风险的 MTE 降级 ANE 后备。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.37",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.37/lara-f2.ipa",
+      "size": 12329031
     },
     {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.4",
+      "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）；2.TF页：下载ipa，提升加载速度\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.5",
       "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
       "versions": [
         {
-          "version": "3.3.4",
+          "version": "3.3.5",
           "buildVersion": "1",
-          "date": "2026-12-26T09:57:05Z",
-          "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.4",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-          "size": 70370411
+          "date": "2026-12-28T04:15:36Z",
+          "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）；2.TF页：下载ipa，提升加载速度\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.5",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+          "size": 69128217
         }
       ],
-      "version": "3.3.4",
-      "versionDate": "2026-12-26T09:57:05Z",
-      "versionDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.4",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-      "size": 70370411
+      "version": "3.3.5",
+      "versionDate": "2026-12-28T04:15:36Z",
+      "versionDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）；2.TF页：下载ipa，提升加载速度\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.5",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+      "size": 69128217
     },
     {
       "name": "Dopamine-roothide",
