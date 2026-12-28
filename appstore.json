@@ -9,23 +9,23 @@
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "#124 中的重启是可以理解的：在某些设备上，用于应用程序包的内核写入会通过垃圾中间值，然后内核会读取它。现在仅在已知写入安全的情况下才启用写入应用程序包 (/var/containers/Bundle/Application/...) (6e57586)：；已启用：iOS 27.0 – 27.0.x 上的 A15 及更高版本。；暂时关闭：iOS 27.2 – 27.2.1 上的所有设备以及所有 A13/A14 设备。 Filza 显示一条消息而不是尝试。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.7.3",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
-          "date": "2026-12-28T03:53:50Z",
-          "localizedDescription": "#124 中的重启是可以理解的：在某些设备上，用于应用程序包的内核写入会通过垃圾中间值，然后内核会读取它。现在仅在已知写入安全的情况下才启用写入应用程序包 (/var/containers/Bundle/Application/...) (6e57586)：；已启用：iOS 27.0 – 27.0.x 上的 A15 及更高版本。；暂时关闭：iOS 27.2 – 27.2.1 上的所有设备以及所有 A13/A14 设备。 Filza 显示一条消息而不是尝试。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.7.3",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
-          "size": 21333602
+          "date": "2026-12-28T12:06:57Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
+          "size": 21285184
         }
       ],
       "version": "5.0.1",
-      "versionDate": "2026-12-28T03:53:50Z",
-      "versionDescription": "#124 中的重启是可以理解的：在某些设备上，用于应用程序包的内核写入会通过垃圾中间值，然后内核会读取它。现在仅在已知写入安全的情况下才启用写入应用程序包 (/var/containers/Bundle/Application/...) (6e57586)：；已启用：iOS 27.0 – 27.0.x 上的 A15 及更高版本。；暂时关闭：iOS 27.2 – 27.2.1 上的所有设备以及所有 A13/A14 设备。 Filza 显示一条消息而不是尝试。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.7.3",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
-      "size": 21333602
+      "versionDate": "2026-12-28T12:06:57Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
+      "size": 21285184
     },
     {
       "name": "ipadn",
@@ -317,23 +317,23 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "本地崩溃诊断黑匣子增强：记录播放首帧渲染快照（vo / hwdec / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。；更新亮点；Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）：设置页支持在默认 GPU 渲染 (vo=gpu) 与 硬件直出 (vo=mediacodecembed) 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.36",
+      "localizedDescription": "修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。；更新亮点；大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.37",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.36",
-          "buildVersion": "37",
-          "date": "2026-12-28T05:52:08Z",
-          "localizedDescription": "本地崩溃诊断黑匣子增强：记录播放首帧渲染快照（vo / hwdec / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。；更新亮点；Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）：设置页支持在默认 GPU 渲染 (vo=gpu) 与 硬件直出 (vo=mediacodecembed) 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.36",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa",
-          "size": 17039623
+          "version": "1.0.37",
+          "buildVersion": "38",
+          "date": "2026-12-28T08:01:49Z",
+          "localizedDescription": "修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。；更新亮点；大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.37",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
+          "size": 17045685
         }
       ],
-      "version": "1.0.36",
-      "versionDate": "2026-12-28T05:52:08Z",
-      "versionDescription": "本地崩溃诊断黑匣子增强：记录播放首帧渲染快照（vo / hwdec / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。；更新亮点；Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）：设置页支持在默认 GPU 渲染 (vo=gpu) 与 硬件直出 (vo=mediacodecembed) 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.36",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa",
-      "size": 17039623
+      "version": "1.0.37",
+      "versionDate": "2026-12-28T08:01:49Z",
+      "versionDescription": "修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。；更新亮点；大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.37",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
+      "size": 17045685
     },
     {
       "name": "Erosion-CN",
@@ -356,28 +356,6 @@
       "versionDescription": "更新内容 / What's New；简体中文；修了 /var/mobile/Library 本地载体授权的参数格式与快速目录定位，真机实测已打通 iOS / iPadOS 26.0 - 27.4 beta 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.19",
       "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
       "size": 7494917
-    },
-    {
-      "name": "Cyanide",
-      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-      "developerName": "kolbicz",
-      "localizedDescription": "> 支持版本的任何其他设备都可以使用。 [详情](https://github.com/kolbicz/Cyanide#supported-devices)；> 支持：iOS/iPadOS 17.0 – 18.7.1 或 26.0 – 26.0.1 上的 iPhone / iPad。；> 不支持：iPhone 17 (A19 / A19 Pro) 和 M5 — 内存完整性强制。\nRelease 原文：https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0",
-      "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
-      "versions": [
-        {
-          "version": "1.42.0",
-          "buildVersion": "1042000",
-          "date": "2026-12-14T00:17:10Z",
-          "localizedDescription": "> 支持版本的任何其他设备都可以使用。 [详情](https://github.com/kolbicz/Cyanide#supported-devices)；> 支持：iOS/iPadOS 17.0 – 18.7.1 或 26.0 – 26.0.1 上的 iPhone / iPad。；> 不支持：iPhone 17 (A19 / A19 Pro) 和 M5 — 内存完整性强制。\nRelease 原文：https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
-          "size": 7389946
-        }
-      ],
-      "version": "1.42.0",
-      "versionDate": "2026-12-14T00:17:10Z",
-      "versionDescription": "> 支持版本的任何其他设备都可以使用。 [详情](https://github.com/kolbicz/Cyanide#supported-devices)；> 支持：iOS/iPadOS 17.0 – 18.7.1 或 26.0 – 26.0.1 上的 iPhone / iPad。；> 不支持：iPhone 17 (A19 / A19 Pro) 和 M5 — 内存完整性强制。\nRelease 原文：https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0",
-      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
-      "size": 7389946
     },
     {
       "name": "WQFiles",
@@ -581,45 +559,89 @@
       "name": "lara-f2",
       "bundleIdentifier": "com.example.calk1.lara",
       "developerName": "Ping-2o",
-      "localizedDescription": "劳拉-f2 v1.0.37；MTE/宽 VA 运营商强化、RemoteCall 配置文件偏移/安全、模板哈希绑定、；并消除有风险的 MTE 降级 ANE 后备。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.37",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.1.3",
       "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
       "versions": [
         {
-          "version": "1.0.37",
-          "buildVersion": "38",
-          "date": "2026-12-28T06:07:42Z",
-          "localizedDescription": "劳拉-f2 v1.0.37；MTE/宽 VA 运营商强化、RemoteCall 配置文件偏移/安全、模板哈希绑定、；并消除有风险的 MTE 降级 ANE 后备。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.37",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.37/lara-f2.ipa",
-          "size": 12329031
+          "version": "1.1.3",
+          "buildVersion": "47",
+          "date": "2026-12-28T15:37:40Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.1.3",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
+          "size": 14460744
         }
       ],
-      "version": "1.0.37",
-      "versionDate": "2026-12-28T06:07:42Z",
-      "versionDescription": "劳拉-f2 v1.0.37；MTE/宽 VA 运营商强化、RemoteCall 配置文件偏移/安全、模板哈希绑定、；并消除有风险的 MTE 降级 ANE 后备。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.0.37",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.37/lara-f2.ipa",
-      "size": 12329031
+      "version": "1.1.3",
+      "versionDate": "2026-12-28T15:37:40Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.1.3",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
+      "size": 14460744
     },
     {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）；2.TF页：下载ipa，提升加载速度\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.5",
+      "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.6",
       "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
       "versions": [
         {
-          "version": "3.3.5",
+          "version": "3.3.6",
           "buildVersion": "1",
-          "date": "2026-12-28T04:15:36Z",
-          "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）；2.TF页：下载ipa，提升加载速度\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.5",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
-          "size": 69128217
+          "date": "2026-12-28T14:57:59Z",
+          "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.6",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+          "size": 69202119
         }
       ],
-      "version": "3.3.5",
-      "versionDate": "2026-12-28T04:15:36Z",
-      "versionDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）；2.TF页：下载ipa，提升加载速度\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.5",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
-      "size": 69128217
+      "version": "3.3.6",
+      "versionDate": "2026-12-28T14:57:59Z",
+      "versionDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.6",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+      "size": 69202119
+    },
+    {
+      "name": "Terminus",
+      "bundleIdentifier": "com.forcequit.demo",
+      "developerName": "Revealer-team",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "iconURL": "https://avatars.githubusercontent.com/u/368969472?v=4",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-28T07:23:09Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+          "size": 1334588
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-28T07:23:09Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+      "size": 1334588
+    },
+    {
+      "name": "Terminus",
+      "bundleIdentifier": "com.0xjohnny.Terminus",
+      "developerName": "Revealer-team",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "iconURL": "https://avatars.githubusercontent.com/u/368969472?v=4",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-28T07:23:09Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+          "size": 2617432
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-28T07:23:09Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+      "size": 2617432
     },
     {
       "name": "Dopamine-roothide",
@@ -647,23 +669,23 @@
       "name": "3uFPSync-iOS",
       "bundleIdentifier": "com.sociart.fpsync",
       "developerName": "soci-art",
-      "localizedDescription": "> 1.0.6 默认使用 aid；已经完成 3uTools/c1f2 授权的设备，可以在「设置 → 授权服务」切换到 3uTools 模式，继续离线安装 c1f2 包。；> aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。；重要说明：aid 通道只安装 aid 原生包\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.6",
+      "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.9.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.9",
       "iconURL": "https://avatars.githubusercontent.com/u/94174242?v=4",
       "versions": [
         {
-          "version": "1.0.6",
-          "buildVersion": "6",
-          "date": "2026-12-21T16:04:17Z",
-          "localizedDescription": "> 1.0.6 默认使用 aid；已经完成 3uTools/c1f2 授权的设备，可以在「设置 → 授权服务」切换到 3uTools 模式，继续离线安装 c1f2 包。；> aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。；重要说明：aid 通道只安装 aid 原生包\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.6",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
-          "size": 6033058
+          "version": "1.0.9",
+          "buildVersion": "5",
+          "date": "2026-12-28T17:03:14Z",
+          "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.9.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.9",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.9/3uFPSync-iOS-1.0.9-unsigned.ipa",
+          "size": 9883592
         }
       ],
-      "version": "1.0.6",
-      "versionDate": "2026-12-21T16:04:17Z",
-      "versionDescription": "> 1.0.6 默认使用 aid；已经完成 3uTools/c1f2 授权的设备，可以在「设置 → 授权服务」切换到 3uTools 模式，继续离线安装 c1f2 包。；> aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。；重要说明：aid 通道只安装 aid 原生包\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.6",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
-      "size": 6033058
+      "version": "1.0.9",
+      "versionDate": "2026-12-28T17:03:14Z",
+      "versionDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.9.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.9",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.9/3uFPSync-iOS-1.0.9-unsigned.ipa",
+      "size": 9883592
     },
     {
       "name": "StikDebug",
