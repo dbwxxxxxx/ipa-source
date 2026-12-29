@@ -9,21 +9,21 @@
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
+      "localizedDescription": "iOS 27.0 – 27.2.1 路径现在使用 2026 年 12 月 27 日 (814da9c) 上游发布的 Terminus 引擎。它在设备上而不是从设备表中计算出内核和模型布局，具有更多神经引擎代（其中包括 A14）的模型，并且在具有 A13 – A18 的 iPhone 上，它在设置后切换到基于套接字的读/写，这不需要每次操作都需要神经引擎。；新内核引擎；重用早期版本下载的内核缓存；没有再次下载任何内容。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
           "date": "2026-12-28T12:06:57Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
+          "localizedDescription": "iOS 27.0 – 27.2.1 路径现在使用 2026 年 12 月 27 日 (814da9c) 上游发布的 Terminus 引擎。它在设备上而不是从设备表中计算出内核和模型布局，具有更多神经引擎代（其中包括 A14）的模型，并且在具有 A13 – A18 的 iPhone 上，它在设置后切换到基于套接字的读/写，这不需要每次操作都需要神经引擎。；新内核引擎；重用早期版本下载的内核缓存；没有再次下载任何内容。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
           "size": 21285184
         }
       ],
       "version": "5.0.1",
       "versionDate": "2026-12-28T12:06:57Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
+      "versionDescription": "iOS 27.0 – 27.2.1 路径现在使用 2026 年 12 月 27 日 (814da9c) 上游发布的 Terminus 引擎。它在设备上而不是从设备表中计算出内核和模型布局，具有更多神经引擎代（其中包括 A14）的模型，并且在具有 A13 – A18 的 iPhone 上，它在设置后切换到基于套接字的读/写，这不需要每次操作都需要神经引擎。；新内核引擎；重用早期版本下载的内核缓存；没有再次下载任何内容。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
       "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
       "size": 21285184
     },
@@ -361,23 +361,23 @@
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.94\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.94",
+      "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.95\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.95",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "0.9.94",
-          "buildVersion": "163",
-          "date": "2026-12-27T15:44:10Z",
-          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.94\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.94",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
-          "size": 4429123
+          "version": "0.9.95",
+          "buildVersion": "164",
+          "date": "2026-12-28T20:18:21Z",
+          "localizedDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.95\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.95",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "size": 4448155
         }
       ],
-      "version": "0.9.94",
-      "versionDate": "2026-12-27T15:44:10Z",
-      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.94\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.94",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
-      "size": 4429123
+      "version": "0.9.95",
+      "versionDate": "2026-12-28T20:18:21Z",
+      "versionDescription": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.95\nRelease 原文：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.95",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+      "size": 4448155
     },
     {
       "name": "crossdesk",
@@ -557,25 +557,25 @@
     },
     {
       "name": "lara-f2",
-      "bundleIdentifier": "com.example.calk1.lara",
+      "bundleIdentifier": "com.roooot.lara",
       "developerName": "Ping-2o",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.1.3",
+      "localizedDescription": "仅限 (-terminussocket)，并且接受套接字兼容 = false。；v2.0.3-terminus — 混合智能端口（审核 190）；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.3-terminus",
       "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
       "versions": [
         {
-          "version": "1.1.3",
-          "buildVersion": "47",
-          "date": "2026-12-28T15:37:40Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.1.3",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
-          "size": 14460744
+          "version": "2.0.3",
+          "buildVersion": "51",
+          "date": "2026-12-28T20:04:25Z",
+          "localizedDescription": "仅限 (-terminussocket)，并且接受套接字兼容 = false。；v2.0.3-terminus — 混合智能端口（审核 190）；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.3-terminus",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
+          "size": 15665715
         }
       ],
-      "version": "1.1.3",
-      "versionDate": "2026-12-28T15:37:40Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v1.1.3",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
-      "size": 14460744
+      "version": "2.0.3",
+      "versionDate": "2026-12-28T20:04:25Z",
+      "versionDescription": "仅限 (-terminussocket)，并且接受套接字兼容 = false。；v2.0.3-terminus — 混合智能端口（审核 190）；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.3-terminus",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
+      "size": 15665715
     },
     {
       "name": "APP",
@@ -603,45 +603,67 @@
       "name": "Terminus",
       "bundleIdentifier": "com.forcequit.demo",
       "developerName": "Revealer-team",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "localizedDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
       "iconURL": "https://avatars.githubusercontent.com/u/368969472?v=4",
       "versions": [
         {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-28T07:23:09Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+          "localizedDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
-          "size": 1334588
+          "size": 1334910
         }
       ],
       "version": "1.0",
       "versionDate": "2026-12-28T07:23:09Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "versionDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
       "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
-      "size": 1334588
+      "size": 1334910
     },
     {
       "name": "Terminus",
       "bundleIdentifier": "com.0xjohnny.Terminus",
       "developerName": "Revealer-team",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "localizedDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
       "iconURL": "https://avatars.githubusercontent.com/u/368969472?v=4",
       "versions": [
         {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-28T07:23:09Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+          "localizedDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "size": 2617432
+          "size": 2617708
         }
       ],
       "version": "1.0",
       "versionDate": "2026-12-28T07:23:09Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "versionDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
       "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-      "size": 2617432
+      "size": 2617708
+    },
+    {
+      "name": "ios-flagflipper",
+      "bundleIdentifier": "me.romashka.FlagFlipper",
+      "developerName": "RomashkaTea",
+      "localizedDescription": "未签名的arm64e IPA。；使用运行时内核/ANE/HWX 布局分辨率和新的 KRW 引擎将供应商的 iOS 27 Terminus 后端更新为上游 b13ceb9。；删除了旧版 KPF 和目标配置文件表；沙箱代币发行和 Lara/APFS 桥现在使用新的 KRW API。\nRelease 原文：https://github.com/RomashkaTea/ios-flagflipper/releases/tag/v0.2.0",
+      "iconURL": "https://avatars.githubusercontent.com/u/80623570?v=4",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-12-28T23:35:38Z",
+          "localizedDescription": "未签名的arm64e IPA。；使用运行时内核/ANE/HWX 布局分辨率和新的 KRW 引擎将供应商的 iOS 27 Terminus 后端更新为上游 b13ceb9。；删除了旧版 KPF 和目标配置文件表；沙箱代币发行和 Lara/APFS 桥现在使用新的 KRW API。\nRelease 原文：https://github.com/RomashkaTea/ios-flagflipper/releases/tag/v0.2.0",
+          "downloadURL": "https://github.com/RomashkaTea/ios-flagflipper/releases/download/v0.2.0/FlagFlipper-0.2.0-unsigned.ipa",
+          "size": 497885
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2026-12-28T23:35:38Z",
+      "versionDescription": "未签名的arm64e IPA。；使用运行时内核/ANE/HWX 布局分辨率和新的 KRW 引擎将供应商的 iOS 27 Terminus 后端更新为上游 b13ceb9。；删除了旧版 KPF 和目标配置文件表；沙箱代币发行和 Lara/APFS 桥现在使用新的 KRW API。\nRelease 原文：https://github.com/RomashkaTea/ios-flagflipper/releases/tag/v0.2.0",
+      "downloadURL": "https://github.com/RomashkaTea/ios-flagflipper/releases/download/v0.2.0/FlagFlipper-0.2.0-unsigned.ipa",
+      "size": 497885
     },
     {
       "name": "Dopamine-roothide",

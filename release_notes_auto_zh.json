@@ -278,7 +278,7 @@
   "Leviidev/Husk@3.5.1": {
     "repo": "Leviidev/Husk",
     "tag": "3.5.1",
-    "body_sha256": "b20dd50ebd075896bd2719abbef9ac12c334c04d59b709f7ab1ac553cfc5d83f",
+    "body_sha256": "83c0f5146c7ecc6a37f3da07edee238c0e7e22e1a9950e101d92fc157d6bf084",
     "summary": "3.5.1 修复了 iOS 27 上的应用内文件导入器。当工作表将文件和文件夹一起列出时，选择文件永远不会回调，因此以这种方式选择的 APK 和其他文件永远不会到达。；iOS 27 上的文件导入器；当您从还列出文件夹的工作表中选取文件时，应用程序内选取器完成"
   },
   "Ping-2o/lara-f2@v1.0.31": {
@@ -304,5 +304,35 @@
     "tag": "v1.0.37",
     "body_sha256": "ecfe3a6a40bf64a32ef35227a6a43f58811de43e5cfcee24714478e253f004ea",
     "summary": "劳拉-f2 v1.0.37；MTE/宽 VA 运营商强化、RemoteCall 配置文件偏移/安全、模板哈希绑定、；并消除有风险的 MTE 降级 ANE 后备。"
+  },
+  "34306/FilzaJailed27@3.8": {
+    "repo": "34306/FilzaJailed27",
+    "tag": "3.8",
+    "body_sha256": "6bdcbcc334ccdda454a8db2ad539a168347827012263321c8e4112aee4c993ae",
+    "summary": "iOS 27.0 – 27.2.1 路径现在使用 2026 年 12 月 27 日 (814da9c) 上游发布的 Terminus 引擎。它在设备上而不是从设备表中计算出内核和模型布局，具有更多神经引擎代（其中包括 A14）的模型，并且在具有 A13 – A18 的 iPhone 上，它在设置后切换到基于套接字的读/写，这不需要每次操作都需要神经引擎。；新内核引擎；重用早期版本下载的内核缓存；没有再次下载任何内容。"
+  },
+  "kolbicz/WQFiles@v0.9.95": {
+    "repo": "kolbicz/WQFiles",
+    "tag": "v0.9.95",
+    "body_sha256": "93d4c07494448992b63441f7faffbf85da71d5c5db5fee5dc54e2650e6961a82",
+    "summary": "> 要求：iOS 15.0 或更高版本（快捷操作：iOS 16）。当签名具有应用程序组时，iOS 26 和 iOS 27 直至 27.3 beta 1 使用 badquery，否则使用 hotd0g； iOS 15 至 18 和 iOS 27.3 beta 2+ 使用 hotd0g。；> hotd0g 需要：没有特殊权利，但签名必须具有应用程序标识符（至少在 iOS 16 和 17 上需要）：使用 TrollStore 或 TrollStore Lite，安装 WQFiles-trollstore.tipa，而不是 WQFiles.ipa。在 iOS 18 及更高版本上，它需要 FileProvider 载体，WQ Files 现在自行设置。请参阅[签名：hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718)。；更糟糕的查询文件 0.9.95"
+  },
+  "Ping-2o/lara-f2@v2.0.3-terminus": {
+    "repo": "Ping-2o/lara-f2",
+    "tag": "v2.0.3-terminus",
+    "body_sha256": "f0a8d8a6159b3f303924d65f77714355dbf8555dcaebb128bf5025c7c920d514",
+    "summary": "仅限 (-terminussocket)，并且接受套接字兼容 = false。；v2.0.3-terminus — 混合智能端口（审核 190）；仅在终点站进行非主版预发行（主版/发行版未受影响）。"
+  },
+  "Revealer-team/Terminus@main-latest": {
+    "repo": "Revealer-team/Terminus",
+    "tag": "main-latest",
+    "body_sha256": "aec4fca224c23539da3694bc27f147b515b43c797fa9ec38111b484541ca2189",
+    "summary": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。"
+  },
+  "RomashkaTea/ios-flagflipper@v0.2.0": {
+    "repo": "RomashkaTea/ios-flagflipper",
+    "tag": "v0.2.0",
+    "body_sha256": "df36c3ca1dae51d7a18baa3b1456f23a0fde46d899e99e3376dd10c8f9d1e486",
+    "summary": "未签名的arm64e IPA。；使用运行时内核/ANE/HWX 布局分辨率和新的 KRW 引擎将供应商的 iOS 27 Terminus 后端更新为上游 b13ceb9。；删除了旧版 KPF 和目标配置文件表；沙箱代币发行和 Lara/APFS 桥现在使用新的 KRW API。"
   }
 }
