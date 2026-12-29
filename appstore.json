@@ -163,23 +163,23 @@
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
-      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.3",
+      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.5",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
-          "version": "0.4.3",
-          "buildVersion": "5",
-          "date": "2026-12-29T10:08:10Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.3",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-          "size": 4102909
+          "version": "0.4.5",
+          "buildVersion": "7",
+          "date": "2026-12-29T18:09:42Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.5",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "size": 4176267
         }
       ],
-      "version": "0.4.3",
-      "versionDate": "2026-12-29T10:08:10Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.3",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-      "size": 4102909
+      "version": "0.4.5",
+      "versionDate": "2026-12-29T18:09:42Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.5",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+      "size": 4176267
     },
     {
       "name": "GestaltX",
@@ -317,23 +317,23 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。；更新亮点；大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.37",
+      "localizedDescription": "iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。；更新亮点；iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.38",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.37",
-          "buildVersion": "38",
-          "date": "2026-12-28T08:01:49Z",
-          "localizedDescription": "修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。；更新亮点；大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.37",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
-          "size": 17045685
+          "version": "1.0.38",
+          "buildVersion": "39",
+          "date": "2026-12-29T14:38:01Z",
+          "localizedDescription": "iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。；更新亮点；iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.38",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
+          "size": 17062134
         }
       ],
-      "version": "1.0.37",
-      "versionDate": "2026-12-28T08:01:49Z",
-      "versionDescription": "修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。；更新亮点；大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.37",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
-      "size": 17045685
+      "version": "1.0.38",
+      "versionDate": "2026-12-29T14:38:01Z",
+      "versionDescription": "iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。；更新亮点；iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.38",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
+      "size": 17062134
     },
     {
       "name": "Erosion-CN",
@@ -559,23 +559,23 @@
       "name": "lara-f2",
       "bundleIdentifier": "com.roooot.lara",
       "developerName": "Ping-2o",
-      "localizedDescription": "仅限 (-terminussocket)，并且接受套接字兼容 = false。；v2.0.3-terminus — 混合智能端口（审核 190）；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.3-terminus",
+      "localizedDescription": "两个 MTE 设备恐慌报告（iPhone19,4 27.1 24A94232 和 iPhone18,3 27.0.1；v2.0.4-terminus — MTE 和紧急修复；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.4-terminus",
       "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
       "versions": [
         {
-          "version": "2.0.3",
-          "buildVersion": "51",
-          "date": "2026-12-28T20:04:25Z",
-          "localizedDescription": "仅限 (-terminussocket)，并且接受套接字兼容 = false。；v2.0.3-terminus — 混合智能端口（审核 190）；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.3-terminus",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
-          "size": 15665715
+          "version": "2.0.4",
+          "buildVersion": "52",
+          "date": "2026-12-28T20:35:38Z",
+          "localizedDescription": "两个 MTE 设备恐慌报告（iPhone19,4 27.1 24A94232 和 iPhone18,3 27.0.1；v2.0.4-terminus — MTE 和紧急修复；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.4-terminus",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+          "size": 15668370
         }
       ],
-      "version": "2.0.3",
-      "versionDate": "2026-12-28T20:04:25Z",
-      "versionDescription": "仅限 (-terminussocket)，并且接受套接字兼容 = false。；v2.0.3-terminus — 混合智能端口（审核 190）；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.3-terminus",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
-      "size": 15665715
+      "version": "2.0.4",
+      "versionDate": "2026-12-28T20:35:38Z",
+      "versionDescription": "两个 MTE 设备恐慌报告（iPhone19,4 27.1 24A94232 和 iPhone18,3 27.0.1；v2.0.4-terminus — MTE 和紧急修复；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.4-terminus",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+      "size": 15668370
     },
     {
       "name": "APP",
@@ -691,23 +691,23 @@
       "name": "3uFPSync-iOS",
       "bundleIdentifier": "com.sociart.fpsync",
       "developerName": "soci-art",
-      "localizedDescription": "修复 iOS 15/16「设备授权 / 重新授权」报 code=15 InvalidService（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0",
+      "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build3.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build3",
       "iconURL": "https://avatars.githubusercontent.com/u/94174242?v=4",
       "versions": [
         {
           "version": "1.1.0",
-          "buildVersion": "2",
-          "date": "2026-12-29T09:43:28Z",
-          "localizedDescription": "修复 iOS 15/16「设备授权 / 重新授权」报 code=15 InvalidService（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
-          "size": 9889565
+          "buildVersion": "3",
+          "date": "2026-12-29T13:49:49Z",
+          "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build3.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build3",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
+          "size": 9889751
         }
       ],
       "version": "1.1.0",
-      "versionDate": "2026-12-29T09:43:28Z",
-      "versionDescription": "修复 iOS 15/16「设备授权 / 重新授权」报 code=15 InvalidService（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
-      "size": 9889565
+      "versionDate": "2026-12-29T13:49:49Z",
+      "versionDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build3.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build3",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
+      "size": 9889751
     },
     {
       "name": "StikDebug",

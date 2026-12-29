@@ -334,5 +334,11 @@
     "tag": "v0.2.0",
     "body_sha256": "df36c3ca1dae51d7a18baa3b1456f23a0fde46d899e99e3376dd10c8f9d1e486",
     "summary": "未签名的arm64e IPA。；使用运行时内核/ANE/HWX 布局分辨率和新的 KRW 引擎将供应商的 iOS 27 Terminus 后端更新为上游 b13ceb9。；删除了旧版 KPF 和目标配置文件表；沙箱代币发行和 Lara/APFS 桥现在使用新的 KRW API。"
+  },
+  "Ping-2o/lara-f2@v2.0.4-terminus": {
+    "repo": "Ping-2o/lara-f2",
+    "tag": "v2.0.4-terminus",
+    "body_sha256": "a99954edaf5fb589a16e06d79bd46ee52c0acbd5bebc09f1fcb8a0a06fb289e2",
+    "summary": "两个 MTE 设备恐慌报告（iPhone19,4 27.1 24A94232 和 iPhone18,3 27.0.1；v2.0.4-terminus — MTE 和紧急修复；仅在终点站进行非主版预发行（主版/发行版未受影响）。"
   }
 }
