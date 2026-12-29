@@ -163,23 +163,23 @@
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
-      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOGZH-CN.md)；简体中文: [FacetSwitchesVerificationGuideZH.pdf](https://github.com/huami1314/Facet/releases/download/v0.2.6/FacetSwitchesVerificationGuideZH.pdf)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.6",
+      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.3",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
-          "version": "0.2.6",
-          "buildVersion": "1",
-          "date": "2026-12-20T17:15:54Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOGZH-CN.md)；简体中文: [FacetSwitchesVerificationGuideZH.pdf](https://github.com/huami1314/Facet/releases/download/v0.2.6/FacetSwitchesVerificationGuideZH.pdf)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.6",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336
+          "version": "0.4.3",
+          "buildVersion": "5",
+          "date": "2026-12-29T10:08:10Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.3",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+          "size": 4102909
         }
       ],
-      "version": "0.2.6",
-      "versionDate": "2026-12-20T17:15:54Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOGZH-CN.md)；简体中文: [FacetSwitchesVerificationGuideZH.pdf](https://github.com/huami1314/Facet/releases/download/v0.2.6/FacetSwitchesVerificationGuideZH.pdf)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.2.6",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-      "size": 2621336
+      "version": "0.4.3",
+      "versionDate": "2026-12-29T10:08:10Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.3",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+      "size": 4102909
     },
     {
       "name": "GestaltX",
@@ -581,23 +581,23 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.6",
+      "localizedDescription": "1.改进：“玻璃”的效果\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.7",
       "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
       "versions": [
         {
-          "version": "3.3.6",
+          "version": "3.3.7",
           "buildVersion": "1",
-          "date": "2026-12-28T14:57:59Z",
-          "localizedDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.6",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
-          "size": 69202119
+          "date": "2026-12-29T06:59:28Z",
+          "localizedDescription": "1.改进：“玻璃”的效果\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.7",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+          "size": 69202904
         }
       ],
-      "version": "3.3.6",
-      "versionDate": "2026-12-28T14:57:59Z",
-      "versionDescription": "1.修改：修改一些内容\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.6",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
-      "size": 69202119
+      "version": "3.3.7",
+      "versionDate": "2026-12-29T06:59:28Z",
+      "versionDescription": "1.改进：“玻璃”的效果\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.7",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+      "size": 69202904
     },
     {
       "name": "Terminus",
@@ -691,23 +691,23 @@
       "name": "3uFPSync-iOS",
       "bundleIdentifier": "com.sociart.fpsync",
       "developerName": "soci-art",
-      "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.9.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.9",
+      "localizedDescription": "修复 iOS 15/16「设备授权 / 重新授权」报 code=15 InvalidService（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0",
       "iconURL": "https://avatars.githubusercontent.com/u/94174242?v=4",
       "versions": [
         {
-          "version": "1.0.9",
-          "buildVersion": "5",
-          "date": "2026-12-28T17:03:14Z",
-          "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.9.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.9",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.9/3uFPSync-iOS-1.0.9-unsigned.ipa",
-          "size": 9883592
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-29T09:43:28Z",
+          "localizedDescription": "修复 iOS 15/16「设备授权 / 重新授权」报 code=15 InvalidService（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+          "size": 9889565
         }
       ],
-      "version": "1.0.9",
-      "versionDate": "2026-12-28T17:03:14Z",
-      "versionDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.9.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.0.9",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.9/3uFPSync-iOS-1.0.9-unsigned.ipa",
-      "size": 9883592
+      "version": "1.1.0",
+      "versionDate": "2026-12-29T09:43:28Z",
+      "versionDescription": "修复 iOS 15/16「设备授权 / 重新授权」报 code=15 InvalidService（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+      "size": 9889565
     },
     {
       "name": "StikDebug",
