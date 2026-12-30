@@ -9,23 +9,23 @@
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "iOS 27.0 – 27.2.1 路径现在使用 2026 年 12 月 27 日 (814da9c) 上游发布的 Terminus 引擎。它在设备上而不是从设备表中计算出内核和模型布局，具有更多神经引擎代（其中包括 A14）的模型，并且在具有 A13 – A18 的 iPhone 上，它在设置后切换到基于套接字的读/写，这不需要每次操作都需要神经引擎。；新内核引擎；重用早期版本下载的内核缓存；没有再次下载任何内容。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
+      "localizedDescription": "修复了 3.8 损坏的设备 (4b21a0e)；3.8 迁移到了新的内核引擎，并且在多个芯片上选择了与 3.7.3 使用的不同的模型。此版本将 3.7.3 选项放回到报告显示 3.8 失败的地方：；iOS 27.0 – 27.0.1 上的 A13（iPhone 11 / 11 Pro / SE 2、iPad 9）：ANE 子类型 3 没有确认的重定向几何计划。固定的。这些设备现在还尝试更快的基于套接字的读/写，如果设置不成功，则继续使用旧方法。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.9",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
-          "date": "2026-12-28T12:06:57Z",
-          "localizedDescription": "iOS 27.0 – 27.2.1 路径现在使用 2026 年 12 月 27 日 (814da9c) 上游发布的 Terminus 引擎。它在设备上而不是从设备表中计算出内核和模型布局，具有更多神经引擎代（其中包括 A14）的模型，并且在具有 A13 – A18 的 iPhone 上，它在设置后切换到基于套接字的读/写，这不需要每次操作都需要神经引擎。；新内核引擎；重用早期版本下载的内核缓存；没有再次下载任何内容。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
-          "size": 21285184
+          "date": "2026-12-30T00:54:10Z",
+          "localizedDescription": "修复了 3.8 损坏的设备 (4b21a0e)；3.8 迁移到了新的内核引擎，并且在多个芯片上选择了与 3.7.3 使用的不同的模型。此版本将 3.7.3 选项放回到报告显示 3.8 失败的地方：；iOS 27.0 – 27.0.1 上的 A13（iPhone 11 / 11 Pro / SE 2、iPad 9）：ANE 子类型 3 没有确认的重定向几何计划。固定的。这些设备现在还尝试更快的基于套接字的读/写，如果设置不成功，则继续使用旧方法。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.9",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
+          "size": 21287835
         }
       ],
       "version": "5.0.1",
-      "versionDate": "2026-12-28T12:06:57Z",
-      "versionDescription": "iOS 27.0 – 27.2.1 路径现在使用 2026 年 12 月 27 日 (814da9c) 上游发布的 Terminus 引擎。它在设备上而不是从设备表中计算出内核和模型布局，具有更多神经引擎代（其中包括 A14）的模型，并且在具有 A13 – A18 的 iPhone 上，它在设置后切换到基于套接字的读/写，这不需要每次操作都需要神经引擎。；新内核引擎；重用早期版本下载的内核缓存；没有再次下载任何内容。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.8",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
-      "size": 21285184
+      "versionDate": "2026-12-30T00:54:10Z",
+      "versionDescription": "修复了 3.8 损坏的设备 (4b21a0e)；3.8 迁移到了新的内核引擎，并且在多个芯片上选择了与 3.7.3 使用的不同的模型。此版本将 3.7.3 选项放回到报告显示 3.8 失败的地方：；iOS 27.0 – 27.0.1 上的 A13（iPhone 11 / 11 Pro / SE 2、iPad 9）：ANE 子类型 3 没有确认的重定向几何计划。固定的。这些设备现在还尝试更快的基于套接字的读/写，如果设置不成功，则继续使用旧方法。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.9",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
+      "size": 21287835
     },
     {
       "name": "ipadn",
@@ -823,23 +823,23 @@
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
-      "localizedDescription": "启动、切页与后台缓存性能优化（#751、#753、#754、#755）：精简启动阶段重复读写并提前预加载核心状态，合并底栏滚动折叠与分类书架重绘，限制非活跃视频源包内存占用并并行读取站点图标。；本版围绕视觉重塑、播放体验升级与流畅度优化全面更新：带来全新影院曜石配色与晶透液态玻璃界面、分类页跨频道焦点轮播、播放定时关闭、最高 5× 倍速记忆、直播 HTTP-FLV 支持以及多项启动与滑动性能优化；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.0）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.0",
+      "localizedDescription": "安装与兼容提示；本版是标准版继 v3.10.0 后的首次正式发布，整合跨平台原生播放引擎统一、液态玻璃视觉重构与分离式搜索底栏、跨源聚合搜索以及跨端局域网弹幕/代理同步：桌面端与 iOS 随包内置 LGPL 播放内核、HarmonyOS 接入原生播放器，移动端底栏升级为独立圆形搜索球与底部变形搜索栏并回归晶透液态玻璃与圆润胶囊几何，同时支持局域网加密双向同步弹幕服务器、网络代理与扩展播放偏好；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.2",
       "iconURL": "https://avatars.githubusercontent.com/u/88264662?v=4",
       "versions": [
         {
-          "version": "3.10.0",
-          "buildVersion": "3.10.0",
-          "date": "2026-12-26T16:25:26Z",
-          "localizedDescription": "启动、切页与后台缓存性能优化（#751、#753、#754、#755）：精简启动阶段重复读写并提前预加载核心状态，合并底栏滚动折叠与分类书架重绘，限制非活跃视频源包内存占用并并行读取站点图标。；本版围绕视觉重塑、播放体验升级与流畅度优化全面更新：带来全新影院曜石配色与晶透液态玻璃界面、分类页跨频道焦点轮播、播放定时关闭、最高 5× 倍速记忆、直播 HTTP-FLV 支持以及多项启动与滑动性能优化；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.0）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.0",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
-          "size": 8290643
+          "version": "3.10.2",
+          "buildVersion": "3.10.2",
+          "date": "2026-12-30T02:40:37Z",
+          "localizedDescription": "安装与兼容提示；本版是标准版继 v3.10.0 后的首次正式发布，整合跨平台原生播放引擎统一、液态玻璃视觉重构与分离式搜索底栏、跨源聚合搜索以及跨端局域网弹幕/代理同步：桌面端与 iOS 随包内置 LGPL 播放内核、HarmonyOS 接入原生播放器，移动端底栏升级为独立圆形搜索球与底部变形搜索栏并回归晶透液态玻璃与圆润胶囊几何，同时支持局域网加密双向同步弹幕服务器、网络代理与扩展播放偏好；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.2",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.2/HGhubX_3.10.2_ios.ipa",
+          "size": 21892661
         }
       ],
-      "version": "3.10.0",
-      "versionDate": "2026-12-26T16:25:26Z",
-      "versionDescription": "启动、切页与后台缓存性能优化（#751、#753、#754、#755）：精简启动阶段重复读写并提前预加载核心状态，合并底栏滚动折叠与分类书架重绘，限制非活跃视频源包内存占用并并行读取站点图标。；本版围绕视觉重塑、播放体验升级与流畅度优化全面更新：带来全新影院曜石配色与晶透液态玻璃界面、分类页跨频道焦点轮播、播放定时关闭、最高 5× 倍速记忆、直播 HTTP-FLV 支持以及多项启动与滑动性能优化；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.0）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.0",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
-      "size": 8290643
+      "version": "3.10.2",
+      "versionDate": "2026-12-30T02:40:37Z",
+      "versionDescription": "安装与兼容提示；本版是标准版继 v3.10.0 后的首次正式发布，整合跨平台原生播放引擎统一、液态玻璃视觉重构与分离式搜索底栏、跨源聚合搜索以及跨端局域网弹幕/代理同步：桌面端与 iOS 随包内置 LGPL 播放内核、HarmonyOS 接入原生播放器，移动端底栏升级为独立圆形搜索球与底部变形搜索栏并回归晶透液态玻璃与圆润胶囊几何，同时支持局域网加密双向同步弹幕服务器、网络代理与扩展播放偏好；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.2",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.2/HGhubX_3.10.2_ios.ipa",
+      "size": 21892661
     }
   ],
   "news": [],
