@@ -28,6 +28,28 @@
       "size": 21291580
     },
     {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.8",
+      "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "buildVersion": "1",
+          "date": "2026-12-30T17:18:37Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.8",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
+          "size": 2924640
+        }
+      ],
+      "version": "1.0.8",
+      "versionDate": "2026-12-30T17:18:37Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.8",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
+      "size": 2924640
+    },
+    {
       "name": "ipadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
@@ -160,26 +182,48 @@
       "size": 3946449
     },
     {
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
+      "name": "Awe",
+      "bundleIdentifier": "com.huami.awe",
       "developerName": "huami1314",
-      "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.5",
+      "localizedDescription": "修复：iPhone Duo 横过来布局错乱、被锁在竖屏；修复：iPad 离开视频页会被转回竖屏；修复：横屏全屏时点画面不能暂停和继续，长按倍速、上下滑切换也没反应\nRelease 原文：https://github.com/huami1314/Awe/releases/tag/v1.1.2",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
-          "version": "0.4.5",
-          "buildVersion": "7",
-          "date": "2026-12-29T18:09:42Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.5",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267
+          "version": "1.1.2",
+          "buildVersion": "4",
+          "date": "2026-12-28T13:51:04Z",
+          "localizedDescription": "修复：iPhone Duo 横过来布局错乱、被锁在竖屏；修复：iPad 离开视频页会被转回竖屏；修复：横屏全屏时点画面不能暂停和继续，长按倍速、上下滑切换也没反应\nRelease 原文：https://github.com/huami1314/Awe/releases/tag/v1.1.2",
+          "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.1.2/Awe.ipa",
+          "size": 8297361
         }
       ],
-      "version": "0.4.5",
-      "versionDate": "2026-12-29T18:09:42Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOGZH-CN.md)\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.5",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-      "size": 4176267
+      "version": "1.1.2",
+      "versionDate": "2026-12-28T13:51:04Z",
+      "versionDescription": "修复：iPhone Duo 横过来布局错乱、被锁在竖屏；修复：iPad 离开视频页会被转回竖屏；修复：横屏全屏时点画面不能暂停和继续，长按倍速、上下滑切换也没反应\nRelease 原文：https://github.com/huami1314/Awe/releases/tag/v1.1.2",
+      "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.1.2/Awe.ipa",
+      "size": 8297361
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.6",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "versions": [
+        {
+          "version": "0.4.6",
+          "buildVersion": "7",
+          "date": "2026-12-30T15:48:10Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.6",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+          "size": 4238354
+        }
+      ],
+      "version": "0.4.6",
+      "versionDate": "2026-12-30T15:48:10Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.6",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+      "size": 4238354
     },
     {
       "name": "GestaltX",
@@ -317,23 +361,23 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。；更新亮点；iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.38",
+      "localizedDescription": "更新亮点；新增 115 网盘全链路支持（响应 Issue #12）：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。；完整支持 115 分享链接解析与高画质播放：识别站源/猫源中的 115.com/s/、115cdn.com/s/、anxia.com/s/ 分享链接及提取码，自动递归列举目录并挂载同目录/Subs/ 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.39",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.38",
-          "buildVersion": "39",
-          "date": "2026-12-29T14:38:01Z",
-          "localizedDescription": "iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。；更新亮点；iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.38",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
-          "size": 17062134
+          "version": "1.0.39",
+          "buildVersion": "40",
+          "date": "2026-12-30T15:33:41Z",
+          "localizedDescription": "更新亮点；新增 115 网盘全链路支持（响应 Issue #12）：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。；完整支持 115 分享链接解析与高画质播放：识别站源/猫源中的 115.com/s/、115cdn.com/s/、anxia.com/s/ 分享链接及提取码，自动递归列举目录并挂载同目录/Subs/ 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.39",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.39/CupO-X-v1.0.39-ios-unsigned.ipa",
+          "size": 17139114
         }
       ],
-      "version": "1.0.38",
-      "versionDate": "2026-12-29T14:38:01Z",
-      "versionDescription": "iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。；更新亮点；iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.38",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
-      "size": 17062134
+      "version": "1.0.39",
+      "versionDate": "2026-12-30T15:33:41Z",
+      "versionDescription": "更新亮点；新增 115 网盘全链路支持（响应 Issue #12）：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。；完整支持 115 分享链接解析与高画质播放：识别站源/猫源中的 115.com/s/、115cdn.com/s/、anxia.com/s/ 分享链接及提取码，自动递归列举目录并挂载同目录/Subs/ 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.39",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.39/CupO-X-v1.0.39-ios-unsigned.ipa",
+      "size": 17139114
     },
     {
       "name": "Erosion-CN",
@@ -603,23 +647,23 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "1.改进：“玻璃”的效果\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.7",
+      "localizedDescription": "1.修改：修改已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.8",
       "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
       "versions": [
         {
-          "version": "3.3.7",
+          "version": "3.3.8",
           "buildVersion": "1",
-          "date": "2026-12-29T06:59:28Z",
-          "localizedDescription": "1.改进：“玻璃”的效果\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.7",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-          "size": 69202904
+          "date": "2026-12-30T12:09:07Z",
+          "localizedDescription": "1.修改：修改已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.8",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+          "size": 69218408
         }
       ],
-      "version": "3.3.7",
-      "versionDate": "2026-12-29T06:59:28Z",
-      "versionDescription": "1.改进：“玻璃”的效果\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.7",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-      "size": 69202904
+      "version": "3.3.8",
+      "versionDate": "2026-12-30T12:09:07Z",
+      "versionDescription": "1.修改：修改已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.8",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+      "size": 69218408
     },
     {
       "name": "Terminus",
@@ -688,26 +732,48 @@
       "size": 55348740
     },
     {
+      "name": "Sileo",
+      "bundleIdentifier": "org.coolstar.SileoNightly",
+      "developerName": "Sileo",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Sileo/Sileo/releases/tag/xina-beta-5",
+      "iconURL": "https://avatars.githubusercontent.com/u/41452718?v=4",
+      "versions": [
+        {
+          "version": "2.4",
+          "buildVersion": "1",
+          "date": "2023-01-08T18:42:53Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Sileo/Sileo/releases/tag/xina-beta-5",
+          "downloadURL": "https://github.com/Sileo/Sileo/releases/download/xina-beta-5/Sileo-Xina-Beta-5.ipa",
+          "size": 3208487
+        }
+      ],
+      "version": "2.4",
+      "versionDate": "2023-01-08T18:42:53Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Sileo/Sileo/releases/tag/xina-beta-5",
+      "downloadURL": "https://github.com/Sileo/Sileo/releases/download/xina-beta-5/Sileo-Xina-Beta-5.ipa",
+      "size": 3208487
+    },
+    {
       "name": "3uFPSync-iOS",
       "bundleIdentifier": "com.sociart.fpsync",
       "developerName": "soci-art",
-      "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build6.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build6",
+      "localizedDescription": "修复 iOS 15/16「设备授权 / 重新授权」报 code=15 InvalidService（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0",
       "iconURL": "https://avatars.githubusercontent.com/u/94174242?v=4",
       "versions": [
         {
           "version": "1.1.0",
-          "buildVersion": "6",
-          "date": "2026-12-30T10:59:28Z",
-          "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build6.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build6",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build6/3uFPSync-iOS-1.1.0-build6-unsigned.ipa",
-          "size": 9891722
+          "buildVersion": "2",
+          "date": "2026-12-29T09:43:28Z",
+          "localizedDescription": "修复 iOS 15/16「设备授权 / 重新授权」报 code=15 InvalidService（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+          "size": 9889565
         }
       ],
       "version": "1.1.0",
-      "versionDate": "2026-12-30T10:59:28Z",
-      "versionDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build6.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build6",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build6/3uFPSync-iOS-1.1.0-build6-unsigned.ipa",
-      "size": 9891722
+      "versionDate": "2026-12-29T09:43:28Z",
+      "versionDescription": "修复 iOS 15/16「设备授权 / 重新授权」报 code=15 InvalidService（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)；> iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+      "size": 9889565
     },
     {
       "name": "StikDebug",
@@ -757,23 +823,23 @@
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "wzgrx",
-      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 沿用 5.8 / 5.9 / 6.0 正式签名（#361），均内置 16 KB ELF 对齐的 libpurelivetinyasr.so。ARM64 另含 libpurelivesingbox.so、libpurelivellama.so | Redmi ARM64 实测通过 35 源巡检、30 分钟混合压测、多画面（#363）、Hy-MT3 ARM64 测试与 Twitch 实流小窗翻译弹幕/迷你字幕/快捷切换/无损回切大屏（0 异常日志）。哔哩哔哩直播语音字幕实测 18 ms，TinyLID 国内无代理直连下载并通过 SHA-256 校验 |；PureLive v6.1.1（构建 6102 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.1",
+      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），全面修复 #368 本地离线翻译全链路、#366 控栏显隐弹幕不跳动与 #367 居中数字音量 HUD | Redmi ARM64 实测覆盖升级（adb install -r）与彻底清数据冷装（pm clear）：零 ML Kit 语种包仅装 SenseVoice + Hy-MT3 实测日译中（推理 1534 ms / 首次加载 0.6 s 独立呈现）与真实直播间进房（显示 本机离线 · 运行中 + Hy-MT3 独立驱动 温和提示，语音转写 75 ms，0 误报 待配置，0 致命 logcat）；#366 弹幕不跳动与 #367 居中音量 HUD 实机截图验收通过 |；PureLive v6.1.2（构建 6103 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.2",
       "iconURL": "https://avatars.githubusercontent.com/u/39661556?v=4",
       "versions": [
         {
-          "version": "6.1.1",
-          "buildVersion": "6102",
-          "date": "2026-12-30T07:35:23Z",
-          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 沿用 5.8 / 5.9 / 6.0 正式签名（#361），均内置 16 KB ELF 对齐的 libpurelivetinyasr.so。ARM64 另含 libpurelivesingbox.so、libpurelivellama.so | Redmi ARM64 实测通过 35 源巡检、30 分钟混合压测、多画面（#363）、Hy-MT3 ARM64 测试与 Twitch 实流小窗翻译弹幕/迷你字幕/快捷切换/无损回切大屏（0 异常日志）。哔哩哔哩直播语音字幕实测 18 ms，TinyLID 国内无代理直连下载并通过 SHA-256 校验 |；PureLive v6.1.1（构建 6102 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.1",
-          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.1/PureLive-6.1.1-6102-ios-unsigned.ipa",
-          "size": 71024222
+          "version": "6.1.2",
+          "buildVersion": "6103",
+          "date": "2026-12-30T17:24:58Z",
+          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），全面修复 #368 本地离线翻译全链路、#366 控栏显隐弹幕不跳动与 #367 居中数字音量 HUD | Redmi ARM64 实测覆盖升级（adb install -r）与彻底清数据冷装（pm clear）：零 ML Kit 语种包仅装 SenseVoice + Hy-MT3 实测日译中（推理 1534 ms / 首次加载 0.6 s 独立呈现）与真实直播间进房（显示 本机离线 · 运行中 + Hy-MT3 独立驱动 温和提示，语音转写 75 ms，0 误报 待配置，0 致命 logcat）；#366 弹幕不跳动与 #367 居中音量 HUD 实机截图验收通过 |；PureLive v6.1.2（构建 6103 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.2",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.2/PureLive-6.1.2-6103-ios-trollstore.ipa",
+          "size": 71345809
         }
       ],
-      "version": "6.1.1",
-      "versionDate": "2026-12-30T07:35:23Z",
-      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 沿用 5.8 / 5.9 / 6.0 正式签名（#361），均内置 16 KB ELF 对齐的 libpurelivetinyasr.so。ARM64 另含 libpurelivesingbox.so、libpurelivellama.so | Redmi ARM64 实测通过 35 源巡检、30 分钟混合压测、多画面（#363）、Hy-MT3 ARM64 测试与 Twitch 实流小窗翻译弹幕/迷你字幕/快捷切换/无损回切大屏（0 异常日志）。哔哩哔哩直播语音字幕实测 18 ms，TinyLID 国内无代理直连下载并通过 SHA-256 校验 |；PureLive v6.1.1（构建 6102 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.1",
-      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.1/PureLive-6.1.1-6102-ios-unsigned.ipa",
-      "size": 71024222
+      "version": "6.1.2",
+      "versionDate": "2026-12-30T17:24:58Z",
+      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），全面修复 #368 本地离线翻译全链路、#366 控栏显隐弹幕不跳动与 #367 居中数字音量 HUD | Redmi ARM64 实测覆盖升级（adb install -r）与彻底清数据冷装（pm clear）：零 ML Kit 语种包仅装 SenseVoice + Hy-MT3 实测日译中（推理 1534 ms / 首次加载 0.6 s 独立呈现）与真实直播间进房（显示 本机离线 · 运行中 + Hy-MT3 独立驱动 温和提示，语音转写 75 ms，0 误报 待配置，0 致命 logcat）；#366 弹幕不跳动与 #367 居中音量 HUD 实机截图验收通过 |；PureLive v6.1.2（构建 6103 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.2",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.2/PureLive-6.1.2-6103-ios-trollstore.ipa",
+      "size": 71345809
     },
     {
       "name": "LiquidGlassHelper",
@@ -823,23 +889,23 @@
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
-      "localizedDescription": "平板与非侧栏展开屏标准底栏错位与遮挡修复（#802）：修复 Android/iPad 平板竖横屏及非侧栏展开屏上悬浮底栏贴死左侧、右侧搜索球压住「我的」、搜索展开与下滑收拢失效及页面底部内容被底栏遮挡的问题；底栏恢复居中分离式胶囊布局与完整底部安全留白，iPhone Duo 侧边竖栏保持不变。；本版是标准版 v3.10.2 后的小幅体验修复更新，重点打磨移动端底部搜索栏唤出软键盘的平滑度、修复平板与展开屏标准底栏错位遮挡并优化主标签切换流畅度；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 本次无代码变更，继续沿用 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.3",
+      "localizedDescription": "安装与兼容提示；本版是标准版 v3.10.3 后的小幅性能与界面体验更新，重点加速视频源切换、冷启动与切源静默预热及首页/分类跨源列表加载，并修复窄屏设置页下拉挤压变形与错误恢复按钮网格空槽问题；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.3）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.4",
       "iconURL": "https://avatars.githubusercontent.com/u/88264662?v=4",
       "versions": [
         {
-          "version": "3.10.3",
-          "buildVersion": "3.10.3",
-          "date": "2026-12-30T04:39:35Z",
-          "localizedDescription": "平板与非侧栏展开屏标准底栏错位与遮挡修复（#802）：修复 Android/iPad 平板竖横屏及非侧栏展开屏上悬浮底栏贴死左侧、右侧搜索球压住「我的」、搜索展开与下滑收拢失效及页面底部内容被底栏遮挡的问题；底栏恢复居中分离式胶囊布局与完整底部安全留白，iPhone Duo 侧边竖栏保持不变。；本版是标准版 v3.10.2 后的小幅体验修复更新，重点打磨移动端底部搜索栏唤出软键盘的平滑度、修复平板与展开屏标准底栏错位遮挡并优化主标签切换流畅度；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 本次无代码变更，继续沿用 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.3",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
-          "size": 21896695
+          "version": "3.10.4",
+          "buildVersion": "3.10.4",
+          "date": "2026-12-30T12:02:29Z",
+          "localizedDescription": "安装与兼容提示；本版是标准版 v3.10.3 后的小幅性能与界面体验更新，重点加速视频源切换、冷启动与切源静默预热及首页/分类跨源列表加载，并修复窄屏设置页下拉挤压变形与错误恢复按钮网格空槽问题；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.3）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.4",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+          "size": 21911095
         }
       ],
-      "version": "3.10.3",
-      "versionDate": "2026-12-30T04:39:35Z",
-      "versionDescription": "平板与非侧栏展开屏标准底栏错位与遮挡修复（#802）：修复 Android/iPad 平板竖横屏及非侧栏展开屏上悬浮底栏贴死左侧、右侧搜索球压住「我的」、搜索展开与下滑收拢失效及页面底部内容被底栏遮挡的问题；底栏恢复居中分离式胶囊布局与完整底部安全留白，iPhone Duo 侧边竖栏保持不变。；本版是标准版 v3.10.2 后的小幅体验修复更新，重点打磨移动端底部搜索栏唤出软键盘的平滑度、修复平板与展开屏标准底栏错位遮挡并优化主标签切换流畅度；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 本次无代码变更，继续沿用 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.3",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
-      "size": 21896695
+      "version": "3.10.4",
+      "versionDate": "2026-12-30T12:02:29Z",
+      "versionDescription": "安装与兼容提示；本版是标准版 v3.10.3 后的小幅性能与界面体验更新，重点加速视频源切换、冷启动与切源静默预热及首页/分类跨源列表加载，并修复窄屏设置页下拉挤压变形与错误恢复按钮网格空槽问题；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.3）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.4",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+      "size": 21911095
     }
   ],
   "news": [],
