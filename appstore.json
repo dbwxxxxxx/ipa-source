@@ -9,23 +9,23 @@
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "修复了 3.8 损坏的设备 (4b21a0e)；3.8 迁移到了新的内核引擎，并且在多个芯片上选择了与 3.7.3 使用的不同的模型。此版本将 3.7.3 选项放回到报告显示 3.8 失败的地方：；iOS 27.0 – 27.0.1 上的 A13（iPhone 11 / 11 Pro / SE 2、iPad 9）：ANE 子类型 3 没有确认的重定向几何计划。固定的。这些设备现在还尝试更快的基于套接字的读/写，如果设置不成功，则继续使用旧方法。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.9",
+      "localizedDescription": "如果 Filza 在内核上工作时被关闭或从内存中删除，再次打开它可能会重新启动设备 (#146)。 Filza 现在注意到最后一个内核会话已被切断，并要求重新启动设备，而不是启动新的设备。重新启动后一切都像以前一样。；安全修复（cf81911）；其他都是3.9。如果您在 LiveContainer 内运行 Filza，请自行安装它：容器可能会在工作中终止 Filza。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.9.1",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
-          "date": "2026-12-30T00:54:10Z",
-          "localizedDescription": "修复了 3.8 损坏的设备 (4b21a0e)；3.8 迁移到了新的内核引擎，并且在多个芯片上选择了与 3.7.3 使用的不同的模型。此版本将 3.7.3 选项放回到报告显示 3.8 失败的地方：；iOS 27.0 – 27.0.1 上的 A13（iPhone 11 / 11 Pro / SE 2、iPad 9）：ANE 子类型 3 没有确认的重定向几何计划。固定的。这些设备现在还尝试更快的基于套接字的读/写，如果设置不成功，则继续使用旧方法。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.9",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
-          "size": 21287835
+          "date": "2026-12-30T03:04:22Z",
+          "localizedDescription": "如果 Filza 在内核上工作时被关闭或从内存中删除，再次打开它可能会重新启动设备 (#146)。 Filza 现在注意到最后一个内核会话已被切断，并要求重新启动设备，而不是启动新的设备。重新启动后一切都像以前一样。；安全修复（cf81911）；其他都是3.9。如果您在 LiveContainer 内运行 Filza，请自行安装它：容器可能会在工作中终止 Filza。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.9.1",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+          "size": 21291580
         }
       ],
       "version": "5.0.1",
-      "versionDate": "2026-12-30T00:54:10Z",
-      "versionDescription": "修复了 3.8 损坏的设备 (4b21a0e)；3.8 迁移到了新的内核引擎，并且在多个芯片上选择了与 3.7.3 使用的不同的模型。此版本将 3.7.3 选项放回到报告显示 3.8 失败的地方：；iOS 27.0 – 27.0.1 上的 A13（iPhone 11 / 11 Pro / SE 2、iPad 9）：ANE 子类型 3 没有确认的重定向几何计划。固定的。这些设备现在还尝试更快的基于套接字的读/写，如果设置不成功，则继续使用旧方法。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.9",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
-      "size": 21287835
+      "versionDate": "2026-12-30T03:04:22Z",
+      "versionDescription": "如果 Filza 在内核上工作时被关闭或从内存中删除，再次打开它可能会重新启动设备 (#146)。 Filza 现在注意到最后一个内核会话已被切断，并要求重新启动设备，而不是启动新的设备。重新启动后一切都像以前一样。；安全修复（cf81911）；其他都是3.9。如果您在 LiveContainer 内运行 Filza，请自行安装它：容器可能会在工作中终止 Filza。\nRelease 原文：https://github.com/34306/FilzaJailed27/releases/tag/3.9.1",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+      "size": 21291580
     },
     {
       "name": "ipadn",
@@ -446,6 +446,28 @@
       "size": 35403538
     },
     {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "localizedDescription": "红果冷启动秒开、封面持久缓存、番茄听书后台保活与 B 站最常访问（Android & Android TV） 修复 Android 封面磁盘缓存因含启动端口/token 与 CDN 签名导致每次重启全部重下的问题（全平台封面受益），叠加红果本地记录首刷免等云同步，冷启动秒出列表（#1819）；红果刷剧页修复右侧「分享」误开播放设置并在爱心上方补齐出品方头像入口（#1826），双端演职员与演员作品页对齐（#1817）；B 站「动态」顶部新增「最常访问」UP 主头像横排（#1827）；番茄官方听书接入前台服务与换章唤醒锁修复锁屏自动换章连不上内核报错，并修复书架更新检查超时误标已查（#1839）；Android TV 修复抖音上下键呼出面板不生效（补上一个/下一个按钮）、红果长按菜单误触发立即播放、返回主界面焦点跳搜索栏，并将「音量均衡」与「默认播放倍速」拆为独立两行（#1836）。；> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.24-universal.apk（Android 6.0+）；确认架构可选更小的 arm64-v8\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.24",
+      "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
+      "versions": [
+        {
+          "version": "0.4.24",
+          "buildVersion": "1",
+          "date": "2026-12-30T08:05:11Z",
+          "localizedDescription": "红果冷启动秒开、封面持久缓存、番茄听书后台保活与 B 站最常访问（Android & Android TV） 修复 Android 封面磁盘缓存因含启动端口/token 与 CDN 签名导致每次重启全部重下的问题（全平台封面受益），叠加红果本地记录首刷免等云同步，冷启动秒出列表（#1819）；红果刷剧页修复右侧「分享」误开播放设置并在爱心上方补齐出品方头像入口（#1826），双端演职员与演员作品页对齐（#1817）；B 站「动态」顶部新增「最常访问」UP 主头像横排（#1827）；番茄官方听书接入前台服务与换章唤醒锁修复锁屏自动换章连不上内核报错，并修复书架更新检查超时误标已查（#1839）；Android TV 修复抖音上下键呼出面板不生效（补上一个/下一个按钮）、红果长按菜单误触发立即播放、返回主界面焦点跳搜索栏，并将「音量均衡」与「默认播放倍速」拆为独立两行（#1836）。；> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.24-universal.apk（Android 6.0+）；确认架构可选更小的 arm64-v8\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.24",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
+          "size": 22949347
+        }
+      ],
+      "version": "0.4.24",
+      "versionDate": "2026-12-30T08:05:11Z",
+      "versionDescription": "红果冷启动秒开、封面持久缓存、番茄听书后台保活与 B 站最常访问（Android & Android TV） 修复 Android 封面磁盘缓存因含启动端口/token 与 CDN 签名导致每次重启全部重下的问题（全平台封面受益），叠加红果本地记录首刷免等云同步，冷启动秒出列表（#1819）；红果刷剧页修复右侧「分享」误开播放设置并在爱心上方补齐出品方头像入口（#1826），双端演职员与演员作品页对齐（#1817）；B 站「动态」顶部新增「最常访问」UP 主头像横排（#1827）；番茄官方听书接入前台服务与换章唤醒锁修复锁屏自动换章连不上内核报错，并修复书架更新检查超时误标已查（#1839）；Android TV 修复抖音上下键呼出面板不生效（补上一个/下一个按钮）、红果长按菜单误触发立即播放、返回主界面焦点跳搜索栏，并将「音量均衡」与「默认播放倍速」拆为独立两行（#1836）。；> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.24-universal.apk（Android 6.0+）；确认架构可选更小的 arm64-v8\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.24",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
+      "size": 22949347
+    },
+    {
       "name": "app",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
@@ -603,45 +625,23 @@
       "name": "Terminus",
       "bundleIdentifier": "com.forcequit.demo",
       "developerName": "Revealer-team",
-      "localizedDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "localizedDescription": "从主提交构建的未签名 IPA [7a53f146606bd5c6eec78c8db36d66465b727427](https://github.com/Revealer-team/Terminus/commit/7a53f146606bd5c6eec78c8db36d66465b727427)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
       "iconURL": "https://avatars.githubusercontent.com/u/368969472?v=4",
       "versions": [
         {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-28T07:23:09Z",
-          "localizedDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+          "localizedDescription": "从主提交构建的未签名 IPA [7a53f146606bd5c6eec78c8db36d66465b727427](https://github.com/Revealer-team/Terminus/commit/7a53f146606bd5c6eec78c8db36d66465b727427)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
           "size": 1334910
         }
       ],
       "version": "1.0",
       "versionDate": "2026-12-28T07:23:09Z",
-      "versionDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "versionDescription": "从主提交构建的未签名 IPA [7a53f146606bd5c6eec78c8db36d66465b727427](https://github.com/Revealer-team/Terminus/commit/7a53f146606bd5c6eec78c8db36d66465b727427)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
       "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
       "size": 1334910
-    },
-    {
-      "name": "Terminus",
-      "bundleIdentifier": "com.0xjohnny.Terminus",
-      "developerName": "Revealer-team",
-      "localizedDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
-      "iconURL": "https://avatars.githubusercontent.com/u/368969472?v=4",
-      "versions": [
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-12-28T07:23:09Z",
-          "localizedDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
-          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "size": 2617708
-        }
-      ],
-      "version": "1.0",
-      "versionDate": "2026-12-28T07:23:09Z",
-      "versionDescription": "从主提交构建的未签名 IPA [b13ceb9300d336c7758c9d3368265a59d7bbccf7](https://github.com/Revealer-team/Terminus/commit/b13ceb9300d336c7758c9d3368265a59d7bbccf7)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
-      "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-      "size": 2617708
     },
     {
       "name": "ios-flagflipper",
@@ -691,23 +691,23 @@
       "name": "3uFPSync-iOS",
       "bundleIdentifier": "com.sociart.fpsync",
       "developerName": "soci-art",
-      "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build3.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build3",
+      "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build6.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build6",
       "iconURL": "https://avatars.githubusercontent.com/u/94174242?v=4",
       "versions": [
         {
           "version": "1.1.0",
-          "buildVersion": "3",
-          "date": "2026-12-29T13:49:49Z",
-          "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build3.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build3",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
-          "size": 9889751
+          "buildVersion": "6",
+          "date": "2026-12-30T10:59:28Z",
+          "localizedDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build6.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build6",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build6/3uFPSync-iOS-1.1.0-build6-unsigned.ipa",
+          "size": 9891722
         }
       ],
       "version": "1.1.0",
-      "versionDate": "2026-12-29T13:49:49Z",
-      "versionDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build3.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build3",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
-      "size": 9889751
+      "versionDate": "2026-12-30T10:59:28Z",
+      "versionDescription": "兼容性；简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build6.en.md)；> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\nRelease 原文：https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build6",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build6/3uFPSync-iOS-1.1.0-build6-unsigned.ipa",
+      "size": 9891722
     },
     {
       "name": "StikDebug",
@@ -757,23 +757,23 @@
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "wzgrx",
-      "localizedDescription": "修复Linux自5.7.0起部分桌面环境直播画面正常但完全无声的问题：默认恢复内核音频设备探测，避免强制ALSA加载构建机插件目录。；修复专家音频输出中的auto和空值处理，按各平台默认方式选择；明确选择的驱动、禁音及Android回退策略保留。；补充Ubuntu24.04.5正式新旧库对照和真实应用音频回路验收，验证生成440Hz音频的非零PCM输出，避免仅凭视频画面判断声音正常。\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v5.7.3",
+      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 沿用 5.8 / 5.9 / 6.0 正式签名（#361），均内置 16 KB ELF 对齐的 libpurelivetinyasr.so。ARM64 另含 libpurelivesingbox.so、libpurelivellama.so | Redmi ARM64 实测通过 35 源巡检、30 分钟混合压测、多画面（#363）、Hy-MT3 ARM64 测试与 Twitch 实流小窗翻译弹幕/迷你字幕/快捷切换/无损回切大屏（0 异常日志）。哔哩哔哩直播语音字幕实测 18 ms，TinyLID 国内无代理直连下载并通过 SHA-256 校验 |；PureLive v6.1.1（构建 6102 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.1",
       "iconURL": "https://avatars.githubusercontent.com/u/39661556?v=4",
       "versions": [
         {
-          "version": "5.7.3",
-          "buildVersion": "5149",
-          "date": "2026-11-26T15:41:20Z",
-          "localizedDescription": "修复Linux自5.7.0起部分桌面环境直播画面正常但完全无声的问题：默认恢复内核音频设备探测，避免强制ALSA加载构建机插件目录。；修复专家音频输出中的auto和空值处理，按各平台默认方式选择；明确选择的驱动、禁音及Android回退策略保留。；补充Ubuntu24.04.5正式新旧库对照和真实应用音频回路验收，验证生成440Hz音频的非零PCM输出，避免仅凭视频画面判断声音正常。\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v5.7.3",
-          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.7.3/PureLive-5.7.3-5149-ios-trollstore.ipa",
-          "size": 60763645
+          "version": "6.1.1",
+          "buildVersion": "6102",
+          "date": "2026-12-30T07:35:23Z",
+          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 沿用 5.8 / 5.9 / 6.0 正式签名（#361），均内置 16 KB ELF 对齐的 libpurelivetinyasr.so。ARM64 另含 libpurelivesingbox.so、libpurelivellama.so | Redmi ARM64 实测通过 35 源巡检、30 分钟混合压测、多画面（#363）、Hy-MT3 ARM64 测试与 Twitch 实流小窗翻译弹幕/迷你字幕/快捷切换/无损回切大屏（0 异常日志）。哔哩哔哩直播语音字幕实测 18 ms，TinyLID 国内无代理直连下载并通过 SHA-256 校验 |；PureLive v6.1.1（构建 6102 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.1",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.1/PureLive-6.1.1-6102-ios-unsigned.ipa",
+          "size": 71024222
         }
       ],
-      "version": "5.7.3",
-      "versionDate": "2026-11-26T15:41:20Z",
-      "versionDescription": "修复Linux自5.7.0起部分桌面环境直播画面正常但完全无声的问题：默认恢复内核音频设备探测，避免强制ALSA加载构建机插件目录。；修复专家音频输出中的auto和空值处理，按各平台默认方式选择；明确选择的驱动、禁音及Android回退策略保留。；补充Ubuntu24.04.5正式新旧库对照和真实应用音频回路验收，验证生成440Hz音频的非零PCM输出，避免仅凭视频画面判断声音正常。\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v5.7.3",
-      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.7.3/PureLive-5.7.3-5149-ios-trollstore.ipa",
-      "size": 60763645
+      "version": "6.1.1",
+      "versionDate": "2026-12-30T07:35:23Z",
+      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 沿用 5.8 / 5.9 / 6.0 正式签名（#361），均内置 16 KB ELF 对齐的 libpurelivetinyasr.so。ARM64 另含 libpurelivesingbox.so、libpurelivellama.so | Redmi ARM64 实测通过 35 源巡检、30 分钟混合压测、多画面（#363）、Hy-MT3 ARM64 测试与 Twitch 实流小窗翻译弹幕/迷你字幕/快捷切换/无损回切大屏（0 异常日志）。哔哩哔哩直播语音字幕实测 18 ms，TinyLID 国内无代理直连下载并通过 SHA-256 校验 |；PureLive v6.1.1（构建 6102 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.1",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.1/PureLive-6.1.1-6102-ios-unsigned.ipa",
+      "size": 71024222
     },
     {
       "name": "LiquidGlassHelper",
@@ -823,23 +823,23 @@
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
-      "localizedDescription": "安装与兼容提示；本版是标准版继 v3.10.0 后的首次正式发布，整合跨平台原生播放引擎统一、液态玻璃视觉重构与分离式搜索底栏、跨源聚合搜索以及跨端局域网弹幕/代理同步：桌面端与 iOS 随包内置 LGPL 播放内核、HarmonyOS 接入原生播放器，移动端底栏升级为独立圆形搜索球与底部变形搜索栏并回归晶透液态玻璃与圆润胶囊几何，同时支持局域网加密双向同步弹幕服务器、网络代理与扩展播放偏好；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.2",
+      "localizedDescription": "平板与非侧栏展开屏标准底栏错位与遮挡修复（#802）：修复 Android/iPad 平板竖横屏及非侧栏展开屏上悬浮底栏贴死左侧、右侧搜索球压住「我的」、搜索展开与下滑收拢失效及页面底部内容被底栏遮挡的问题；底栏恢复居中分离式胶囊布局与完整底部安全留白，iPhone Duo 侧边竖栏保持不变。；本版是标准版 v3.10.2 后的小幅体验修复更新，重点打磨移动端底部搜索栏唤出软键盘的平滑度、修复平板与展开屏标准底栏错位遮挡并优化主标签切换流畅度；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 本次无代码变更，继续沿用 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.3",
       "iconURL": "https://avatars.githubusercontent.com/u/88264662?v=4",
       "versions": [
         {
-          "version": "3.10.2",
-          "buildVersion": "3.10.2",
-          "date": "2026-12-30T02:40:37Z",
-          "localizedDescription": "安装与兼容提示；本版是标准版继 v3.10.0 后的首次正式发布，整合跨平台原生播放引擎统一、液态玻璃视觉重构与分离式搜索底栏、跨源聚合搜索以及跨端局域网弹幕/代理同步：桌面端与 iOS 随包内置 LGPL 播放内核、HarmonyOS 接入原生播放器，移动端底栏升级为独立圆形搜索球与底部变形搜索栏并回归晶透液态玻璃与圆润胶囊几何，同时支持局域网加密双向同步弹幕服务器、网络代理与扩展播放偏好；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.2",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.2/HGhubX_3.10.2_ios.ipa",
-          "size": 21892661
+          "version": "3.10.3",
+          "buildVersion": "3.10.3",
+          "date": "2026-12-30T04:39:35Z",
+          "localizedDescription": "平板与非侧栏展开屏标准底栏错位与遮挡修复（#802）：修复 Android/iPad 平板竖横屏及非侧栏展开屏上悬浮底栏贴死左侧、右侧搜索球压住「我的」、搜索展开与下滑收拢失效及页面底部内容被底栏遮挡的问题；底栏恢复居中分离式胶囊布局与完整底部安全留白，iPhone Duo 侧边竖栏保持不变。；本版是标准版 v3.10.2 后的小幅体验修复更新，重点打磨移动端底部搜索栏唤出软键盘的平滑度、修复平板与展开屏标准底栏错位遮挡并优化主标签切换流畅度；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 本次无代码变更，继续沿用 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.3",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
+          "size": 21896695
         }
       ],
-      "version": "3.10.2",
-      "versionDate": "2026-12-30T02:40:37Z",
-      "versionDescription": "安装与兼容提示；本版是标准版继 v3.10.0 后的首次正式发布，整合跨平台原生播放引擎统一、液态玻璃视觉重构与分离式搜索底栏、跨源聚合搜索以及跨端局域网弹幕/代理同步：桌面端与 iOS 随包内置 LGPL 播放内核、HarmonyOS 接入原生播放器，移动端底栏升级为独立圆形搜索球与底部变形搜索栏并回归晶透液态玻璃与圆润胶囊几何，同时支持局域网加密双向同步弹幕服务器、网络代理与扩展播放偏好；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.2",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.2/HGhubX_3.10.2_ios.ipa",
-      "size": 21892661
+      "version": "3.10.3",
+      "versionDate": "2026-12-30T04:39:35Z",
+      "versionDescription": "平板与非侧栏展开屏标准底栏错位与遮挡修复（#802）：修复 Android/iPad 平板竖横屏及非侧栏展开屏上悬浮底栏贴死左侧、右侧搜索球压住「我的」、搜索展开与下滑收拢失效及页面底部内容被底栏遮挡的问题；底栏恢复居中分离式胶囊布局与完整底部安全留白，iPhone Duo 侧边竖栏保持不变。；本版是标准版 v3.10.2 后的小幅体验修复更新，重点打磨移动端底部搜索栏唤出软键盘的平滑度、修复平板与展开屏标准底栏错位遮挡并优化主标签切换流畅度；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 本次无代码变更，继续沿用 tv-v3.10.2）。；新增与优化\nRelease 原文：https://github.com/zxsos/HGhubX/releases/tag/v3.10.3",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
+      "size": 21896695
     }
   ],
   "news": [],
