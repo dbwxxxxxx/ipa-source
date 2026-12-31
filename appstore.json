@@ -31,23 +31,23 @@
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
       "developerName": "34306",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.8",
+      "localizedDescription": "在 iPhone Duo (27.2.1) 上测试：注入和绘制 60 个形状的脚本。 DuoBar 本身没有运行。未在其他设备上进行测试。；来自使用颜色或路径绘制的源（例如 DuoBar）的脚本调整导致 SpringBoard 在较新的 iPhone 上崩溃。这是 jinsb 的一个错误，已修复；日志列出了存储的设置\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.11",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
-          "version": "1.0.8",
+          "version": "1.0.11",
           "buildVersion": "1",
-          "date": "2026-12-30T17:18:37Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.8",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
-          "size": 2924640
+          "date": "2026-12-30T23:26:52Z",
+          "localizedDescription": "在 iPhone Duo (27.2.1) 上测试：注入和绘制 60 个形状的脚本。 DuoBar 本身没有运行。未在其他设备上进行测试。；来自使用颜色或路径绘制的源（例如 DuoBar）的脚本调整导致 SpringBoard 在较新的 iPhone 上崩溃。这是 jinsb 的一个错误，已修复；日志列出了存储的设置\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.11",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.11/jinsb.ipa",
+          "size": 2933478
         }
       ],
-      "version": "1.0.8",
-      "versionDate": "2026-12-30T17:18:37Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.8",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
-      "size": 2924640
+      "version": "1.0.11",
+      "versionDate": "2026-12-30T23:26:52Z",
+      "versionDescription": "在 iPhone Duo (27.2.1) 上测试：注入和绘制 60 个形状的脚本。 DuoBar 本身没有运行。未在其他设备上进行测试。；来自使用颜色或路径绘制的源（例如 DuoBar）的脚本调整导致 SpringBoard 在较新的 iPhone 上崩溃。这是 jinsb 的一个错误，已修复；日志列出了存储的设置\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.11",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.11/jinsb.ipa",
+      "size": 2933478
     },
     {
       "name": "ipadn",
@@ -207,23 +207,23 @@
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.6",
+      "localizedDescription": "修复；修复应用字体后部分符号显示为空白的问题。\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.8",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
-          "version": "0.4.6",
-          "buildVersion": "7",
-          "date": "2026-12-30T15:48:10Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.6",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-          "size": 4238354
+          "version": "0.4.8",
+          "buildVersion": "9",
+          "date": "2026-12-30T20:09:16Z",
+          "localizedDescription": "修复；修复应用字体后部分符号显示为空白的问题。\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.8",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344
         }
       ],
-      "version": "0.4.6",
-      "versionDate": "2026-12-30T15:48:10Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.6",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-      "size": 4238354
+      "version": "0.4.8",
+      "versionDate": "2026-12-30T20:09:16Z",
+      "versionDescription": "修复；修复应用字体后部分符号显示为空白的问题。\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.8",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+      "size": 4244344
     },
     {
       "name": "GestaltX",
@@ -400,6 +400,28 @@
       "versionDescription": "更新内容 / What's New；简体中文；修了 /var/mobile/Library 本地载体授权的参数格式与快速目录定位，真机实测已打通 iOS / iPadOS 26.0 - 27.4 beta 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\nRelease 原文：https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.19",
       "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
       "size": 7494917
+    },
+    {
+      "name": "Cyanide-terminus",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "localizedDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 9；Beta 9 允许更多 iPad 在实验模式下尝试 Cyanide，并且应该会对 iOS 27.0 上的 iPhone 12 机型进行调整。它还可以隐藏主页栏并替换系统字体，直到重新启动。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-9",
+      "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
+      "versions": [
+        {
+          "version": "2.0.11",
+          "buildVersion": "2000011",
+          "date": "2026-12-30T19:51:06Z",
+          "localizedDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 9；Beta 9 允许更多 iPad 在实验模式下尝试 Cyanide，并且应该会对 iOS 27.0 上的 iPhone 12 机型进行调整。它还可以隐藏主页栏并替换系统字体，直到重新启动。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-9",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+          "size": 8383492
+        }
+      ],
+      "version": "2.0.11",
+      "versionDate": "2026-12-30T19:51:06Z",
+      "versionDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 9；Beta 9 允许更多 iPad 在实验模式下尝试 Cyanide，并且应该会对 iOS 27.0 上的 iPhone 12 机型进行调整。它还可以隐藏主页栏并替换系统字体，直到重新启动。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-9",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+      "size": 8383492
     },
     {
       "name": "WQFiles",
@@ -669,21 +691,21 @@
       "name": "Terminus",
       "bundleIdentifier": "com.forcequit.demo",
       "developerName": "Revealer-team",
-      "localizedDescription": "从主提交构建的未签名 IPA [7a53f146606bd5c6eec78c8db36d66465b727427](https://github.com/Revealer-team/Terminus/commit/7a53f146606bd5c6eec78c8db36d66465b727427)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "localizedDescription": "从主提交构建的未签名 IPA [0d25e14ad7a8153f810f124566efbc7f89831f7a](https://github.com/Revealer-team/Terminus/commit/0d25e14ad7a8153f810f124566efbc7f89831f7a)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
       "iconURL": "https://avatars.githubusercontent.com/u/368969472?v=4",
       "versions": [
         {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-28T07:23:09Z",
-          "localizedDescription": "从主提交构建的未签名 IPA [7a53f146606bd5c6eec78c8db36d66465b727427](https://github.com/Revealer-team/Terminus/commit/7a53f146606bd5c6eec78c8db36d66465b727427)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+          "localizedDescription": "从主提交构建的未签名 IPA [0d25e14ad7a8153f810f124566efbc7f89831f7a](https://github.com/Revealer-team/Terminus/commit/0d25e14ad7a8153f810f124566efbc7f89831f7a)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
           "size": 1334910
         }
       ],
       "version": "1.0",
       "versionDate": "2026-12-28T07:23:09Z",
-      "versionDescription": "从主提交构建的未签名 IPA [7a53f146606bd5c6eec78c8db36d66465b727427](https://github.com/Revealer-team/Terminus/commit/7a53f146606bd5c6eec78c8db36d66465b727427)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
+      "versionDescription": "从主提交构建的未签名 IPA [0d25e14ad7a8153f810f124566efbc7f89831f7a](https://github.com/Revealer-team/Terminus/commit/0d25e14ad7a8153f810f124566efbc7f89831f7a)。\nRelease 原文：https://github.com/Revealer-team/Terminus/releases/tag/main-latest",
       "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
       "size": 1334910
     },
@@ -735,21 +757,21 @@
       "name": "Sileo",
       "bundleIdentifier": "org.coolstar.SileoNightly",
       "developerName": "Sileo",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Sileo/Sileo/releases/tag/xina-beta-5",
+      "localizedDescription": "修复仓库登录在 Xina 上不起作用的问题；修复无法在 Sileo 中打开 deb 文件的问题\nRelease 原文：https://github.com/Sileo/Sileo/releases/tag/xina-beta-5",
       "iconURL": "https://avatars.githubusercontent.com/u/41452718?v=4",
       "versions": [
         {
           "version": "2.4",
           "buildVersion": "1",
           "date": "2023-01-08T18:42:53Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Sileo/Sileo/releases/tag/xina-beta-5",
+          "localizedDescription": "修复仓库登录在 Xina 上不起作用的问题；修复无法在 Sileo 中打开 deb 文件的问题\nRelease 原文：https://github.com/Sileo/Sileo/releases/tag/xina-beta-5",
           "downloadURL": "https://github.com/Sileo/Sileo/releases/download/xina-beta-5/Sileo-Xina-Beta-5.ipa",
           "size": 3208487
         }
       ],
       "version": "2.4",
       "versionDate": "2023-01-08T18:42:53Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/Sileo/Sileo/releases/tag/xina-beta-5",
+      "versionDescription": "修复仓库登录在 Xina 上不起作用的问题；修复无法在 Sileo 中打开 deb 文件的问题\nRelease 原文：https://github.com/Sileo/Sileo/releases/tag/xina-beta-5",
       "downloadURL": "https://github.com/Sileo/Sileo/releases/download/xina-beta-5/Sileo-Xina-Beta-5.ipa",
       "size": 3208487
     },

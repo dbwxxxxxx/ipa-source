@@ -326,8 +326,8 @@
   "Revealer-team/Terminus@main-latest": {
     "repo": "Revealer-team/Terminus",
     "tag": "main-latest",
-    "body_sha256": "51aefb95b7894a7beebbd66e4129336d9ad5d393c6ad425988715cc4078848a2",
-    "summary": "从主提交构建的未签名 IPA [7a53f146606bd5c6eec78c8db36d66465b727427](https://github.com/Revealer-team/Terminus/commit/7a53f146606bd5c6eec78c8db36d66465b727427)。"
+    "body_sha256": "32bef6b81200a1e29a92b0e4851539ed1f56fe6bc1d1ec03bed55b05e3065b8f",
+    "summary": "从主提交构建的未签名 IPA [0d25e14ad7a8153f810f124566efbc7f89831f7a](https://github.com/Revealer-team/Terminus/commit/0d25e14ad7a8153f810f124566efbc7f89831f7a)。"
   },
   "RomashkaTea/ios-flagflipper@v0.2.0": {
     "repo": "RomashkaTea/ios-flagflipper",
@@ -352,5 +352,23 @@
     "tag": "3.9.1",
     "body_sha256": "6650f66b8ec4eb809fb9163b00ced81ddefab639af552ba8e89b88b3c5aef8b2",
     "summary": "如果 Filza 在内核上工作时被关闭或从内存中删除，再次打开它可能会重新启动设备 (#146)。 Filza 现在注意到最后一个内核会话已被切断，并要求重新启动设备，而不是启动新的设备。重新启动后一切都像以前一样。；安全修复（cf81911）；其他都是3.9。如果您在 LiveContainer 内运行 Filza，请自行安装它：容器可能会在工作中终止 Filza。"
+  },
+  "34306/jinsb@1.0.11": {
+    "repo": "34306/jinsb",
+    "tag": "1.0.11",
+    "body_sha256": "9ff7dd918af3878920ad164c8da5cb47167aee95d6fe88ab2c1b1b453b39edf6",
+    "summary": "在 iPhone Duo (27.2.1) 上测试：注入和绘制 60 个形状的脚本。 DuoBar 本身没有运行。未在其他设备上进行测试。；来自使用颜色或路径绘制的源（例如 DuoBar）的脚本调整导致 SpringBoard 在较新的 iPhone 上崩溃。这是 jinsb 的一个错误，已修复；日志列出了存储的设置"
+  },
+  "kolbicz/Cyanide-terminus@beta-9": {
+    "repo": "kolbicz/Cyanide-terminus",
+    "tag": "beta-9",
+    "body_sha256": "c8dea271e06295e531c73b0236f1dde457d763d0bf33381bc556dbf0eaf2ae16",
+    "summary": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 9；Beta 9 允许更多 iPad 在实验模式下尝试 Cyanide，并且应该会对 iOS 27.0 上的 iPhone 12 机型进行调整。它还可以隐藏主页栏并替换系统字体，直到重新启动。"
+  },
+  "Sileo/Sileo@xina-beta-5": {
+    "repo": "Sileo/Sileo",
+    "tag": "xina-beta-5",
+    "body_sha256": "f7336b69fc619201c8beb8f895e3542ede35b2d102d22c5d58fc5b14f87e1c93",
+    "summary": "修复仓库登录在 Xina 上不起作用的问题；修复无法在 Sileo 中打开 deb 文件的问题"
   }
 }
