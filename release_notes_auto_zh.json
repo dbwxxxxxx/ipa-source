@@ -370,5 +370,17 @@
     "tag": "xina-beta-5",
     "body_sha256": "f7336b69fc619201c8beb8f895e3542ede35b2d102d22c5d58fc5b14f87e1c93",
     "summary": "修复仓库登录在 Xina 上不起作用的问题；修复无法在 Sileo 中打开 deb 文件的问题"
+  },
+  "34306/jinsb@2.3.2": {
+    "repo": "34306/jinsb",
+    "tag": "2.3.2",
+    "body_sha256": "9a8579c235045fe474f3e52720d831aca678ba4e319c69bf44972c2cc7ff5075",
+    "summary": "KeyboardStyle：修复了不具有图片和颜色外观的按键（#109）。黑色外观没有受到影响。；KeyboardStyle：图片还涵盖了建议行。；在 iPhone Duo (iOS 27.1) 上测试，封面显示：打字可与图片和颜色配合使用。未测试：其他 iPhone、内部显示屏、建议行。"
+  },
+  "kolbicz/Cyanide-terminus@beta-11": {
+    "repo": "kolbicz/Cyanide-terminus",
+    "tag": "beta-11",
+    "body_sha256": "a414d8b6c605e45d55c87b4cefa544530a6dbfef216b8550ac107adbc2a258df",
+    "summary": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 11；Beta 11 可以在重新启动或重新启动移动图标时将其恢复。新的“禁用今日视图”调整删除了左侧的小部件页面，iPad Dock 和隐藏页面点有了新选项，并且 Cylinder 在 iPhone Duo 的两个屏幕上都可以使用。"
   }
 }

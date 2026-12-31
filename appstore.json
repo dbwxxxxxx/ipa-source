@@ -31,23 +31,23 @@
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
       "developerName": "34306",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.2.2",
+      "localizedDescription": "KeyboardStyle：修复了不具有图片和颜色外观的按键（#109）。黑色外观没有受到影响。；KeyboardStyle：图片还涵盖了建议行。；在 iPhone Duo (iOS 27.1) 上测试，封面显示：打字可与图片和颜色配合使用。未测试：其他 iPhone、内部显示屏、建议行。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.3.2",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
-          "version": "2.2.2",
+          "version": "2.3.2",
           "buildVersion": "1",
-          "date": "2026-12-31T17:07:03Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.2.2",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
-          "size": 3722018
+          "date": "2026-12-31T22:20:58Z",
+          "localizedDescription": "KeyboardStyle：修复了不具有图片和颜色外观的按键（#109）。黑色外观没有受到影响。；KeyboardStyle：图片还涵盖了建议行。；在 iPhone Duo (iOS 27.1) 上测试，封面显示：打字可与图片和颜色配合使用。未测试：其他 iPhone、内部显示屏、建议行。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.3.2",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+          "size": 3764999
         }
       ],
-      "version": "2.2.2",
-      "versionDate": "2026-12-31T17:07:03Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.2.2",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
-      "size": 3722018
+      "version": "2.3.2",
+      "versionDate": "2026-12-31T22:20:58Z",
+      "versionDescription": "KeyboardStyle：修复了不具有图片和颜色外观的按键（#109）。黑色外观没有受到影响。；KeyboardStyle：图片还涵盖了建议行。；在 iPhone Duo (iOS 27.1) 上测试，封面显示：打字可与图片和颜色配合使用。未测试：其他 iPhone、内部显示屏、建议行。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.3.2",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+      "size": 3764999
     },
     {
       "name": "ipadn",
@@ -114,6 +114,28 @@
       "versionDescription": "页面滑动：向左或向右滑动仅使用经典导航栏更改页面。；Mori 4.10.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
       "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
       "size": 2337623
+    },
+    {
+      "name": "NeriPlayer",
+      "bundleIdentifier": "moe.ouom.neriplayer",
+      "developerName": "cwuom",
+      "localizedDescription": "feat(lyrics): 歌词按系统语言自动转换简繁 by @fuwanoir in https://github.com/cwuom/NeriPlayer/pull/1130；feat(tv): 重做电视播放页，电视和车机支持模组与 GitHub 同步，修复打开歌单跳回首页 by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1176；docs: 重拍 README 里的电视首页和车机图 by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1217\nRelease 原文：https://github.com/cwuom/NeriPlayer/releases/tag/NeriPlayer-6a810de1f.12271707",
+      "iconURL": "https://avatars.githubusercontent.com/u/74239856?v=4",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "2026.1227.1707",
+          "date": "2026-12-27T11:41:19Z",
+          "localizedDescription": "feat(lyrics): 歌词按系统语言自动转换简繁 by @fuwanoir in https://github.com/cwuom/NeriPlayer/pull/1130；feat(tv): 重做电视播放页，电视和车机支持模组与 GitHub 同步，修复打开歌单跳回首页 by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1176；docs: 重拍 README 里的电视首页和车机图 by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1217\nRelease 原文：https://github.com/cwuom/NeriPlayer/releases/tag/NeriPlayer-6a810de1f.12271707",
+          "downloadURL": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6a810de1f.12271707/NeriPlayer-iOS-preview-6a810de1f.12271707.ipa",
+          "size": 18448348
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-27T11:41:19Z",
+      "versionDescription": "feat(lyrics): 歌词按系统语言自动转换简繁 by @fuwanoir in https://github.com/cwuom/NeriPlayer/pull/1130；feat(tv): 重做电视播放页，电视和车机支持模组与 GitHub 同步，修复打开歌单跳回首页 by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1176；docs: 重拍 README 里的电视首页和车机图 by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1217\nRelease 原文：https://github.com/cwuom/NeriPlayer/releases/tag/NeriPlayer-6a810de1f.12271707",
+      "downloadURL": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6a810de1f.12271707/NeriPlayer-iOS-preview-6a810de1f.12271707.ipa",
+      "size": 18448348
     },
     {
       "name": "iCTRL",
@@ -427,23 +449,23 @@
       "name": "Cyanide-terminus",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "developerName": "kolbicz",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-10",
+      "localizedDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 11；Beta 11 可以在重新启动或重新启动移动图标时将其恢复。新的“禁用今日视图”调整删除了左侧的小部件页面，iPad Dock 和隐藏页面点有了新选项，并且 Cylinder 在 iPhone Duo 的两个屏幕上都可以使用。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-11",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "2.0.12",
-          "buildVersion": "2000012",
-          "date": "2026-12-31T14:34:57Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-10",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
-          "size": 8393544
+          "version": "2.0.13",
+          "buildVersion": "2000013",
+          "date": "2026-12-31T21:05:56Z",
+          "localizedDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 11；Beta 11 可以在重新启动或重新启动移动图标时将其恢复。新的“禁用今日视图”调整删除了左侧的小部件页面，iPad Dock 和隐藏页面点有了新选项，并且 Cylinder 在 iPhone Duo 的两个屏幕上都可以使用。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-11",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+          "size": 8439070
         }
       ],
-      "version": "2.0.12",
-      "versionDate": "2026-12-31T14:34:57Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-10",
-      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
-      "size": 8393544
+      "version": "2.0.13",
+      "versionDate": "2026-12-31T21:05:56Z",
+      "versionDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 11；Beta 11 可以在重新启动或重新启动移动图标时将其恢复。新的“禁用今日视图”调整删除了左侧的小部件页面，iPad Dock 和隐藏页面点有了新选项，并且 Cylinder 在 iPhone Duo 的两个屏幕上都可以使用。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-11",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+      "size": 8439070
     },
     {
       "name": "WQFiles",
