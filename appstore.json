@@ -31,23 +31,23 @@
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
       "developerName": "34306",
-      "localizedDescription": "在 iPhone Duo (27.2.1) 上测试：注入和绘制 60 个形状的脚本。 DuoBar 本身没有运行。未在其他设备上进行测试。；来自使用颜色或路径绘制的源（例如 DuoBar）的脚本调整导致 SpringBoard 在较新的 iPhone 上崩溃。这是 jinsb 的一个错误，已修复；日志列出了存储的设置\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.11",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.2.2",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
-          "version": "1.0.11",
+          "version": "2.2.2",
           "buildVersion": "1",
-          "date": "2026-12-30T23:26:52Z",
-          "localizedDescription": "在 iPhone Duo (27.2.1) 上测试：注入和绘制 60 个形状的脚本。 DuoBar 本身没有运行。未在其他设备上进行测试。；来自使用颜色或路径绘制的源（例如 DuoBar）的脚本调整导致 SpringBoard 在较新的 iPhone 上崩溃。这是 jinsb 的一个错误，已修复；日志列出了存储的设置\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.11",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.11/jinsb.ipa",
-          "size": 2933478
+          "date": "2026-12-31T17:07:03Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.2.2",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
+          "size": 3722018
         }
       ],
-      "version": "1.0.11",
-      "versionDate": "2026-12-30T23:26:52Z",
-      "versionDescription": "在 iPhone Duo (27.2.1) 上测试：注入和绘制 60 个形状的脚本。 DuoBar 本身没有运行。未在其他设备上进行测试。；来自使用颜色或路径绘制的源（例如 DuoBar）的脚本调整导致 SpringBoard 在较新的 iPhone 上崩溃。这是 jinsb 的一个错误，已修复；日志列出了存储的设置\nRelease 原文：https://github.com/34306/jinsb/releases/tag/1.0.11",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.11/jinsb.ipa",
-      "size": 2933478
+      "version": "2.2.2",
+      "versionDate": "2026-12-31T17:07:03Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.2.2",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
+      "size": 3722018
     },
     {
       "name": "ipadn",
@@ -207,23 +207,23 @@
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
-      "localizedDescription": "修复；修复应用字体后部分符号显示为空白的问题。\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.8",
+      "localizedDescription": "支持 iOS/iPadOS 27.0–27.2.1。；修复；修复部分字体的时间冒号与旁边数字重叠的问题。\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.12",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
-          "version": "0.4.8",
-          "buildVersion": "9",
-          "date": "2026-12-30T20:09:16Z",
-          "localizedDescription": "修复；修复应用字体后部分符号显示为空白的问题。\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.8",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-          "size": 4244344
+          "version": "0.4.12",
+          "buildVersion": "13",
+          "date": "2026-12-31T08:22:32Z",
+          "localizedDescription": "支持 iOS/iPadOS 27.0–27.2.1。；修复；修复部分字体的时间冒号与旁边数字重叠的问题。\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.12",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661
         }
       ],
-      "version": "0.4.8",
-      "versionDate": "2026-12-30T20:09:16Z",
-      "versionDescription": "修复；修复应用字体后部分符号显示为空白的问题。\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.8",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-      "size": 4244344
+      "version": "0.4.12",
+      "versionDate": "2026-12-31T08:22:32Z",
+      "versionDescription": "支持 iOS/iPadOS 27.0–27.2.1。；修复；修复部分字体的时间冒号与旁边数字重叠的问题。\nRelease 原文：https://github.com/huami1314/Facet/releases/tag/v0.4.12",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+      "size": 4251661
     },
     {
       "name": "GestaltX",
@@ -273,23 +273,45 @@
       "name": "WCLab",
       "bundleIdentifier": "com.huami.wclab",
       "developerName": "huami1314",
-      "localizedDescription": "修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.5",
+      "localizedDescription": "新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响；说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.6",
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "versions": [
         {
-          "version": "2.0.5",
-          "buildVersion": "12161641",
-          "date": "2026-12-16T08:43:18Z",
-          "localizedDescription": "修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.5",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-          "size": 1152643
+          "version": "2.0.6",
+          "buildVersion": "12311621",
+          "date": "2026-12-31T08:22:18Z",
+          "localizedDescription": "新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响；说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.6",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "size": 1164982
         }
       ],
-      "version": "2.0.5",
-      "versionDate": "2026-12-16T08:43:18Z",
-      "versionDescription": "修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.5",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-      "size": 1152643
+      "version": "2.0.6",
+      "versionDate": "2026-12-31T08:22:18Z",
+      "versionDescription": "新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响；说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.6",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+      "size": 1164982
+    },
+    {
+      "name": "CatLoc",
+      "bundleIdentifier": "dev.catloc.ios",
+      "developerName": "iiranlin",
+      "localizedDescription": "附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。；CatLoc 1.0（Build 7），最低支持 iOS 18.0。；支持外设直连和虚拟定位。\nRelease 原文：https://github.com/iiranlin/CatLoc/releases/tag/v1.0.0-build.7",
+      "iconURL": "https://avatars.githubusercontent.com/u/49966771?v=4",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "7",
+          "date": "2026-12-02T03:48:31Z",
+          "localizedDescription": "附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。；CatLoc 1.0（Build 7），最低支持 iOS 18.0。；支持外设直连和虚拟定位。\nRelease 原文：https://github.com/iiranlin/CatLoc/releases/tag/v1.0.0-build.7",
+          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+          "size": 3606183
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-02T03:48:31Z",
+      "versionDescription": "附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。；CatLoc 1.0（Build 7），最低支持 iOS 18.0。；支持外设直连和虚拟定位。\nRelease 原文：https://github.com/iiranlin/CatLoc/releases/tag/v1.0.0-build.7",
+      "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+      "size": 3606183
     },
     {
       "name": "Kernarium",
@@ -361,23 +383,23 @@
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
-      "localizedDescription": "更新亮点；新增 115 网盘全链路支持（响应 Issue #12）：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。；完整支持 115 分享链接解析与高画质播放：识别站源/猫源中的 115.com/s/、115cdn.com/s/、anxia.com/s/ 分享链接及提取码，自动递归列举目录并挂载同目录/Subs/ 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.39",
+      "localizedDescription": "本版更新（v1.0.41+42）；TV 列表平滑滚动与醒目焦点：统一焦点遍历平滑滚动策略，首页、片库与详情页方向键逐行顺滑移动不跳页、不漏行，海报卡焦点外发光高亮框一眼清晰可见。；播放页全键遥控器直达：点播播控栏支持方向键从左下角顺畅走遍右下角全部按钮（线路、倍速、杜比校色、音轨/字幕、自适应、选集），按上键直达顶栏返回与右上角画质/线路按钮（不再误关播控栏）且按 OK 直接弹出切换面板。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.41",
       "iconURL": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "versions": [
         {
-          "version": "1.0.39",
-          "buildVersion": "40",
-          "date": "2026-12-30T15:33:41Z",
-          "localizedDescription": "更新亮点；新增 115 网盘全链路支持（响应 Issue #12）：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。；完整支持 115 分享链接解析与高画质播放：识别站源/猫源中的 115.com/s/、115cdn.com/s/、anxia.com/s/ 分享链接及提取码，自动递归列举目录并挂载同目录/Subs/ 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.39",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.39/CupO-X-v1.0.39-ios-unsigned.ipa",
-          "size": 17139114
+          "version": "1.0.41",
+          "buildVersion": "42",
+          "date": "2026-12-31T06:33:12Z",
+          "localizedDescription": "本版更新（v1.0.41+42）；TV 列表平滑滚动与醒目焦点：统一焦点遍历平滑滚动策略，首页、片库与详情页方向键逐行顺滑移动不跳页、不漏行，海报卡焦点外发光高亮框一眼清晰可见。；播放页全键遥控器直达：点播播控栏支持方向键从左下角顺畅走遍右下角全部按钮（线路、倍速、杜比校色、音轨/字幕、自适应、选集），按上键直达顶栏返回与右上角画质/线路按钮（不再误关播控栏）且按 OK 直接弹出切换面板。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.41",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.41/CupO-X-v1.0.41-ios-unsigned.ipa",
+          "size": 17157326
         }
       ],
-      "version": "1.0.39",
-      "versionDate": "2026-12-30T15:33:41Z",
-      "versionDescription": "更新亮点；新增 115 网盘全链路支持（响应 Issue #12）：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。；完整支持 115 分享链接解析与高画质播放：识别站源/猫源中的 115.com/s/、115cdn.com/s/、anxia.com/s/ 分享链接及提取码，自动递归列举目录并挂载同目录/Subs/ 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.39",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.39/CupO-X-v1.0.39-ios-unsigned.ipa",
-      "size": 17139114
+      "version": "1.0.41",
+      "versionDate": "2026-12-31T06:33:12Z",
+      "versionDescription": "本版更新（v1.0.41+42）；TV 列表平滑滚动与醒目焦点：统一焦点遍历平滑滚动策略，首页、片库与详情页方向键逐行顺滑移动不跳页、不漏行，海报卡焦点外发光高亮框一眼清晰可见。；播放页全键遥控器直达：点播播控栏支持方向键从左下角顺畅走遍右下角全部按钮（线路、倍速、杜比校色、音轨/字幕、自适应、选集），按上键直达顶栏返回与右上角画质/线路按钮（不再误关播控栏）且按 OK 直接弹出切换面板。\nRelease 原文：https://github.com/kbykb/CupO-X/releases/tag/v1.0.41",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.41/CupO-X-v1.0.41-ios-unsigned.ipa",
+      "size": 17157326
     },
     {
       "name": "Erosion-CN",
@@ -405,23 +427,23 @@
       "name": "Cyanide-terminus",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "developerName": "kolbicz",
-      "localizedDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 9；Beta 9 允许更多 iPad 在实验模式下尝试 Cyanide，并且应该会对 iOS 27.0 上的 iPhone 12 机型进行调整。它还可以隐藏主页栏并替换系统字体，直到重新启动。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-9",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-10",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "2.0.11",
-          "buildVersion": "2000011",
-          "date": "2026-12-30T19:51:06Z",
-          "localizedDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 9；Beta 9 允许更多 iPad 在实验模式下尝试 Cyanide，并且应该会对 iOS 27.0 上的 iPhone 12 机型进行调整。它还可以隐藏主页栏并替换系统字体，直到重新启动。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-9",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
-          "size": 8383492
+          "version": "2.0.12",
+          "buildVersion": "2000012",
+          "date": "2026-12-31T14:34:57Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-10",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
+          "size": 8393544
         }
       ],
-      "version": "2.0.11",
-      "versionDate": "2026-12-30T19:51:06Z",
-      "versionDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 9；Beta 9 允许更多 iPad 在实验模式下尝试 Cyanide，并且应该会对 iOS 27.0 上的 iPhone 12 机型进行调整。它还可以隐藏主页栏并替换系统字体，直到重新启动。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-9",
-      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
-      "size": 8383492
+      "version": "2.0.12",
+      "versionDate": "2026-12-31T14:34:57Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-10",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
+      "size": 8393544
     },
     {
       "name": "WQFiles",
@@ -515,23 +537,23 @@
       "name": "MyDouyin",
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "developerName": "margbug01",
-      "localizedDescription": "红果冷启动秒开、封面持久缓存、番茄听书后台保活与 B 站最常访问（Android & Android TV） 修复 Android 封面磁盘缓存因含启动端口/token 与 CDN 签名导致每次重启全部重下的问题（全平台封面受益），叠加红果本地记录首刷免等云同步，冷启动秒出列表（#1819）；红果刷剧页修复右侧「分享」误开播放设置并在爱心上方补齐出品方头像入口（#1826），双端演职员与演员作品页对齐（#1817）；B 站「动态」顶部新增「最常访问」UP 主头像横排（#1827）；番茄官方听书接入前台服务与换章唤醒锁修复锁屏自动换章连不上内核报错，并修复书架更新检查超时误标已查（#1839）；Android TV 修复抖音上下键呼出面板不生效（补上一个/下一个按钮）、红果长按菜单误触发立即播放、返回主界面焦点跳搜索栏，并将「音量均衡」与「默认播放倍速」拆为独立两行（#1836）。；> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.24-universal.apk（Android 6.0+）；确认架构可选更小的 arm64-v8\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.24",
+      "localizedDescription": "平板横屏左右分栏、全屏歌词、MyLive 平台分类与抖音/红果修复（Android & iOS） Android 平板横屏（≥700dp）播放 B 站等长视频自动启用「左视频 + 右简介/选集/评论」左右分栏，与 iPadOS 保持一致（#1937）；音频插件带歌词轨（VTT/SRT/LRC）时在 TV 与手机/平板横屏展示居中高亮同步滚动歌词（#1918）；MyLive 聚合直播顶部改为「关注 + 各平台」并接入 7 大平台真实分类分区（#1934）。修复安卓手机抖音推荐流从第 2 条起单击暂停不显示居中暂停图标（#1933）、刷过直播间后文案与按键一直消失（#1930）、红果追剧多季未合并为单张卡片（#1920）、临近片尾剩 3 秒返回重播（#1921）以及移动端 YouTube 评论总数停在 20（#1863）。同步升级内置插件 kanju 0.1.1、webdav 0.1.5、xhs 0.2.16 及斗鱼多端口弹幕（#1938）、虎牙官方签名（#1919）。；> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.26-un\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.26",
       "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
       "versions": [
         {
-          "version": "0.4.24",
+          "version": "0.4.26",
           "buildVersion": "1",
-          "date": "2026-12-30T08:05:11Z",
-          "localizedDescription": "红果冷启动秒开、封面持久缓存、番茄听书后台保活与 B 站最常访问（Android & Android TV） 修复 Android 封面磁盘缓存因含启动端口/token 与 CDN 签名导致每次重启全部重下的问题（全平台封面受益），叠加红果本地记录首刷免等云同步，冷启动秒出列表（#1819）；红果刷剧页修复右侧「分享」误开播放设置并在爱心上方补齐出品方头像入口（#1826），双端演职员与演员作品页对齐（#1817）；B 站「动态」顶部新增「最常访问」UP 主头像横排（#1827）；番茄官方听书接入前台服务与换章唤醒锁修复锁屏自动换章连不上内核报错，并修复书架更新检查超时误标已查（#1839）；Android TV 修复抖音上下键呼出面板不生效（补上一个/下一个按钮）、红果长按菜单误触发立即播放、返回主界面焦点跳搜索栏，并将「音量均衡」与「默认播放倍速」拆为独立两行（#1836）。；> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.24-universal.apk（Android 6.0+）；确认架构可选更小的 arm64-v8\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.24",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
-          "size": 22949347
+          "date": "2026-12-31T15:16:14Z",
+          "localizedDescription": "平板横屏左右分栏、全屏歌词、MyLive 平台分类与抖音/红果修复（Android & iOS） Android 平板横屏（≥700dp）播放 B 站等长视频自动启用「左视频 + 右简介/选集/评论」左右分栏，与 iPadOS 保持一致（#1937）；音频插件带歌词轨（VTT/SRT/LRC）时在 TV 与手机/平板横屏展示居中高亮同步滚动歌词（#1918）；MyLive 聚合直播顶部改为「关注 + 各平台」并接入 7 大平台真实分类分区（#1934）。修复安卓手机抖音推荐流从第 2 条起单击暂停不显示居中暂停图标（#1933）、刷过直播间后文案与按键一直消失（#1930）、红果追剧多季未合并为单张卡片（#1920）、临近片尾剩 3 秒返回重播（#1921）以及移动端 YouTube 评论总数停在 20（#1863）。同步升级内置插件 kanju 0.1.1、webdav 0.1.5、xhs 0.2.16 及斗鱼多端口弹幕（#1938）、虎牙官方签名（#1919）。；> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.26-un\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.26",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
+          "size": 23202543
         }
       ],
-      "version": "0.4.24",
-      "versionDate": "2026-12-30T08:05:11Z",
-      "versionDescription": "红果冷启动秒开、封面持久缓存、番茄听书后台保活与 B 站最常访问（Android & Android TV） 修复 Android 封面磁盘缓存因含启动端口/token 与 CDN 签名导致每次重启全部重下的问题（全平台封面受益），叠加红果本地记录首刷免等云同步，冷启动秒出列表（#1819）；红果刷剧页修复右侧「分享」误开播放设置并在爱心上方补齐出品方头像入口（#1826），双端演职员与演员作品页对齐（#1817）；B 站「动态」顶部新增「最常访问」UP 主头像横排（#1827）；番茄官方听书接入前台服务与换章唤醒锁修复锁屏自动换章连不上内核报错，并修复书架更新检查超时误标已查（#1839）；Android TV 修复抖音上下键呼出面板不生效（补上一个/下一个按钮）、红果长按菜单误触发立即播放、返回主界面焦点跳搜索栏，并将「音量均衡」与「默认播放倍速」拆为独立两行（#1836）。；> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.24-universal.apk（Android 6.0+）；确认架构可选更小的 arm64-v8\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.24",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
-      "size": 22949347
+      "version": "0.4.26",
+      "versionDate": "2026-12-31T15:16:14Z",
+      "versionDescription": "平板横屏左右分栏、全屏歌词、MyLive 平台分类与抖音/红果修复（Android & iOS） Android 平板横屏（≥700dp）播放 B 站等长视频自动启用「左视频 + 右简介/选集/评论」左右分栏，与 iPadOS 保持一致（#1937）；音频插件带歌词轨（VTT/SRT/LRC）时在 TV 与手机/平板横屏展示居中高亮同步滚动歌词（#1918）；MyLive 聚合直播顶部改为「关注 + 各平台」并接入 7 大平台真实分类分区（#1934）。修复安卓手机抖音推荐流从第 2 条起单击暂停不显示居中暂停图标（#1933）、刷过直播间后文案与按键一直消失（#1930）、红果追剧多季未合并为单张卡片（#1920）、临近片尾剩 3 秒返回重播（#1921）以及移动端 YouTube 评论总数停在 20（#1863）。同步升级内置插件 kanju 0.1.1、webdav 0.1.5、xhs 0.2.16 及斗鱼多端口弹幕（#1938）、虎牙官方签名（#1919）。；> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.26-un\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.26",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
+      "size": 23202543
     },
     {
       "name": "app",
@@ -669,23 +691,23 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "1.修改：修改已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.8",
+      "localizedDescription": "1.修改：找了找 bug；2.改进：Rust下载器，修改了lib.rs文件\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.9",
       "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
       "versions": [
         {
-          "version": "3.3.8",
+          "version": "3.3.9",
           "buildVersion": "1",
-          "date": "2026-12-30T12:09:07Z",
-          "localizedDescription": "1.修改：修改已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.8",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-          "size": 69218408
+          "date": "2026-12-31T08:32:46Z",
+          "localizedDescription": "1.修改：找了找 bug；2.改进：Rust下载器，修改了lib.rs文件\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.9",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "size": 69424428
         }
       ],
-      "version": "3.3.8",
-      "versionDate": "2026-12-30T12:09:07Z",
-      "versionDescription": "1.修改：修改已知问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.8",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-      "size": 69218408
+      "version": "3.3.9",
+      "versionDate": "2026-12-31T08:32:46Z",
+      "versionDescription": "1.修改：找了找 bug；2.改进：Rust下载器，修改了lib.rs文件\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.3.9",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+      "size": 69424428
     },
     {
       "name": "Terminus",
@@ -845,23 +867,23 @@
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "wzgrx",
-      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），全面修复 #368 本地离线翻译全链路、#366 控栏显隐弹幕不跳动与 #367 居中数字音量 HUD | Redmi ARM64 实测覆盖升级（adb install -r）与彻底清数据冷装（pm clear）：零 ML Kit 语种包仅装 SenseVoice + Hy-MT3 实测日译中（推理 1534 ms / 首次加载 0.6 s 独立呈现）与真实直播间进房（显示 本机离线 · 运行中 + Hy-MT3 独立驱动 温和提示，语音转写 75 ms，0 误报 待配置，0 致命 logcat）；#366 弹幕不跳动与 #367 居中音量 HUD 实机截图验收通过 |；PureLive v6.1.2（构建 6103 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.2",
+      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #379 房间列表批量移除与二次确认清空、#380 动态平台表情（SOOP /꿀잼/ 等）与全套 Emoji 译前剥离跳过、#381 实质性直播间通知与横屏全屏醒目留言（SC）翻译补齐、#382 纯原文转写自动休眠翻译引擎与“一键仅原文”预设，内置 sing-box 升级至 v1.14.13 | Redmi K90 ARM64 实测 6.1.3 -> 6.1.4 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear，220 ms），实机进房验证“房间列表”批量移除/清空二次确认、“实时字幕与翻译”一键仅原文与“仅原文运行 · 翻译引擎已休眠”状态、弹幕/通知/醒目留言渲染截图验收通过，0 致命 logcat |；PureLive v6.1.4（构建 6105 · 全平台正式版）\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.4",
       "iconURL": "https://avatars.githubusercontent.com/u/39661556?v=4",
       "versions": [
         {
-          "version": "6.1.2",
-          "buildVersion": "6103",
-          "date": "2026-12-30T17:24:58Z",
-          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），全面修复 #368 本地离线翻译全链路、#366 控栏显隐弹幕不跳动与 #367 居中数字音量 HUD | Redmi ARM64 实测覆盖升级（adb install -r）与彻底清数据冷装（pm clear）：零 ML Kit 语种包仅装 SenseVoice + Hy-MT3 实测日译中（推理 1534 ms / 首次加载 0.6 s 独立呈现）与真实直播间进房（显示 本机离线 · 运行中 + Hy-MT3 独立驱动 温和提示，语音转写 75 ms，0 误报 待配置，0 致命 logcat）；#366 弹幕不跳动与 #367 居中音量 HUD 实机截图验收通过 |；PureLive v6.1.2（构建 6103 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.2",
-          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.2/PureLive-6.1.2-6103-ios-trollstore.ipa",
-          "size": 71345809
+          "version": "6.1.4",
+          "buildVersion": "6105",
+          "date": "2026-12-31T15:19:41Z",
+          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #379 房间列表批量移除与二次确认清空、#380 动态平台表情（SOOP /꿀잼/ 等）与全套 Emoji 译前剥离跳过、#381 实质性直播间通知与横屏全屏醒目留言（SC）翻译补齐、#382 纯原文转写自动休眠翻译引擎与“一键仅原文”预设，内置 sing-box 升级至 v1.14.13 | Redmi K90 ARM64 实测 6.1.3 -> 6.1.4 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear，220 ms），实机进房验证“房间列表”批量移除/清空二次确认、“实时字幕与翻译”一键仅原文与“仅原文运行 · 翻译引擎已休眠”状态、弹幕/通知/醒目留言渲染截图验收通过，0 致命 logcat |；PureLive v6.1.4（构建 6105 · 全平台正式版）\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.4",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.4/PureLive-6.1.4-6105-ios-unsigned.ipa",
+          "size": 71060543
         }
       ],
-      "version": "6.1.2",
-      "versionDate": "2026-12-30T17:24:58Z",
-      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），全面修复 #368 本地离线翻译全链路、#366 控栏显隐弹幕不跳动与 #367 居中数字音量 HUD | Redmi ARM64 实测覆盖升级（adb install -r）与彻底清数据冷装（pm clear）：零 ML Kit 语种包仅装 SenseVoice + Hy-MT3 实测日译中（推理 1534 ms / 首次加载 0.6 s 独立呈现）与真实直播间进房（显示 本机离线 · 运行中 + Hy-MT3 独立驱动 温和提示，语音转写 75 ms，0 误报 待配置，0 致命 logcat）；#366 弹幕不跳动与 #367 居中音量 HUD 实机截图验收通过 |；PureLive v6.1.2（构建 6103 · 全平台正式版）；> 发布日期：2026-12-30 · 基于 Flutter 3.50.\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.2",
-      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.2/PureLive-6.1.2-6103-ios-trollstore.ipa",
-      "size": 71345809
+      "version": "6.1.4",
+      "versionDate": "2026-12-31T15:19:41Z",
+      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #379 房间列表批量移除与二次确认清空、#380 动态平台表情（SOOP /꿀잼/ 等）与全套 Emoji 译前剥离跳过、#381 实质性直播间通知与横屏全屏醒目留言（SC）翻译补齐、#382 纯原文转写自动休眠翻译引擎与“一键仅原文”预设，内置 sing-box 升级至 v1.14.13 | Redmi K90 ARM64 实测 6.1.3 -> 6.1.4 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear，220 ms），实机进房验证“房间列表”批量移除/清空二次确认、“实时字幕与翻译”一键仅原文与“仅原文运行 · 翻译引擎已休眠”状态、弹幕/通知/醒目留言渲染截图验收通过，0 致命 logcat |；PureLive v6.1.4（构建 6105 · 全平台正式版）\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.4",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.4/PureLive-6.1.4-6105-ios-unsigned.ipa",
+      "size": 71060543
     },
     {
       "name": "LiquidGlassHelper",
