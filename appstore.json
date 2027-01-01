@@ -75,23 +75,23 @@
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
-      "localizedDescription": "iOS 未签名包（自签安装）：[dsh-go-2.3.0-ios-unsigned.ipa](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）；手机与平板安装：；Android（推荐）：[dsh-go-2.3.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0",
+      "localizedDescription": "文案精简 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。；手机安装：只需下载 [dsh-go-2.4.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。；Windows 桌面端一键安装包：下载 [dsh-go-windows-x64-2.4.0-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.4.0",
       "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
       "versions": [
         {
-          "version": "2.3.0",
+          "version": "2.4.0",
           "buildVersion": "1",
-          "date": "2026-12-22T17:28:23Z",
-          "localizedDescription": "iOS 未签名包（自签安装）：[dsh-go-2.3.0-ios-unsigned.ipa](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）；手机与平板安装：；Android（推荐）：[dsh-go-2.3.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
-          "size": 171934776
+          "date": "2027-01-01T15:49:15Z",
+          "localizedDescription": "文案精简 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。；手机安装：只需下载 [dsh-go-2.4.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。；Windows 桌面端一键安装包：下载 [dsh-go-windows-x64-2.4.0-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.4.0",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+          "size": 173999024
         }
       ],
-      "version": "2.3.0",
-      "versionDate": "2026-12-22T17:28:23Z",
-      "versionDescription": "iOS 未签名包（自签安装）：[dsh-go-2.3.0-ios-unsigned.ipa](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）；手机与平板安装：；Android（推荐）：[dsh-go-2.3.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
-      "size": 171934776
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T15:49:15Z",
+      "versionDescription": "文案精简 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。；手机安装：只需下载 [dsh-go-2.4.0-arm64.apk](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。；Windows 桌面端一键安装包：下载 [dsh-go-windows-x64-2.4.0-setup.exe](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。\nRelease 原文：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.4.0",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+      "size": 173999024
     },
     {
       "name": "Mori",
@@ -449,23 +449,23 @@
       "name": "Cyanide-terminus",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "developerName": "kolbicz",
-      "localizedDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 11；Beta 11 可以在重新启动或重新启动移动图标时将其恢复。新的“禁用今日视图”调整删除了左侧的小部件页面，iPad Dock 和隐藏页面点有了新选项，并且 Cylinder 在 iPhone Duo 的两个屏幕上都可以使用。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-11",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-12",
       "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
       "versions": [
         {
-          "version": "2.0.13",
-          "buildVersion": "2000013",
-          "date": "2026-12-31T21:05:56Z",
-          "localizedDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 11；Beta 11 可以在重新启动或重新启动移动图标时将其恢复。新的“禁用今日视图”调整删除了左侧的小部件页面，iPad Dock 和隐藏页面点有了新选项，并且 Cylinder 在 iPhone Duo 的两个屏幕上都可以使用。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-11",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
-          "size": 8439070
+          "version": "2.0.14",
+          "buildVersion": "2000014",
+          "date": "2027-01-01T15:47:53Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-12",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
+          "size": 8547986
         }
       ],
-      "version": "2.0.13",
-      "versionDate": "2026-12-31T21:05:56Z",
-      "versionDescription": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 11；Beta 11 可以在重新启动或重新启动移动图标时将其恢复。新的“禁用今日视图”调整删除了左侧的小部件页面，iPad Dock 和隐藏页面点有了新选项，并且 Cylinder 在 iPhone Duo 的两个屏幕上都可以使用。\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-11",
-      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
-      "size": 8439070
+      "version": "2.0.14",
+      "versionDate": "2027-01-01T15:47:53Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-12",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
+      "size": 8547986
     },
     {
       "name": "WQFiles",
@@ -889,23 +889,23 @@
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "wzgrx",
-      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #391 云端专精翻译模型（Hunyuan-MT-7B / HY-MT1.5 / Seed-X / NLLB / OPUS-MT / MADLAD 等）自动识别与「纯文本专精翻译模式」手动开关、#389 SCOPEDACCEPT 外部软件接管默认只读端口转发（proxyAllowClashControl 默认关闭，不篡改外部 Clash 全局策略组）与外层系统 VPN/TUN 双重代理冲突提示（完整保留内置 sing-box 订阅托管与智能选优）、#390 SCOPEDACCEPT 局域网设备同步统一复用 exportBackup/restoreBackup 增量合并内核（默认「合并」，补齐搜索词、IPTV 列表与多画面布局同步，并将 WebDAV 自动备份调度设为设备本地作用域） | Redmi K9\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.6",
+      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #395 在线更新源并发接入 GitHub 官方第一方 /releases/latest 实时元数据与 SHA-256 资产解析，以及 PR #397 飞行弹幕 GPU 位图烘焙与抗抖动对齐 | Redmi K90 ARM64 实测 6.1.6 -> 6.1.7 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear），实机查验手机与 TV 模式下的「实时字幕与翻译」及「版本更新」焦点链路，0 致命 logcat |；PureLive v6.1.7（构建 6108 · 全平台正式版）；> 发布日期：2027-01-01 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.7",
       "iconURL": "https://avatars.githubusercontent.com/u/39661556?v=4",
       "versions": [
         {
-          "version": "6.1.6",
-          "buildVersion": "6107",
-          "date": "2027-01-01T09:02:59Z",
-          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #391 云端专精翻译模型（Hunyuan-MT-7B / HY-MT1.5 / Seed-X / NLLB / OPUS-MT / MADLAD 等）自动识别与「纯文本专精翻译模式」手动开关、#389 SCOPEDACCEPT 外部软件接管默认只读端口转发（proxyAllowClashControl 默认关闭，不篡改外部 Clash 全局策略组）与外层系统 VPN/TUN 双重代理冲突提示（完整保留内置 sing-box 订阅托管与智能选优）、#390 SCOPEDACCEPT 局域网设备同步统一复用 exportBackup/restoreBackup 增量合并内核（默认「合并」，补齐搜索词、IPTV 列表与多画面布局同步，并将 WebDAV 自动备份调度设为设备本地作用域） | Redmi K9\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.6",
-          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.6/PureLive-6.1.6-6107-ios-trollstore.ipa",
-          "size": 71561863
+          "version": "6.1.7",
+          "buildVersion": "6108",
+          "date": "2027-01-01T13:45:07Z",
+          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #395 在线更新源并发接入 GitHub 官方第一方 /releases/latest 实时元数据与 SHA-256 资产解析，以及 PR #397 飞行弹幕 GPU 位图烘焙与抗抖动对齐 | Redmi K90 ARM64 实测 6.1.6 -> 6.1.7 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear），实机查验手机与 TV 模式下的「实时字幕与翻译」及「版本更新」焦点链路，0 致命 logcat |；PureLive v6.1.7（构建 6108 · 全平台正式版）；> 发布日期：2027-01-01 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.7",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.7/PureLive-6.1.7-6108-ios-unsigned.ipa",
+          "size": 71268007
         }
       ],
-      "version": "6.1.6",
-      "versionDate": "2027-01-01T09:02:59Z",
-      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #391 云端专精翻译模型（Hunyuan-MT-7B / HY-MT1.5 / Seed-X / NLLB / OPUS-MT / MADLAD 等）自动识别与「纯文本专精翻译模式」手动开关、#389 SCOPEDACCEPT 外部软件接管默认只读端口转发（proxyAllowClashControl 默认关闭，不篡改外部 Clash 全局策略组）与外层系统 VPN/TUN 双重代理冲突提示（完整保留内置 sing-box 订阅托管与智能选优）、#390 SCOPEDACCEPT 局域网设备同步统一复用 exportBackup/restoreBackup 增量合并内核（默认「合并」，补齐搜索词、IPTV 列表与多画面布局同步，并将 WebDAV 自动备份调度设为设备本地作用域） | Redmi K9\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.6",
-      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.6/PureLive-6.1.6-6107-ios-trollstore.ipa",
-      "size": 71561863
+      "version": "6.1.7",
+      "versionDate": "2027-01-01T13:45:07Z",
+      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #395 在线更新源并发接入 GitHub 官方第一方 /releases/latest 实时元数据与 SHA-256 资产解析，以及 PR #397 飞行弹幕 GPU 位图烘焙与抗抖动对齐 | Redmi K90 ARM64 实测 6.1.6 -> 6.1.7 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear），实机查验手机与 TV 模式下的「实时字幕与翻译」及「版本更新」焦点链路，0 致命 logcat |；PureLive v6.1.7（构建 6108 · 全平台正式版）；> 发布日期：2027-01-01 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.7",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.7/PureLive-6.1.7-6108-ios-unsigned.ipa",
+      "size": 71268007
     },
     {
       "name": "LiquidGlassHelper",
