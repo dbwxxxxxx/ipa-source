@@ -382,5 +382,23 @@
     "tag": "beta-11",
     "body_sha256": "a414d8b6c605e45d55c87b4cefa544530a6dbfef216b8550ac107adbc2a258df",
     "summary": "> ⚠️ 仍处于早期测试阶段。在 iOS 27 上，调整运行可能会崩溃或重新启动您的设备。大多数调整都会持续到下一次重新启动或重新启动，但更改文件或设置的工具（例如阻止更新、监督和 MobileGestalt）会一直保留，直到您撤消它们为止。首先备份重要的东西。；氰化物终点站 — Beta 11；Beta 11 可以在重新启动或重新启动移动图标时将其恢复。新的“禁用今日视图”调整删除了左侧的小部件页面，iPad Dock 和隐藏页面点有了新选项，并且 Cylinder 在 iPhone Duo 的两个屏幕上都可以使用。"
+  },
+  "34306/jinsb@2.4.0": {
+    "repo": "34306/jinsb",
+    "tag": "2.4.0",
+    "body_sha256": "813113470b05470839cf31e06f07f6a7c72ec287e56ba7f4836e7d3b6143d917",
+    "summary": "第二，ClipLog、RealActionButton 和主题在 jinsb 关闭后继续运行，直到下一次重新启动（#107 by @ezzuldinSt）。；MilkyWay：键盘在窗口中工作，按钮和名称对齐（@not-nullptr 找到的键盘方法，#116）。；ClipLog：仅在打开列表时保存的新开关，适用于每次复制时都会收到粘贴提示的人。"
+  },
+  "coflyn/Mori@v4.10.1": {
+    "repo": "coflyn/Mori",
+    "tag": "v4.10.1",
+    "body_sha256": "a74b0128dfabb3e7f7b17494fec29179e50e0308fc8787c96e198e61fdc8c413",
+    "summary": "| @anupamme |依赖项的安全更新（#4、#6、#9、#14）|；Mori 4.10.1 的新增功能；此更新修复了 YouTube、Spotify、Facebook 和 Instagram 的下载。如果其中之一在 4.10.0 中不再为您工作，请更新。"
+  },
+  "roothide/Dopamine-roothide@31": {
+    "repo": "roothide/Dopamine-roothide",
+    "tag": "31",
+    "body_sha256": "d5b6d68caa3af274db456d4abf8d2bf476b11459d7f14ac5c4777ae3eaee53b8",
+    "summary": "1：添加新年图标；2：错误修复和稳定性增强"
   }
 }

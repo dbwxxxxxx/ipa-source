@@ -31,23 +31,23 @@
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
       "developerName": "34306",
-      "localizedDescription": "KeyboardStyle：修复了不具有图片和颜色外观的按键（#109）。黑色外观没有受到影响。；KeyboardStyle：图片还涵盖了建议行。；在 iPhone Duo (iOS 27.1) 上测试，封面显示：打字可与图片和颜色配合使用。未测试：其他 iPhone、内部显示屏、建议行。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.3.2",
+      "localizedDescription": "第二，ClipLog、RealActionButton 和主题在 jinsb 关闭后继续运行，直到下一次重新启动（#107 by @ezzuldinSt）。；MilkyWay：键盘在窗口中工作，按钮和名称对齐（@not-nullptr 找到的键盘方法，#116）。；ClipLog：仅在打开列表时保存的新开关，适用于每次复制时都会收到粘贴提示的人。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.4.0",
       "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
-          "version": "2.3.2",
+          "version": "2.4.0",
           "buildVersion": "1",
-          "date": "2026-12-31T22:20:58Z",
-          "localizedDescription": "KeyboardStyle：修复了不具有图片和颜色外观的按键（#109）。黑色外观没有受到影响。；KeyboardStyle：图片还涵盖了建议行。；在 iPhone Duo (iOS 27.1) 上测试，封面显示：打字可与图片和颜色配合使用。未测试：其他 iPhone、内部显示屏、建议行。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.3.2",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
-          "size": 3764999
+          "date": "2027-01-01T05:08:17Z",
+          "localizedDescription": "第二，ClipLog、RealActionButton 和主题在 jinsb 关闭后继续运行，直到下一次重新启动（#107 by @ezzuldinSt）。；MilkyWay：键盘在窗口中工作，按钮和名称对齐（@not-nullptr 找到的键盘方法，#116）。；ClipLog：仅在打开列表时保存的新开关，适用于每次复制时都会收到粘贴提示的人。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.4.0",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+          "size": 3972490
         }
       ],
-      "version": "2.3.2",
-      "versionDate": "2026-12-31T22:20:58Z",
-      "versionDescription": "KeyboardStyle：修复了不具有图片和颜色外观的按键（#109）。黑色外观没有受到影响。；KeyboardStyle：图片还涵盖了建议行。；在 iPhone Duo (iOS 27.1) 上测试，封面显示：打字可与图片和颜色配合使用。未测试：其他 iPhone、内部显示屏、建议行。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.3.2",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
-      "size": 3764999
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T05:08:17Z",
+      "versionDescription": "第二，ClipLog、RealActionButton 和主题在 jinsb 关闭后继续运行，直到下一次重新启动（#107 by @ezzuldinSt）。；MilkyWay：键盘在窗口中工作，按钮和名称对齐（@not-nullptr 找到的键盘方法，#116）。；ClipLog：仅在打开列表时保存的新开关，适用于每次复制时都会收到粘贴提示的人。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.4.0",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+      "size": 3972490
     },
     {
       "name": "ipadn",
@@ -97,23 +97,23 @@
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
-      "localizedDescription": "页面滑动：向左或向右滑动仅使用经典导航栏更改页面。；Mori 4.10.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
+      "localizedDescription": "| @anupamme |依赖项的安全更新（#4、#6、#9、#14）|；Mori 4.10.1 的新增功能；此更新修复了 YouTube、Spotify、Facebook 和 Instagram 的下载。如果其中之一在 4.10.0 中不再为您工作，请更新。\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.1",
       "iconURL": "https://avatars.githubusercontent.com/u/153605562?v=4",
       "versions": [
         {
-          "version": "4.10.0",
-          "buildVersion": "29",
-          "date": "2026-12-24T01:37:13Z",
-          "localizedDescription": "页面滑动：向左或向右滑动仅使用经典导航栏更改页面。；Mori 4.10.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
-          "size": 2337623
+          "version": "4.10.1",
+          "buildVersion": "30",
+          "date": "2027-01-01T02:22:00Z",
+          "localizedDescription": "| @anupamme |依赖项的安全更新（#4、#6、#9、#14）|；Mori 4.10.1 的新增功能；此更新修复了 YouTube、Spotify、Facebook 和 Instagram 的下载。如果其中之一在 4.10.0 中不再为您工作，请更新。\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.1",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+          "size": 2342454
         }
       ],
-      "version": "4.10.0",
-      "versionDate": "2026-12-24T01:37:13Z",
-      "versionDescription": "页面滑动：向左或向右滑动仅使用经典导航栏更改页面。；Mori 4.10.0 的新增功能；新功能和增强功能\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.0",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
-      "size": 2337623
+      "version": "4.10.1",
+      "versionDate": "2027-01-01T02:22:00Z",
+      "versionDescription": "| @anupamme |依赖项的安全更新（#4、#6、#9、#14）|；Mori 4.10.1 的新增功能；此更新修复了 YouTube、Spotify、Facebook 和 Instagram 的下载。如果其中之一在 4.10.0 中不再为您工作，请更新。\nRelease 原文：https://github.com/coflyn/Mori/releases/tag/v4.10.1",
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+      "size": 2342454
     },
     {
       "name": "NeriPlayer",
@@ -779,23 +779,23 @@
       "name": "Dopamine-roothide",
       "bundleIdentifier": "com.opa334.Dopamine-roothide",
       "developerName": "roothide",
-      "localizedDescription": "错误修复和稳定性增强\nRelease 原文：https://github.com/roothide/Dopamine-roothide/releases/tag/30",
+      "localizedDescription": "1：添加新年图标；2：错误修复和稳定性增强\nRelease 原文：https://github.com/roothide/Dopamine-roothide/releases/tag/31",
       "iconURL": "https://avatars.githubusercontent.com/u/134120506?v=4",
       "versions": [
         {
-          "version": "3.0.13-30",
+          "version": "3.0.13-31",
           "buildVersion": "1",
-          "date": "2026-11-06T02:18:04Z",
-          "localizedDescription": "错误修复和稳定性增强\nRelease 原文：https://github.com/roothide/Dopamine-roothide/releases/tag/30",
-          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
-          "size": 55348740
+          "date": "2027-01-01T04:28:29Z",
+          "localizedDescription": "1：添加新年图标；2：错误修复和稳定性增强\nRelease 原文：https://github.com/roothide/Dopamine-roothide/releases/tag/31",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+          "size": 57269007
         }
       ],
-      "version": "3.0.13-30",
-      "versionDate": "2026-11-06T02:18:04Z",
-      "versionDescription": "错误修复和稳定性增强\nRelease 原文：https://github.com/roothide/Dopamine-roothide/releases/tag/30",
-      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
-      "size": 55348740
+      "version": "3.0.13-31",
+      "versionDate": "2027-01-01T04:28:29Z",
+      "versionDescription": "1：添加新年图标；2：错误修复和稳定性增强\nRelease 原文：https://github.com/roothide/Dopamine-roothide/releases/tag/31",
+      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+      "size": 57269007
     },
     {
       "name": "Sileo",
