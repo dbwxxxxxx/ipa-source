@@ -889,23 +889,23 @@
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "wzgrx",
-      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #379 房间列表批量移除与二次确认清空、#380 动态平台表情（SOOP /꿀잼/ 等）与全套 Emoji 译前剥离跳过、#381 实质性直播间通知与横屏全屏醒目留言（SC）翻译补齐、#382 纯原文转写自动休眠翻译引擎与“一键仅原文”预设，内置 sing-box 升级至 v1.14.13 | Redmi K90 ARM64 实测 6.1.3 -> 6.1.4 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear，220 ms），实机进房验证“房间列表”批量移除/清空二次确认、“实时字幕与翻译”一键仅原文与“仅原文运行 · 翻译引擎已休眠”状态、弹幕/通知/醒目留言渲染截图验收通过，0 致命 logcat |；PureLive v6.1.4（构建 6105 · 全平台正式版）\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.4",
+      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #388 四层实时语音字幕抢占弹幕翻译调度（speechFinal > speechPreview > superChat > chat，含 ML Kit 原生优先级单并发队列、Hy-MT3 1.8B 协作式取消抢占与批处理器让路）、#385 / PR #386 斗鱼弹幕 8502 -> 8503 -> 8504 -> 8505 -> 8501 -> 8506 多端口自动故障转移、PR #372 备份分项增量合并与四项恢复完整性保护、PR #373 直播间内原生录像回放与分集保护 | Redmi K90 ARM64 实测 6.1.4 -> 6.1.5 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear），实机进房验证斗鱼 8502 弹幕连接与高密度弹幕下实时语音字幕优先翻译截\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.5",
       "iconURL": "https://avatars.githubusercontent.com/u/39661556?v=4",
       "versions": [
         {
-          "version": "6.1.4",
-          "buildVersion": "6105",
-          "date": "2026-12-31T15:19:41Z",
-          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #379 房间列表批量移除与二次确认清空、#380 动态平台表情（SOOP /꿀잼/ 等）与全套 Emoji 译前剥离跳过、#381 实质性直播间通知与横屏全屏醒目留言（SC）翻译补齐、#382 纯原文转写自动休眠翻译引擎与“一键仅原文”预设，内置 sing-box 升级至 v1.14.13 | Redmi K90 ARM64 实测 6.1.3 -> 6.1.4 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear，220 ms），实机进房验证“房间列表”批量移除/清空二次确认、“实时字幕与翻译”一键仅原文与“仅原文运行 · 翻译引擎已休眠”状态、弹幕/通知/醒目留言渲染截图验收通过，0 致命 logcat |；PureLive v6.1.4（构建 6105 · 全平台正式版）\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.4",
-          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.4/PureLive-6.1.4-6105-ios-unsigned.ipa",
-          "size": 71060543
+          "version": "6.1.5",
+          "buildVersion": "6106",
+          "date": "2027-01-01T05:47:15Z",
+          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #388 四层实时语音字幕抢占弹幕翻译调度（speechFinal > speechPreview > superChat > chat，含 ML Kit 原生优先级单并发队列、Hy-MT3 1.8B 协作式取消抢占与批处理器让路）、#385 / PR #386 斗鱼弹幕 8502 -> 8503 -> 8504 -> 8505 -> 8501 -> 8506 多端口自动故障转移、PR #372 备份分项增量合并与四项恢复完整性保护、PR #373 直播间内原生录像回放与分集保护 | Redmi K90 ARM64 实测 6.1.4 -> 6.1.5 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear），实机进房验证斗鱼 8502 弹幕连接与高密度弹幕下实时语音字幕优先翻译截\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.5",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.5/PureLive-6.1.5-6106-ios-unsigned.ipa",
+          "size": 71129448
         }
       ],
-      "version": "6.1.4",
-      "versionDate": "2026-12-31T15:19:41Z",
-      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #379 房间列表批量移除与二次确认清空、#380 动态平台表情（SOOP /꿀잼/ 等）与全套 Emoji 译前剥离跳过、#381 实质性直播间通知与横屏全屏醒目留言（SC）翻译补齐、#382 纯原文转写自动休眠翻译引擎与“一键仅原文”预设，内置 sing-box 升级至 v1.14.13 | Redmi K90 ARM64 实测 6.1.3 -> 6.1.4 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear，220 ms），实机进房验证“房间列表”批量移除/清空二次确认、“实时字幕与翻译”一键仅原文与“仅原文运行 · 翻译引擎已休眠”状态、弹幕/通知/醒目留言渲染截图验收通过，0 致命 logcat |；PureLive v6.1.4（构建 6105 · 全平台正式版）\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.4",
-      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.4/PureLive-6.1.4-6105-ios-unsigned.ipa",
-      "size": 71060543
+      "version": "6.1.5",
+      "versionDate": "2027-01-01T05:47:15Z",
+      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #388 四层实时语音字幕抢占弹幕翻译调度（speechFinal > speechPreview > superChat > chat，含 ML Kit 原生优先级单并发队列、Hy-MT3 1.8B 协作式取消抢占与批处理器让路）、#385 / PR #386 斗鱼弹幕 8502 -> 8503 -> 8504 -> 8505 -> 8501 -> 8506 多端口自动故障转移、PR #372 备份分项增量合并与四项恢复完整性保护、PR #373 直播间内原生录像回放与分集保护 | Redmi K90 ARM64 实测 6.1.4 -> 6.1.5 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear），实机进房验证斗鱼 8502 弹幕连接与高密度弹幕下实时语音字幕优先翻译截\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.5",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.5/PureLive-6.1.5-6106-ios-unsigned.ipa",
+      "size": 71129448
     },
     {
       "name": "LiquidGlassHelper",
