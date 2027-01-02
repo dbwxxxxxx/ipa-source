@@ -30,24 +30,24 @@
     {
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
-      "developerName": "34306",
-      "localizedDescription": "未测试：其他设备。；大型源有效：源列表现在可能高达 64 MB（之前为 8 MB，经过数百次调整的源因“文件太大”而失败）。；搜索：所有源、一个源以及已安装的调整。它查看名称、作者、部分和描述。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.6.0",
-      "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
+      "developerName": "heyElian",
+      "localizedDescription": "2.6.0 新界面汉化版 IPA（未签名，需自签侧载）。\nRelease 原文：https://github.com/heyElian/jinsb/releases/tag/v2.6.0",
+      "iconURL": "https://avatars.githubusercontent.com/u/112024958?v=4",
       "versions": [
         {
           "version": "2.6.0",
           "buildVersion": "1",
-          "date": "2027-01-01T09:00:08Z",
-          "localizedDescription": "未测试：其他设备。；大型源有效：源列表现在可能高达 64 MB（之前为 8 MB，经过数百次调整的源因“文件太大”而失败）。；搜索：所有源、一个源以及已安装的调整。它查看名称、作者、部分和描述。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.6.0",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
-          "size": 4102203
+          "date": "2027-01-01T21:51:32Z",
+          "localizedDescription": "2.6.0 新界面汉化版 IPA（未签名，需自签侧载）。\nRelease 原文：https://github.com/heyElian/jinsb/releases/tag/v2.6.0",
+          "downloadURL": "https://github.com/heyElian/jinsb/releases/download/v2.6.0/jinsb-2.6.0-.ipa",
+          "size": 2902197
         }
       ],
       "version": "2.6.0",
-      "versionDate": "2027-01-01T09:00:08Z",
-      "versionDescription": "未测试：其他设备。；大型源有效：源列表现在可能高达 64 MB（之前为 8 MB，经过数百次调整的源因“文件太大”而失败）。；搜索：所有源、一个源以及已安装的调整。它查看名称、作者、部分和描述。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.6.0",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
-      "size": 4102203
+      "versionDate": "2027-01-01T21:51:32Z",
+      "versionDescription": "2.6.0 新界面汉化版 IPA（未签名，需自签侧载）。\nRelease 原文：https://github.com/heyElian/jinsb/releases/tag/v2.6.0",
+      "downloadURL": "https://github.com/heyElian/jinsb/releases/download/v2.6.0/jinsb-2.6.0-.ipa",
+      "size": 2902197
     },
     {
       "name": "ipadn",
@@ -180,6 +180,28 @@
       "versionDescription": "安全和诊断：倒计时保护默认保持打开状态。设置 → 安全允许您在警告后将其禁用。停止 Talk 后，检查设置 → 诊断 → 最近点击次数以了解最近 20 次尝试。该列表保留在手机内存中。；更新两个 IPA。即使旧的跑步者仍然连接，打字修复也需要新的跑步者。；发生了什么变化\nRelease 原文：https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2",
       "downloadURL": "https://github.com/DanielOu1208/stardive/releases/download/v0.1.0-beta.2/Stardive.ipa",
       "size": 582888
+    },
+    {
+      "name": "freeside",
+      "bundleIdentifier": "com.freeside.app",
+      "developerName": "enzoreael",
+      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/enzoreael/freeside/releases/tag/v1.0.2",
+      "iconURL": "https://avatars.githubusercontent.com/u/172072090?v=4",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "16",
+          "date": "2027-01-01T18:36:29Z",
+          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/enzoreael/freeside/releases/tag/v1.0.2",
+          "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa",
+          "size": 8600553
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2027-01-01T18:36:29Z",
+      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/enzoreael/freeside/releases/tag/v1.0.2",
+      "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa",
+      "size": 8600553
     },
     {
       "name": "YumEdit",
@@ -889,23 +911,23 @@
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "wzgrx",
-      "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #395 在线更新源并发接入 GitHub 官方第一方 /releases/latest 实时元数据与 SHA-256 资产解析，以及 PR #397 飞行弹幕 GPU 位图烘焙与抗抖动对齐 | Redmi K90 ARM64 实测 6.1.6 -> 6.1.7 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear），实机查验手机与 TV 模式下的「实时字幕与翻译」及「版本更新」焦点链路，0 致命 logcat |；PureLive v6.1.7（构建 6108 · 全平台正式版）；> 发布日期：2027-01-01 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.7",
+      "localizedDescription": "Full 16-package bash scripts/gate.sh --all, Rust purelivetinyasr (36 + 2), Python CI/governance checks, Astra 6.3 xhigh -ReleaseSignOff (ALLSHARDSNOBLOCKINGDEFECTS), and Redmi K90 ARM64 real-device 6.1.7 -> 6.1.8 in-place upgrade + pm clear cold start (canonical 5.8 / 5.9 / 6.0 V2 signing certificate). Physical Android TV & local Apple hardware remain [未实测].；Fixed NewVersionDialog (发现新版本) on Android TV (NavigationMode.directional) starting on the invisible outer DialogKeys FocusScope instead of\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.8",
       "iconURL": "https://avatars.githubusercontent.com/u/39661556?v=4",
       "versions": [
         {
-          "version": "6.1.7",
-          "buildVersion": "6108",
-          "date": "2027-01-01T13:45:07Z",
-          "localizedDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #395 在线更新源并发接入 GitHub 官方第一方 /releases/latest 实时元数据与 SHA-256 资产解析，以及 PR #397 飞行弹幕 GPU 位图烘焙与抗抖动对齐 | Redmi K90 ARM64 实测 6.1.6 -> 6.1.7 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear），实机查验手机与 TV 模式下的「实时字幕与翻译」及「版本更新」焦点链路，0 致命 logcat |；PureLive v6.1.7（构建 6108 · 全平台正式版）；> 发布日期：2027-01-01 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.7",
-          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.7/PureLive-6.1.7-6108-ios-unsigned.ipa",
-          "size": 71268007
+          "version": "6.1.8",
+          "buildVersion": "6109",
+          "date": "2027-01-02T03:08:24Z",
+          "localizedDescription": "Full 16-package bash scripts/gate.sh --all, Rust purelivetinyasr (36 + 2), Python CI/governance checks, Astra 6.3 xhigh -ReleaseSignOff (ALLSHARDSNOBLOCKINGDEFECTS), and Redmi K90 ARM64 real-device 6.1.7 -> 6.1.8 in-place upgrade + pm clear cold start (canonical 5.8 / 5.9 / 6.0 V2 signing certificate). Physical Android TV & local Apple hardware remain [未实测].；Fixed NewVersionDialog (发现新版本) on Android TV (NavigationMode.directional) starting on the invisible outer DialogKeys FocusScope instead of\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.8",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.8/PureLive-6.1.8-6109-ios-unsigned.ipa",
+          "size": 71274633
         }
       ],
-      "version": "6.1.7",
-      "versionDate": "2027-01-01T13:45:07Z",
-      "versionDescription": "| Android 手机 | arm64-v8a 与 armeabi-v7a 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9），落地 #395 在线更新源并发接入 GitHub 官方第一方 /releases/latest 实时元数据与 SHA-256 资产解析，以及 PR #397 飞行弹幕 GPU 位图烘焙与抗抖动对齐 | Redmi K90 ARM64 实测 6.1.6 -> 6.1.7 原签名覆盖升级（adb install -r）与清数据冷启动（pm clear），实机查验手机与 TV 模式下的「实时字幕与翻译」及「版本更新」焦点链路，0 致命 logcat |；PureLive v6.1.7（构建 6108 · 全平台正式版）；> 发布日期：2027-01-01 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.7",
-      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.7/PureLive-6.1.7-6108-ios-unsigned.ipa",
-      "size": 71268007
+      "version": "6.1.8",
+      "versionDate": "2027-01-02T03:08:24Z",
+      "versionDescription": "Full 16-package bash scripts/gate.sh --all, Rust purelivetinyasr (36 + 2), Python CI/governance checks, Astra 6.3 xhigh -ReleaseSignOff (ALLSHARDSNOBLOCKINGDEFECTS), and Redmi K90 ARM64 real-device 6.1.7 -> 6.1.8 in-place upgrade + pm clear cold start (canonical 5.8 / 5.9 / 6.0 V2 signing certificate). Physical Android TV & local Apple hardware remain [未实测].；Fixed NewVersionDialog (发现新版本) on Android TV (NavigationMode.directional) starting on the invisible outer DialogKeys FocusScope instead of\nRelease 原文：https://github.com/wzgrx/PureLive/releases/tag/v6.1.8",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.8/PureLive-6.1.8-6109-ios-unsigned.ipa",
+      "size": 71274633
     },
     {
       "name": "LiquidGlassHelper",
