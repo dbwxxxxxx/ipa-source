@@ -30,24 +30,46 @@
     {
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
-      "developerName": "heyElian",
-      "localizedDescription": "2.6.0 新界面汉化版 IPA（未签名，需自签侧载）。\nRelease 原文：https://github.com/heyElian/jinsb/releases/tag/v2.6.0",
-      "iconURL": "https://avatars.githubusercontent.com/u/112024958?v=4",
+      "developerName": "34306",
+      "localizedDescription": "未测试：其他设备，版本 24A8428，在 iPad 上重新启动，ClipLog 的粘贴问题和后台在手机上启动。；键盘：键盘的调整不再在几秒钟后结束其进程（＃167）。他们又在jinsb跑了，所以jinsb必须为他们保持开放。；当 ClipLog 在其列表打开后关闭时，SpringBoard 不再崩溃 (#145)。该报告中的内核恐慌尚未修复：其原因尚不清楚。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.7.0",
+      "iconURL": "https://avatars.githubusercontent.com/u/79745143?v=4",
       "versions": [
         {
-          "version": "2.6.0",
+          "version": "2.7.0",
           "buildVersion": "1",
-          "date": "2027-01-01T21:51:32Z",
-          "localizedDescription": "2.6.0 新界面汉化版 IPA（未签名，需自签侧载）。\nRelease 原文：https://github.com/heyElian/jinsb/releases/tag/v2.6.0",
-          "downloadURL": "https://github.com/heyElian/jinsb/releases/download/v2.6.0/jinsb-2.6.0-.ipa",
-          "size": 2902197
+          "date": "2027-01-02T10:24:28Z",
+          "localizedDescription": "未测试：其他设备，版本 24A8428，在 iPad 上重新启动，ClipLog 的粘贴问题和后台在手机上启动。；键盘：键盘的调整不再在几秒钟后结束其进程（＃167）。他们又在jinsb跑了，所以jinsb必须为他们保持开放。；当 ClipLog 在其列表打开后关闭时，SpringBoard 不再崩溃 (#145)。该报告中的内核恐慌尚未修复：其原因尚不清楚。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.7.0",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+          "size": 6046494
         }
       ],
-      "version": "2.6.0",
-      "versionDate": "2027-01-01T21:51:32Z",
-      "versionDescription": "2.6.0 新界面汉化版 IPA（未签名，需自签侧载）。\nRelease 原文：https://github.com/heyElian/jinsb/releases/tag/v2.6.0",
-      "downloadURL": "https://github.com/heyElian/jinsb/releases/download/v2.6.0/jinsb-2.6.0-.ipa",
-      "size": 2902197
+      "version": "2.7.0",
+      "versionDate": "2027-01-02T10:24:28Z",
+      "versionDescription": "未测试：其他设备，版本 24A8428，在 iPad 上重新启动，ClipLog 的粘贴问题和后台在手机上启动。；键盘：键盘的调整不再在几秒钟后结束其进程（＃167）。他们又在jinsb跑了，所以jinsb必须为他们保持开放。；当 ClipLog 在其列表打开后关闭时，SpringBoard 不再崩溃 (#145)。该报告中的内核恐慌尚未修复：其原因尚不清楚。\nRelease 原文：https://github.com/34306/jinsb/releases/tag/2.7.0",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+      "size": 6046494
+    },
+    {
+      "name": "freeside",
+      "bundleIdentifier": "com.freeside.app",
+      "developerName": "acnlie",
+      "localizedDescription": "完成应用全部界面、弹窗、错误提示、安装选项、文件浏览器、Apple ID / 描述文件流程、设备配对及系统权限文案的简体中文（zh-Hans）汉化；基于 [enzoreael/freeside](https://github.com/enzoreael/freeside) v1.0.2（Build 16）制作的简体中文汉化版。；更新内容\nRelease 原文：https://github.com/acnlie/freeside/releases/tag/v1.0.2-zh",
+      "iconURL": "https://avatars.githubusercontent.com/u/35390936?v=4",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "16",
+          "date": "2027-01-02T08:08:51Z",
+          "localizedDescription": "完成应用全部界面、弹窗、错误提示、安装选项、文件浏览器、Apple ID / 描述文件流程、设备配对及系统权限文案的简体中文（zh-Hans）汉化；基于 [enzoreael/freeside](https://github.com/enzoreael/freeside) v1.0.2（Build 16）制作的简体中文汉化版。；更新内容\nRelease 原文：https://github.com/acnlie/freeside/releases/tag/v1.0.2-zh",
+          "downloadURL": "https://github.com/acnlie/freeside/releases/download/v1.0.2-zh/Freeside.ipa",
+          "size": 8584352
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2027-01-02T08:08:51Z",
+      "versionDescription": "完成应用全部界面、弹窗、错误提示、安装选项、文件浏览器、Apple ID / 描述文件流程、设备配对及系统权限文案的简体中文（zh-Hans）汉化；基于 [enzoreael/freeside](https://github.com/enzoreael/freeside) v1.0.2（Build 16）制作的简体中文汉化版。；更新内容\nRelease 原文：https://github.com/acnlie/freeside/releases/tag/v1.0.2-zh",
+      "downloadURL": "https://github.com/acnlie/freeside/releases/download/v1.0.2-zh/Freeside.ipa",
+      "size": 8584352
     },
     {
       "name": "ipadn",
@@ -182,28 +204,6 @@
       "size": 582888
     },
     {
-      "name": "freeside",
-      "bundleIdentifier": "com.freeside.app",
-      "developerName": "enzoreael",
-      "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/enzoreael/freeside/releases/tag/v1.0.2",
-      "iconURL": "https://avatars.githubusercontent.com/u/172072090?v=4",
-      "versions": [
-        {
-          "version": "1.0.2",
-          "buildVersion": "16",
-          "date": "2027-01-01T18:36:29Z",
-          "localizedDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/enzoreael/freeside/releases/tag/v1.0.2",
-          "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa",
-          "size": 8600553
-        }
-      ],
-      "version": "1.0.2",
-      "versionDate": "2027-01-01T18:36:29Z",
-      "versionDescription": "英文更新摘要翻译暂不可用\nRelease 原文：https://github.com/enzoreael/freeside/releases/tag/v1.0.2",
-      "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa",
-      "size": 8600553
-    },
-    {
       "name": "YumEdit",
       "bundleIdentifier": "com.hyumpix.yumedit",
       "developerName": "H4CNPE",
@@ -312,28 +312,6 @@
       "versionDescription": "> 本机隧道依赖 Network Extension 权限，需用具备该权限的证书签名安装。仅限你自己拥有并控制的设备。；基于 CVE-2026-114015 的 gs-loc MITM 下发本机定位：locationd 读到的 isSimulatedBySoftware 与 isProducedByAccessory 都是 false，不会被判定为模拟定位。；支持版本：iOS / iPadOS 26.0 – 27.3\nRelease 原文：https://github.com/huami1314/mloc/releases/tag/v1.4",
       "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
       "size": 4095886
-    },
-    {
-      "name": "WCLab",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami1314",
-      "localizedDescription": "新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响；说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.6",
-      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
-      "versions": [
-        {
-          "version": "2.0.6",
-          "buildVersion": "12311621",
-          "date": "2026-12-31T08:22:18Z",
-          "localizedDescription": "新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响；说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.6",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
-          "size": 1164982
-        }
-      ],
-      "version": "2.0.6",
-      "versionDate": "2026-12-31T08:22:18Z",
-      "versionDescription": "新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响；说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复\nRelease 原文：https://github.com/huami1314/WCLab/releases/tag/v2.0.6",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
-      "size": 1164982
     },
     {
       "name": "CatLoc",
@@ -581,23 +559,23 @@
       "name": "MyDouyin",
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "developerName": "margbug01",
-      "localizedDescription": "抖音双端全方位补齐：评论点赞、连麦主播跳转、相对日期、单视频循环与同音乐增强（Android & iOS） 接通抖音、TikTok 与 YouTube（网页登录）评论点赞并在不支持的站点隐藏红心（同时修复 iOS 短视频评论点赞未发请求，#2017）；多人连麦直播间在各副主播窗口右下角标出名字并支持点击直达对方直播间（#1973）；短视频发布时间改为小红书同款自然日相对时间并补全 App 推荐流 IP 属地（#1966）；作者主页补齐简介 @账户 点击跳转与性别·年龄/地区/学校/认证标签（#1977、#1979）；新增「单视频循环」（#1974）与「暂停时显示居中播放图标」开关（#1960）；抖音「同音乐作品」新增热门/最新切换、无时间限制页内搜索与滑到底自动出同类型推荐，iOS 同步补齐整页（#2019）。修复抖音直播断流几秒误报中断降档及原画/超清同亮（#1959）、刷到直播间误显评论按钮（#1969）、从作者页返回刷视频重加载（#1975）、切后台丢作者作品列表（#1976）、iOS 抖音连播不生效与分享好友排队延迟（#1962）以及 Instagram 内置网页登录验证框跳登\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.27",
+      "localizedDescription": "聚合直播、插件市场、关注返回、设置备份与离线下载双端大补齐（Android & iOS） 聚合直播点头像/主播名跳主页后台保活不关播、B 站/抖音接入真实账号关注联动、播放设置支持透明直播信息叠层（#2061），按平台独立分组扫码/网页/专属 Cookie 登录并补齐 Kick 凭据（#2059），三端支持在设置中自由显示或隐藏聚合直播平台（#2089），切到聚合直播时底栏与「我的」同步显示「直播账号」（#2091）；抖音直播间清理冗余占位并修复整条输入框可点聚焦（#1971）。插件市场双端支持秒开本地缓存与已安装置顶分组，iOS 补齐「⋯」和长按卸载入口（#2064、#2065）；抖音关注列表逐层返回不刷新并新增「直播中」筛选（#2058），划回作品改画离开帧去弹簧过冲且推荐首屏并发提速（#2056）；双端完整补齐本地设置导入导出（#2078）、批量离线剧集标题与「已下载 N 集」对齐（感谢 @dowevip，PR #2081）；修复红果分类筛选提前到底（#2043）、番茄推荐栏分类/标签错乱（#2042）、听抖音暂停 5 分钟后蓝牙耳机失控（#2062）、Android 右侧滑动调\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.28",
       "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
       "versions": [
         {
-          "version": "0.4.27",
+          "version": "0.4.28",
           "buildVersion": "1",
-          "date": "2027-01-01T17:52:11Z",
-          "localizedDescription": "抖音双端全方位补齐：评论点赞、连麦主播跳转、相对日期、单视频循环与同音乐增强（Android & iOS） 接通抖音、TikTok 与 YouTube（网页登录）评论点赞并在不支持的站点隐藏红心（同时修复 iOS 短视频评论点赞未发请求，#2017）；多人连麦直播间在各副主播窗口右下角标出名字并支持点击直达对方直播间（#1973）；短视频发布时间改为小红书同款自然日相对时间并补全 App 推荐流 IP 属地（#1966）；作者主页补齐简介 @账户 点击跳转与性别·年龄/地区/学校/认证标签（#1977、#1979）；新增「单视频循环」（#1974）与「暂停时显示居中播放图标」开关（#1960）；抖音「同音乐作品」新增热门/最新切换、无时间限制页内搜索与滑到底自动出同类型推荐，iOS 同步补齐整页（#2019）。修复抖音直播断流几秒误报中断降档及原画/超清同亮（#1959）、刷到直播间误显评论按钮（#1969）、从作者页返回刷视频重加载（#1975）、切后台丢作者作品列表（#1976）、iOS 抖音连播不生效与分享好友排队延迟（#1962）以及 Instagram 内置网页登录验证框跳登\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.27",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa",
-          "size": 23492164
+          "date": "2027-01-02T10:15:41Z",
+          "localizedDescription": "聚合直播、插件市场、关注返回、设置备份与离线下载双端大补齐（Android & iOS） 聚合直播点头像/主播名跳主页后台保活不关播、B 站/抖音接入真实账号关注联动、播放设置支持透明直播信息叠层（#2061），按平台独立分组扫码/网页/专属 Cookie 登录并补齐 Kick 凭据（#2059），三端支持在设置中自由显示或隐藏聚合直播平台（#2089），切到聚合直播时底栏与「我的」同步显示「直播账号」（#2091）；抖音直播间清理冗余占位并修复整条输入框可点聚焦（#1971）。插件市场双端支持秒开本地缓存与已安装置顶分组，iOS 补齐「⋯」和长按卸载入口（#2064、#2065）；抖音关注列表逐层返回不刷新并新增「直播中」筛选（#2058），划回作品改画离开帧去弹簧过冲且推荐首屏并发提速（#2056）；双端完整补齐本地设置导入导出（#2078）、批量离线剧集标题与「已下载 N 集」对齐（感谢 @dowevip，PR #2081）；修复红果分类筛选提前到底（#2043）、番茄推荐栏分类/标签错乱（#2042）、听抖音暂停 5 分钟后蓝牙耳机失控（#2062）、Android 右侧滑动调\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.28",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.28/mydouyin-ios-0.4.28-unsigned.ipa",
+          "size": 23588938
         }
       ],
-      "version": "0.4.27",
-      "versionDate": "2027-01-01T17:52:11Z",
-      "versionDescription": "抖音双端全方位补齐：评论点赞、连麦主播跳转、相对日期、单视频循环与同音乐增强（Android & iOS） 接通抖音、TikTok 与 YouTube（网页登录）评论点赞并在不支持的站点隐藏红心（同时修复 iOS 短视频评论点赞未发请求，#2017）；多人连麦直播间在各副主播窗口右下角标出名字并支持点击直达对方直播间（#1973）；短视频发布时间改为小红书同款自然日相对时间并补全 App 推荐流 IP 属地（#1966）；作者主页补齐简介 @账户 点击跳转与性别·年龄/地区/学校/认证标签（#1977、#1979）；新增「单视频循环」（#1974）与「暂停时显示居中播放图标」开关（#1960）；抖音「同音乐作品」新增热门/最新切换、无时间限制页内搜索与滑到底自动出同类型推荐，iOS 同步补齐整页（#2019）。修复抖音直播断流几秒误报中断降档及原画/超清同亮（#1959）、刷到直播间误显评论按钮（#1969）、从作者页返回刷视频重加载（#1975）、切后台丢作者作品列表（#1976）、iOS 抖音连播不生效与分享好友排队延迟（#1962）以及 Instagram 内置网页登录验证框跳登\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.27",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa",
-      "size": 23492164
+      "version": "0.4.28",
+      "versionDate": "2027-01-02T10:15:41Z",
+      "versionDescription": "聚合直播、插件市场、关注返回、设置备份与离线下载双端大补齐（Android & iOS） 聚合直播点头像/主播名跳主页后台保活不关播、B 站/抖音接入真实账号关注联动、播放设置支持透明直播信息叠层（#2061），按平台独立分组扫码/网页/专属 Cookie 登录并补齐 Kick 凭据（#2059），三端支持在设置中自由显示或隐藏聚合直播平台（#2089），切到聚合直播时底栏与「我的」同步显示「直播账号」（#2091）；抖音直播间清理冗余占位并修复整条输入框可点聚焦（#1971）。插件市场双端支持秒开本地缓存与已安装置顶分组，iOS 补齐「⋯」和长按卸载入口（#2064、#2065）；抖音关注列表逐层返回不刷新并新增「直播中」筛选（#2058），划回作品改画离开帧去弹簧过冲且推荐首屏并发提速（#2056）；双端完整补齐本地设置导入导出（#2078）、批量离线剧集标题与「已下载 N 集」对齐（感谢 @dowevip，PR #2081）；修复红果分类筛选提前到底（#2043）、番茄推荐栏分类/标签错乱（#2042）、听抖音暂停 5 分钟后蓝牙耳机失控（#2062）、Android 右侧滑动调\nRelease 原文：https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.28",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.28/mydouyin-ios-0.4.28-unsigned.ipa",
+      "size": 23588938
     },
     {
       "name": "app",
@@ -713,45 +691,45 @@
       "name": "lara-f2",
       "bundleIdentifier": "com.roooot.lara",
       "developerName": "Ping-2o",
-      "localizedDescription": "两个 MTE 设备恐慌报告（iPhone19,4 27.1 24A94232 和 iPhone18,3 27.0.1；v2.0.4-terminus — MTE 和紧急修复；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.4-terminus",
+      "localizedDescription": "源搜索 + 上下文复制/共享、设备 + 构建 + 安装源列表；拉拉-f2 v2.1.2；主版本上的完整版本（不是预版本）。版本 2.1.2，内部版本 55。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.1.2",
       "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
       "versions": [
         {
-          "version": "2.0.4",
-          "buildVersion": "52",
-          "date": "2026-12-28T20:35:38Z",
-          "localizedDescription": "两个 MTE 设备恐慌报告（iPhone19,4 27.1 24A94232 和 iPhone18,3 27.0.1；v2.0.4-terminus — MTE 和紧急修复；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.4-terminus",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
-          "size": 15668370
+          "version": "2.1.2",
+          "buildVersion": "55",
+          "date": "2027-01-02T07:55:09Z",
+          "localizedDescription": "源搜索 + 上下文复制/共享、设备 + 构建 + 安装源列表；拉拉-f2 v2.1.2；主版本上的完整版本（不是预版本）。版本 2.1.2，内部版本 55。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.1.2",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.1.2/lara-f2.ipa",
+          "size": 16266414
         }
       ],
-      "version": "2.0.4",
-      "versionDate": "2026-12-28T20:35:38Z",
-      "versionDescription": "两个 MTE 设备恐慌报告（iPhone19,4 27.1 24A94232 和 iPhone18,3 27.0.1；v2.0.4-terminus — MTE 和紧急修复；仅在终点站进行非主版预发行（主版/发行版未受影响）。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.0.4-terminus",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
-      "size": 15668370
+      "version": "2.1.2",
+      "versionDate": "2027-01-02T07:55:09Z",
+      "versionDescription": "源搜索 + 上下文复制/共享、设备 + 构建 + 安装源列表；拉拉-f2 v2.1.2；主版本上的完整版本（不是预版本）。版本 2.1.2，内部版本 55。\nRelease 原文：https://github.com/Ping-2o/lara-f2/releases/tag/v2.1.2",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.1.2/lara-f2.ipa",
+      "size": 16266414
     },
     {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.4.0",
+      "localizedDescription": "Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970；1.修复：Apple ID 登录；2.修复：TF页下载ipa，在下载页面，出现界面显示问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.4.1",
       "iconURL": "https://avatars.githubusercontent.com/u/111606963?v=4",
       "versions": [
         {
-          "version": "3.4.0",
+          "version": "3.4.1",
           "buildVersion": "1",
-          "date": "2027-01-01T07:40:02Z",
-          "localizedDescription": "1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.4.0",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-          "size": 69461021
+          "date": "2027-01-02T07:21:00Z",
+          "localizedDescription": "Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970；1.修复：Apple ID 登录；2.修复：TF页下载ipa，在下载页面，出现界面显示问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.4.1",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+          "size": 69492440
         }
       ],
-      "version": "3.4.0",
-      "versionDate": "2027-01-01T07:40:02Z",
-      "versionDescription": "1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.4.0",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-      "size": 69461021
+      "version": "3.4.1",
+      "versionDate": "2027-01-02T07:21:00Z",
+      "versionDescription": "Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970；1.修复：Apple ID 登录；2.修复：TF页下载ipa，在下载页面，出现界面显示问题\nRelease 原文：https://github.com/pxx917144686/APP/releases/tag/3.4.1",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+      "size": 69492440
     },
     {
       "name": "Terminus",
